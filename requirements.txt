@@ -1,7 +1,7 @@
 # Timezone fallback is needed on Windows and minimal OS images.
 tzdata==2026.5
 # Only production PostgreSQL needs this driver.
-psycopg[binary]==3.3.6
+psycopg[binary]==3.3.9
 
 # Bounded real image decoding for central media validation.
 Pillow==13.0.0

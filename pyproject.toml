@@ -7,7 +7,7 @@ name = "x-autoposter"
 version = "1.6.3"
 description = "Evidence-grounded, budget-limited X publishing through the official Buffer API"
 requires-python = ">=3.11"
-dependencies = ["psycopg[binary]==3.3.6", "tzdata==2026.5", "Pillow==13.0.0", "cryptography==50.0.2"]
+dependencies = ["psycopg[binary]==3.3.9", "tzdata==2026.5", "Pillow==13.0.0", "cryptography==50.0.2"]
 
 [project.scripts]
 x-autoposter = "xautoposter.cli:main"

@@ -39,7 +39,7 @@ jobs:
         run: python -m xautoposter track-x --paid
       - name: Saved public sample report
         if: always() && hashFiles('reports/x-trends.json') != ''
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: x-trends-public-sample
           path: reports/x-trends.json

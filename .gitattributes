@@ -1,0 +1,3 @@
+# Release integrity uses exact bytes on Linux, macOS and Windows.
+# All tracked text is stored with LF; auto detection preserves binary files.
+* text=auto eol=lf

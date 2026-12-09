@@ -1,0 +1,57 @@
+{
+  "catalog_version": 1,
+  "sources": [
+    {
+      "id": "cloudflare-changelog",
+      "kind": "rss",
+      "enabled": true,
+      "url": "https://developers.cloudflare.com/changelog/rss/workers-ai.xml",
+      "allowed_domains": [
+        "developers.cloudflare.com"
+      ],
+      "publisher": "Cloudflare",
+      "trust": 0.9,
+      "primary": true,
+      "note": "Cloudflare Workers AI官方产品更新，采用按产品拆分的公开RSS；全站旧源在用户Mac超过2MB，当前订阅范围收窄到Workers AI。不是X热度或独立测评证据；政治和价值审核保持，实际响应大小与新鲜度须在Mac/云端实测。"
+    },
+    {
+      "id": "cloudflare-blog",
+      "kind": "rss",
+      "enabled": true,
+      "url": "https://blog.cloudflare.com/rss/",
+      "allowed_domains": [
+        "blog.cloudflare.com"
+      ],
+      "publisher": "Cloudflare",
+      "trust": 0.9,
+      "primary": true,
+      "note": "公开官方来源；仅支持机构自身公告/研究主张，不代表独立测评或X热度。政治继续排除，宣传与细微更新必须通过价值审核；RSS字节解析/新鲜供给须在Mac和云端实测。"
+    },
+    {
+      "id": "aws-whats-new",
+      "kind": "rss",
+      "enabled": true,
+      "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+      "allowed_domains": [
+        "aws.amazon.com"
+      ],
+      "publisher": "AWS",
+      "trust": 0.9,
+      "primary": true,
+      "note": "公开官方来源；仅支持机构自身公告/研究主张，不代表独立测评或X热度。政治继续排除，宣传与细微更新必须通过价值审核；RSS字节解析/新鲜供给须在Mac和云端实测。"
+    },
+    {
+      "id": "google-research",
+      "kind": "rss",
+      "enabled": true,
+      "url": "https://research.google/blog/rss/",
+      "allowed_domains": [
+        "research.google"
+      ],
+      "publisher": "Google",
+      "trust": 0.9,
+      "primary": true,
+      "note": "公开官方来源；仅支持机构自身公告/研究主张，不代表独立测评或X热度。政治继续排除，宣传与细微更新必须通过价值审核；RSS字节解析/新鲜供给须在Mac和云端实测。"
+    }
+  ]
+}

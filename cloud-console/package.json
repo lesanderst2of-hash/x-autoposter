@@ -1,0 +1,23 @@
+{
+  "name": "x-autoposter-private-console",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs && node tests/ui.test.cjs",
+    "deploy": "wrangler deploy --config wrangler.jsonc",
+    "build": "wrangler deploy --config wrangler.example.jsonc --dry-run"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "postgres": "3.4.9",
+    "zod": "4.6.7"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "linkedom": "0.18.12",
+    "wrangler": "4.149.0"
+  }
+}

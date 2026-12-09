@@ -1,0 +1,12 @@
+# EXAMPLE ONLY: no catch-up, no installation, no second Actions schedule.
+[Unit]
+Description=Advisory feedback inventory schedule (requires approval)
+
+[Timer]
+OnCalendar=*-*-* *:43:00 UTC
+AccuracySec=1min
+Persistent=false
+Unit=x-feedback-inventory.service
+
+[Install]
+WantedBy=timers.target

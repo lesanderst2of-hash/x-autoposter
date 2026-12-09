@@ -1,0 +1,57 @@
+name: Agent Reach X read-only collector
+on:
+  # Scheduled production runs are owned by the DigitalOcean systemd timer.
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        description: 'doctor is keyless; credentials-check reports only presence/format; sample requires both collection gates'
+        default: doctor
+        options: [doctor, credentials-check, sample]
+permissions:
+  contents: read
+concurrency:
+  group: x-agent-reach-collector
+  cancel-in-progress: false
+jobs:
+  collect:
+    if: github.event_name == 'workflow_dispatch' || vars.X_AGENT_REACH_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: |
+            requirements.txt
+            requirements-x-reader.txt
+      - run: pip install -r requirements.txt -r requirements-x-reader.txt
+        if: github.event_name != 'workflow_dispatch' || inputs.mode != 'credentials-check'
+      - name: Keyless environment diagnosis
+        if: github.event_name == 'workflow_dispatch' && inputs.mode == 'doctor'
+        run: python -m xautoposter x-reader-check
+      - name: Offline credential presence and format only
+        if: github.event_name == 'workflow_dispatch' && inputs.mode == 'credentials-check'
+        env:
+          TWITTER_AUTH_TOKEN: ${{ secrets.TWITTER_AUTH_TOKEN }}
+          TWITTER_CT0: ${{ secrets.TWITTER_CT0 || secrets.CT0 }}
+        run: python scripts/check_x_reader_credentials.py
+      - name: Bounded X collection only
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.mode == 'sample')
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          TWITTER_AUTH_TOKEN: ${{ secrets.TWITTER_AUTH_TOKEN }}
+          TWITTER_CT0: ${{ secrets.TWITTER_CT0 || secrets.CT0 }}
+          X_AGENT_REACH_ENABLED: ${{ vars.X_AGENT_REACH_ENABLED }}
+        run: python -m xautoposter track-x-agent-reach --live-read --collection-only-profile
+      - name: Public collection diagnostics
+        if: always() && hashFiles('reports/x-agent-reach-run.json') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: x-agent-reach-read-report
+          path: reports/x-agent-reach-run.json
+          retention-days: 3

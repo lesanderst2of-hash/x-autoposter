@@ -1,0 +1,73 @@
+{
+  "diagnostic_version": "1.1.0",
+  "rss_xml_policy": "xml-events-1",
+  "checked_at_utc": "2026-10-11T16:52:12+00:00",
+  "ai_calls": 0,
+  "buffer_calls": 0,
+  "credentials_read": false,
+  "configuration_changed": false,
+  "public_posts_created": 0,
+  "current_window_hours": 18,
+  "current_window_cutoff_utc": "2026-10-10T22:52:12+00:00",
+  "diagnostic_only_window_hours": 168,
+  "source_checks": [
+    {
+      "source": "apple-cn",
+      "eligible_recent_items": 0,
+      "status": "unavailable",
+      "reason": "dns_failed",
+      "error_type": "OSError"
+    },
+    {
+      "source": "microsoft-cn",
+      "eligible_recent_items": 0,
+      "status": "unavailable",
+      "reason": "dns_failed",
+      "error_type": "OSError"
+    },
+    {
+      "source": "openai-news",
+      "eligible_recent_items": 0,
+      "status": "unavailable",
+      "reason": "dns_failed",
+      "error_type": "OSError"
+    },
+    {
+      "source": "github-changelog",
+      "eligible_recent_items": 0,
+      "status": "unavailable",
+      "reason": "dns_failed",
+      "error_type": "OSError"
+    },
+    {
+      "source": "cloudflare-changelog",
+      "eligible_recent_items": 0,
+      "status": "unavailable",
+      "reason": "dns_failed",
+      "error_type": "OSError"
+    },
+    {
+      "source": "cloudflare-blog",
+      "eligible_recent_items": 0,
+      "status": "unavailable",
+      "reason": "dns_failed",
+      "error_type": "OSError"
+    },
+    {
+      "source": "aws-whats-new",
+      "eligible_recent_items": 0,
+      "status": "unavailable",
+      "reason": "dns_failed",
+      "error_type": "OSError"
+    },
+    {
+      "source": "google-research",
+      "eligible_recent_items": 0,
+      "status": "unavailable",
+      "reason": "dns_failed",
+      "error_type": "OSError"
+    }
+  ],
+  "note": "仅检查公开 RSS；七天窗口只用于诊断，不改变生产时效规则。统计基于每源有限样本，尚未跨源去重或进行 AI 审核，不代表 X 热度或可发布数量。报告不含新闻正文、密钥、账号信息或原始错误文本。",
+  "scope": "Real, keyless read attempt in restricted work environment; no configuration change. Not user Mac or GitHub runner verification."
+}

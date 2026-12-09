@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>发帖助手 · 内容控制台</title>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="/" aria-label="发帖助手首页"><span class="mark">发<span>·</span></span><span>发帖助手<small>内容运营控制台</small></span></a>
+    <div class="workspace-label">工作空间 <span>01</span></div>
+    <nav aria-label="主要页面">
+      <button class="nav active" data-view="overview" aria-current="page"><span>◈</span>运行概览</button>
+      <button class="nav" data-view="drafts"><span>▤</span>内容预览<span class="count" id="draft-count">0</span></button>
+      <button class="nav" data-view="trends"><span>↗</span>华语热点<span class="count" id="trend-count">0</span></button>
+      <button class="nav" data-view="settings"><span>☷</span>运营设置</button>
+      <button class="nav" data-view="jobs"><span>◷</span>任务记录</button>
+    </nav>
+    <div class="sidebar-note"><span class="dot"></span>本机内容工作空间<p>真实备选会产生 AI 费用。<br>免费演练不收费，本页不执行发布。</p></div>
+    <footer>v1.6.3 <span>Python · GitHub Actions</span></footer>
+  </aside>
+  <main>
+    <header class="topbar"><div><span class="eyebrow">内容运营 /</span> <span id="breadcrumb">运行概览</span></div><div class="top-actions"><span class="mode-pill"><span class="dot"></span>预览不发布</span><button class="button ghost small" id="refresh">刷新状态</button></div></header>
+    <div id="connection" role="status" class="connection"><span id="connection-message">正在加载本地配置…</span><button class="text-button" id="retry">重新连接</button></div>
+    <section id="view-overview" class="view">
+      <div class="page-heading"><div><p class="eyebrow">内容与质量</p><h1>先看一批，再决定发什么。</h1><p class="subtle">真实素材经选题、撰写和独立审核，最多展示 5 条合格备选。</p></div><div class="heading-actions"><button class="button primary preview-button">生成一批备选（AI） <span>↗</span></button><button class="button ghost demo-button">免费模拟演练</button></div></div>
+      <div class="safety-strip"><span class="shield">✓</span><div><strong>生成备选会产生 AI 费用，本页不执行发布</strong><span>读取公开素材并记录本机测试费用；历史内容的发布状态未查询。</span></div><span class="tag">真实备选 · 仅供预览</span></div>
+      <article class="panel setup-panel"><div><p class="eyebrow">本机配置</p><h3>当前内容配置</h3><p id="setup-info" class="subtle">正在核对运营配置…</p><p class="fine">本页仅管理本机配置与预览；云端任务、发布账号及账单状态未查询。</p></div><div class="setup-actions"><button class="button ghost settings-button">调整运营参数</button><button class="button secondary" id="doctor">本地环境自检</button></div><div id="doctor-result" class="hidden" role="status"></div></article>
+      <div class="metrics">
+        <article class="metric"><p>内容模型</p><h2 id="model">—</h2><span id="reasoning">等待加载配置</span></article>
+        <article class="metric"><p>月预算上限 <span>美元</span></p><h2 id="budget">—</h2><span id="latest-preview-cost">尚无本机真实备选费用记录</span></article>
+        <article class="metric"><p>每日发布目标 <span>上限目标</span></p><h2><span id="target">—</span><small> 条 / 天</small></h2><span>质量不足或预算不足时少发</span></article>
+        <article class="metric"><p>已启用信息源</p><h2 id="sources">—</h2><span>公开订阅素材；不等同于 X 热榜</span></article>
+      </div>
+      <div class="overview-grid">
+        <article class="panel schedule-panel"><div class="panel-heading"><div><p class="eyebrow">配置的发布时间</p><h3 id="schedule-title">全天发布时段</h3></div><span class="tag" id="timezone">—</span></div><p class="fine hidden schedule-date" id="schedule-date"></p><div class="time-ruler"><span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>24:00</span></div><div id="timeline" class="timeline" aria-label="配置的发布时段"></div><div id="slots" class="slots"></div><div id="tomorrow-schedule" class="tomorrow-schedule hidden"></div><div class="panel-foot"><span id="schedule-info">等待配置</span><button class="text-button settings-button">调整设置 →</button></div></article>
+        <article class="panel budget-panel"><p class="eyebrow">费用参考</p><h3>用量与预算</h3><div class="cost-row"><span>四轮均调用的假设 / 月</span><strong id="estimate">—</strong></div><div class="cost-row"><span>已测模拟批次参考 / 月</span><strong id="reference-cost">—</strong></div><p class="fine" id="reference-note">等待参考样本</p><div class="cost-row"><span>程序预算上限</span><strong id="cap">—</strong></div><div class="budget-meter"><span></span></div><p class="budget-warning" id="budget-warning">等待费用估算</p><p class="fine">第一行按每轮 3 万输入、4000 总输出词元估算，包含推理。两项均非实际月账单；最新备选费用单独展示。</p></article>
+      </div>
+      <div class="job-status hidden" id="job-status" role="status"><span class="spinner"></span><span id="job-progress">任务正在后台运行…</span></div>
+      <article class="panel exercise"><div class="panel-heading"><div><p class="eyebrow">免费流程演练</p><h3>先把异常跑一遍</h3></div><span class="tag">无网络 · 无费用</span></div><div class="exercise-controls"><label>任务档位<select id="sim-profile"><option value="current">当前配置</option><option value="four_runs">每天四次</option><option value="six_runs">每天六次</option></select></label><label>演练情景<select id="sim-scenario"><option value="normal">正常运行</option><option value="missed_run">每天漏跑一次</option><option value="source_shortage">素材不足</option><option value="read_outage">队列读取失败</option><option value="ambiguous_delivery">提交后超时</option></select></label><label>天数<select id="sim-days"><option value="7">7 天</option><option value="1">1 天</option></select></label><button class="button secondary" id="simulate">开始排队演练 →</button></div><div class="hidden sim-result" id="sim-result"></div><p class="fine">使用预先合格的虚构内容验证容量和恢复机制，结果不代表真实新闻质量或实际发帖数量。</p></article>
+    </section>
+    <section id="view-drafts" class="view hidden">
+      <div class="page-heading"><div><p class="eyebrow">真实备选内容</p><h1>先看内容，再决定发布。</h1><p class="subtle">这里只展示通过审核的真实预览记录。生成会产生 AI 费用，本页不执行发布；历史发布状态未查询。</p></div><div class="heading-actions"><button class="button primary preview-button">生成一批备选（AI） ↗</button><button class="button ghost demo-button">免费模拟演练</button></div></div>
+      <div class="candidate-progress hidden" id="candidate-progress" role="status" aria-live="polite">正在生成真实备选…</div>
+      <article class="panel candidate-summary hidden" id="candidate-summary" aria-label="真实预览记录"></article>
+      <div class="drafts-grid" id="drafts"><article class="panel empty"><span>▤</span><h3>还没有真实备选</h3><p>生成一批后，查看正文、质量分和引用来源；不会安排或发布帖子。</p></article></div>
+      <section class="demo-section hidden" id="demo-section"><div class="panel-heading"><div><p class="eyebrow">免费模拟演练</p><h3>虚构演练内容</h3></div><span class="tag" id="demo-count">0 条</span></div><p class="fine">下列素材完全虚构，只用于验证流程；标注的时间也是演练时间。</p><div class="drafts-grid" id="demo-drafts"></div></section>
+    </section>
+    <section id="view-trends" class="view hidden">
+      <div class="page-heading"><div><p class="eyebrow">X 华语观察池</p><h1>华语圈热点追踪</h1><p class="subtle">以币圈、华人博主为主，兼顾互联网趣事；先看原帖与互动变化，再决定评论角度。</p></div><div class="heading-actions"><button class="button primary" id="collect-trends" disabled>只采集 X 原帖</button><button class="button ghost" id="refresh-trends">刷新已保存结果</button><button class="button secondary settings-button">调整观察池</button></div></div>
+      <p class="trend-boundary">只采集通过已配置的只读工具获取公开原帖，不调用 AI 或 Buffer，不启用定时追踪或自动发帖。需要有效 X 登录态；连接失败时停止，不尝试绕过登录。</p>
+      <div class="candidate-progress hidden" id="trends-progress" role="status" aria-live="polite"></div>
+      <article class="panel trends-summary" id="trends-summary" aria-label="热点采样状态" aria-live="polite"><p class="subtle">正在读取本机热点记录…</p></article>
+      <p class="trend-boundary">观察池内热度，不代表 X 全站排名。互动数据用于观察关注度，帖文中的事实仍需核验。</p>
+      <div id="trend-topics" class="trend-topics" aria-label="话题候选与评分依据"></div>
+      <div id="trend-discoveries" class="trend-discoveries" aria-label="未取得原文的索引线索"></div>
+      <h2 class="trend-section-title">原帖证据</h2>
+      <div class="trends-grid" id="trends"><article class="panel empty"><span>↗</span><h3>还没有真实采样结果</h3><p>连接 X 读取接口并完成采样后，这里才会显示原帖。</p></article></div>
+      <p class="fine trends-footnote">刷新只读取已经保存的结果，不调用 X 采样接口、不产生读取费用，也不生成或发布帖子。</p>
+    </section>
+    <section id="view-settings" class="view hidden">
+      <div class="page-heading"><div><p class="eyebrow">内容运营设置</p><h1>让系统符合你的表达。</h1><p class="subtle">设置保存在本地配置文件；云端使用需提交到 GitHub。</p></div><button class="button ghost" id="export">导出配置</button></div>
+      <form id="settings-form">
+        <article class="panel settings-panel"><div class="settings-intro"><span class="section-number">01</span><h3>内容方向</h3><p id="positioning">等待加载当前账号方向。</p></div><div class="fields"><label class="wide">关注主题<textarea id="topics" rows="4" placeholder="每行一个主题"></textarea></label><label>目标受众<input id="audience" maxlength="500" required></label><label>写作语言<select id="language"><option value="zh-CN">中文 · 简体</option><option value="en">英语</option><option value="zh-TW">中文 · 繁体</option><option value="ja">日语</option></select></label><label class="wide">账号表达与人设<textarea id="persona" rows="4" maxlength="3000" required></textarea></label><p class="fine wide" id="editorial-policy">排除政治话题，尤其中国政治；背景不全或边界不明时跳过。当前生成独立帖子，篇幅按内容需要。</p><label class="wide">额外排除词<textarea id="blocked-terms" rows="2" placeholder="可留空，每行一个词；政治排除规则始终生效"></textarea><small>新增词会同步用于采集、选题、草稿和发布前检查。</small></label></div></article>
+        <article class="panel settings-panel"><div class="settings-intro"><span class="section-number">02</span><h3>节奏与质量</h3><p>发布时间交给 Buffer 执行；本页预览不会加入发布队列。</p></div><div class="fields"><label>每日目标<input id="daily-target" type="number" min="1" max="20" required></label><label>发布时区<input id="settings-timezone" placeholder="例如：Asia/Shanghai（上海时间）" required></label><label>最低质量分<input id="min-quality" type="number" min="0" max="100" required></label><label>每轮候选素材<input id="max-candidates" type="number" min="1" max="30" required></label><label class="wide">发布时间方式<select id="schedule-mode"><option value="random_daily">每天随机安排</option><option value="fixed">固定每日时段</option></select></label><p class="fine wide hidden" id="random-schedule-note">每天重新安排随机时间，避开整点，至少间隔 45 分钟。今日和明日计划可在运行概览查看。</p><label class="wide" id="fixed-slots-field">固定每日发布时段<textarea id="settings-slots" rows="4" placeholder="每行一个时段，例如 08:30" required></textarea><small>时区修改后，上线前需同步检查 Buffer 时区与世界协调时任务时间。</small></label></div></article>
+        <article class="panel settings-panel"><div class="settings-intro"><span class="section-number">03</span><h3>模型与预算</h3><p>预览使用已有本机 AI 凭据，界面不收集或展示密钥；云端凭据由 GitHub 管理。</p></div><div class="fields"><label>已选模型<input id="settings-model" disabled></label><label>推理强度<select id="effort"><option value="low">低</option><option value="medium">中 · 当前默认</option><option value="high">高</option><option value="xhigh">较高</option><option value="max">最高</option></select></label><label>AI 金额额度<select id="budget-mode"><option value="off">不设额度</option><option value="on">启用日/月额度</option></select></label><label>月预算上限（美元）<input id="monthly-budget" type="number" min="0.000001" max="5" step="any" required></label><label>日预算上限（美元）<input id="daily-budget" type="number" min="0.000001" max="5" step="any" required></label><p class="fine wide">不设额度时日/月金额不生效，费用继续记录。启用额度后，日/月金额用于控制本程序的生成费用。</p></div></article>
+        <article class="panel settings-panel"><div class="settings-intro"><span class="section-number">04</span><h3>华语热点观察池</h3><p>关注币圈、华人博主与互联网趣事。保存观察范围，接口连接与采样在独立流程完成。</p></div><div class="fields"><label class="wide">关键词<textarea id="tracking-keywords" rows="4" placeholder="每行一个关键词"></textarea><small>决定追踪哪些公开讨论；关键词本身不表示已经发现热点。</small></label><label class="wide">观察账号<textarea id="tracking-accounts" rows="4" placeholder="每行一个用户名，例如 @example"></textarea><small>填写 @用户名或用户名；不需要密码或 API 密钥。</small></label><p class="fine wide" id="tracking-config-state">X 读取接口待连接。此处不启用采样，也不改变发布排程。</p></div></article>
+        <div class="savebar"><span id="save-status" role="status" aria-live="polite">未修改</span><div class="save-actions"><button class="button ghost small" type="button" id="reload-settings">重新载入已保存配置</button><button class="button primary" type="submit" id="save" disabled>保存本地设置</button></div></div>
+      </form>
+    </section>
+    <section id="view-jobs" class="view hidden">
+      <div class="page-heading"><div><p class="eyebrow">任务历史</p><h1>每一次运行都有迹可循。</h1><p class="subtle">这里记录本次控制台会话的 X 只读采集、真实备选与免费演练任务，最多保留 20 条；结果会保存到本机。</p></div></div>
+      <article class="panel"><div class="table-wrap"><table><thead><tr><th>任务</th><th>创建时间</th><th>状态</th><th>结果</th></tr></thead><tbody id="jobs-table"><tr><td colspan="4" class="empty-cell">当前还没有任务记录</td></tr></tbody></table></div></article>
+    </section>
+    <footer class="main-footer">本机配置与内容预览 · AI 生成会计费，免费演练不收费 · 本页不执行发布 · 发布状态未查询</footer>
+  </main>
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+</body>
+</html>

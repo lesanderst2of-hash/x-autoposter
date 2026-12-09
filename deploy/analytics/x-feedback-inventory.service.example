@@ -1,0 +1,29 @@
+# EXAMPLE ONLY. Not installed by the existing publisher installer.
+# Copy/enable only after schema, role, exact release, API entitlement and quotas are reviewed.
+[Unit]
+Description=Advisory account feedback inventory (no publication)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=xautoposter
+Group=xautoposter
+WorkingDirectory=/var/lib/xautoposter
+EnvironmentFile=/etc/xautoposter/runtime.env
+EnvironmentFile=/etc/xautoposter/analytics.env
+Environment=PYTHONDONTWRITEBYTECODE=1
+UnsetEnvironment=BUFFER_API_KEY X_ANALYTICS_BEARER_TOKEN OPENAI_API_KEY TWITTER_AUTH_TOKEN TWITTER_CT0 CT0 GITHUB_TOKEN CLOUDFLARE_API_TOKEN
+ExecStart=/opt/xautoposter-deploy/current/venv/bin/python -m xautoposter.analytics_cli --cloud --account ${ANALYTICS_ACCOUNT_ID} inventory --apply
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+CapabilityBoundingSet=
+TimeoutStartSec=180
+MemoryMax=256M
+TasksMax=32

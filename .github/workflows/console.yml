@@ -1,0 +1,74 @@
+name: Remote Chinese console
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: x-autoposter-console-deploy
+  cancel-in-progress: false
+jobs:
+  deploy:
+    if: github.repository == 'lesanderst2of-hash/x-' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: cloud-console/package-lock.json
+      - name: Install locked dependencies
+        working-directory: cloud-console
+        run: npm ci --no-audit --no-fund
+      - name: Check console before granting credentials
+        working-directory: cloud-console
+        run: npm test
+      - name: Verify or create private owner-only Access application
+        id: access
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_CONSOLE_TOKEN }}
+        run: node cloud-console/scripts/provision-access.mjs --apply
+      - name: Verify or create uncached existing database connection
+        id: database
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_CONSOLE_TOKEN }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+        run: node cloud-console/scripts/provision-hyperdrive.mjs --apply
+      - name: Prepare verified deployment settings
+        env:
+          TRACKING_DISPLAY_JSON: ${{ vars.TRACKING_DISPLAY_JSON }}
+          hyperdrive_id: ${{ steps.database.outputs.hyperdrive_id }}
+          cache_disabled: ${{ steps.database.outputs.cache_disabled }}
+          team_domain: ${{ steps.access.outputs.team_domain }}
+          policy_aud: ${{ steps.access.outputs.policy_aud }}
+          console_origin: ${{ steps.access.outputs.console_origin }}
+        run: node cloud-console/scripts/configure-deploy.mjs
+      - name: Deploy protected console
+        working-directory: cloud-console
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_CONSOLE_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: 44ac2478ce27cab51a0ca088c4032d87
+          WRANGLER_SEND_METRICS: 'false'
+          WRANGLER_LOG_PATH: /tmp/x-autoposter-wrangler-logs
+        run: npm run deploy
+      - name: Verify configuration after deployment
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_CONSOLE_TOKEN }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+        run: |
+          node cloud-console/scripts/provision-access.mjs
+          node cloud-console/scripts/provision-hyperdrive.mjs
+      - name: Verify anonymous Access protection
+        env:
+          console_origin: ${{ steps.access.outputs.console_origin }}
+          team_domain: ${{ steps.access.outputs.team_domain }}
+        run: node cloud-console/scripts/verify-anonymous.mjs
+      - name: Deployment result
+        env:
+          CONSOLE_ORIGIN: ${{ steps.access.outputs.console_origin }}
+        run: |
+          echo "Owner-protected Chinese console deployed: $CONSOLE_ORIGIN" >> "$GITHUB_STEP_SUMMARY"
+          echo 'Actual owner login and production database read must be verified separately.' >> "$GITHUB_STEP_SUMMARY"

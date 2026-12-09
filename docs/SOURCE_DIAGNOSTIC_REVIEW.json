@@ -1,0 +1,109 @@
+{
+  "reviewed_at_date": "2026-10-11",
+  "evidence": "User-uploaded Mac source-diagnostic(1).json; not a request from this work environment",
+  "user_checked_at_utc": "2026-10-11T08:09:39+00:00",
+  "diagnostic_version": "1.1.0",
+  "rss_xml_policy": "xml-events-1",
+  "current_window_hours": 18,
+  "all_four_read_ok": true,
+  "eligible_before_ai": 1,
+  "seven_day_diagnostic_candidates_only": 26,
+  "ai_calls": 0,
+  "public_posts_created": 0,
+  "source_checks": [
+    {
+      "source": "apple-cn",
+      "eligible_recent_items": 0,
+      "content_type": "application/rss+xml",
+      "response_bytes": 18830,
+      "doctype_present": false,
+      "entity_declaration_present": false,
+      "actual_xml_declaration_blocked": false,
+      "status": "read_ok",
+      "feed_format": "feed",
+      "sample_limit": 25,
+      "sampled_items": 20,
+      "newest_claimed_published_at_utc": "2026-10-10T00:58:31+00:00",
+      "oldest_claimed_published_at_utc": "2026-08-25T13:58:58+00:00",
+      "current_window_counts": {
+        "older_than_window": 20
+      },
+      "diagnostic_7_day_counts": {
+        "eligible": 2,
+        "older_than_window": 18
+      },
+      "diagnostic_7_day_eligible_items": 2
+    },
+    {
+      "source": "microsoft-cn",
+      "eligible_recent_items": 0,
+      "content_type": "application/rss+xml",
+      "response_bytes": 165271,
+      "doctype_present": false,
+      "entity_declaration_present": false,
+      "actual_xml_declaration_blocked": false,
+      "status": "read_ok",
+      "feed_format": "rss",
+      "sample_limit": 25,
+      "sampled_items": 10,
+      "newest_claimed_published_at_utc": "2026-10-01T15:03:27+00:00",
+      "oldest_claimed_published_at_utc": "2026-07-20T13:00:02+00:00",
+      "current_window_counts": {
+        "older_than_window": 10
+      },
+      "diagnostic_7_day_counts": {
+        "older_than_window": 10
+      },
+      "diagnostic_7_day_eligible_items": 0
+    },
+    {
+      "source": "openai-news",
+      "eligible_recent_items": 0,
+      "content_type": "text/xml",
+      "response_bytes": 784414,
+      "doctype_present": false,
+      "entity_declaration_present": false,
+      "actual_xml_declaration_blocked": false,
+      "status": "read_ok",
+      "feed_format": "rss",
+      "sample_limit": 25,
+      "sampled_items": 25,
+      "newest_claimed_published_at_utc": "2026-10-09T07:00:00+00:00",
+      "oldest_claimed_published_at_utc": "2026-09-29T00:00:00+00:00",
+      "current_window_counts": {
+        "older_than_window": 25
+      },
+      "diagnostic_7_day_counts": {
+        "eligible": 14,
+        "older_than_window": 10,
+        "political_or_operator_excluded": 1
+      },
+      "diagnostic_7_day_eligible_items": 14
+    },
+    {
+      "source": "github-changelog",
+      "eligible_recent_items": 1,
+      "content_type": "application/rss+xml",
+      "response_bytes": 54814,
+      "doctype_present": true,
+      "entity_declaration_present": false,
+      "actual_xml_declaration_blocked": false,
+      "declaration_marker_scope": "literal_text_or_comment",
+      "status": "read_ok",
+      "feed_format": "rss",
+      "sample_limit": 25,
+      "sampled_items": 10,
+      "newest_claimed_published_at_utc": "2026-10-10T18:53:39+00:00",
+      "oldest_claimed_published_at_utc": "2026-10-07T15:46:17+00:00",
+      "current_window_counts": {
+        "eligible": 1,
+        "older_than_window": 9
+      },
+      "diagnostic_7_day_counts": {
+        "eligible": 10
+      },
+      "diagnostic_7_day_eligible_items": 10
+    }
+  ],
+  "conclusion": "RSS repair confirmed on user Mac. Supply, editorial quality, cost and cloud deployment remain unverified. No age-window change."
+}

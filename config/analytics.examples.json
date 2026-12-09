@@ -1,0 +1,10 @@
+{
+  "enabled": false,
+  "approval_ref": "",
+  "provider": "buffer",
+  "daily_calls": 0,
+  "daily_reserved_usd": 0,
+  "per_call_reserved_usd": 0,
+  "max_posts_per_run": 1,
+  "buffer_headroom": 10
+}

@@ -1,0 +1,29 @@
+[Unit]
+Description=Hourly X collection, content generation, publishing and health checks
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=xautoposter
+Group=xautoposter
+WorkingDirectory=/var/lib/xautoposter
+EnvironmentFile=/etc/xautoposter/runtime.env
+Environment=PYTHONPATH=/opt/xautoposter PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1
+ExecStart=/opt/xautoposter/.venv/bin/python /opt/xautoposter/deploy/hourly.py
+TimeoutStartSec=35min
+TimeoutStopSec=20s
+KillMode=control-group
+Restart=no
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/xautoposter
+RestrictSUIDSGID=true
+MemoryHigh=600M
+MemoryMax=750M
+MemorySwapMax=512M
+TasksMax=64
+

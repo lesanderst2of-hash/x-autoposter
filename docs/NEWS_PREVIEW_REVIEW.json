@@ -1,0 +1,47 @@
+{
+  "release": "1.4.3",
+  "evidence": "user-uploaded news-preview.json; original report retained by user",
+  "user_report_finished_at_utc": "2026-10-11T08:28:01+00:00",
+  "user_report_status": "budget_or_lock_blocked",
+  "stopped_before_stage": "audit",
+  "model": "gpt-6.1-sol",
+  "authentication_verified_in_user_report": true,
+  "rss_sources_read": 4,
+  "source_errors": [],
+  "eligible_news_items": 1,
+  "selected_topics": 1,
+  "locally_valid_drafts": 1,
+  "qualified_posts": 0,
+  "stages": [
+    {
+      "stage": "rank",
+      "input_tokens": 1889,
+      "output_tokens": 135,
+      "cost_usd": 0.005128
+    },
+    {
+      "stage": "compose",
+      "input_tokens": 2083,
+      "output_tokens": 399,
+      "reasoning_tokens_already_in_output": 112,
+      "cost_usd": 0.008156
+    }
+  ],
+  "user_report_total_usd": 0.013284,
+  "unresolved_requests": 0,
+  "previous_user_synthetic_benchmark_usd": 0.048684,
+  "same_day_total_if_no_other_ledger_usage_usd": 0.061968,
+  "same_day_remaining_if_no_other_ledger_usage_usd": 0.038032,
+  "old_audit_required_reservation": "not recorded; exact value unknown",
+  "old_unreviewed_draft_recoverable": false,
+  "shared_test_daily_cap_usd": 0.1,
+  "shared_test_monthly_cap_usd": 0.3,
+  "production_daily_cap_usd": 0.15,
+  "production_monthly_cap_usd": 4.5,
+  "budget_limits_increased": false,
+  "monthly_projection": "incomplete real sample; not calibrated",
+  "developer_real_provider_calls": 0,
+  "public_posts_created": 0,
+  "native_mac_new_release_verified": false,
+  "regression_observed_usage_case": "fixture RSS/API; observed rank/compose token counts, hypothetical audit counts; verified safe budget pause then single-step resume while fixture source is fresh"
+}

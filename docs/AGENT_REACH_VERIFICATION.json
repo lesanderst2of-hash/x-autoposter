@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "verified_at_utc": "2026-10-13T01:43:22Z",
+  "baseline_commit": "b65e0770b99f4f7ba3ce4dfa907e2ae24595eb61",
+  "development_branch": "feature/agent-reach-x-hotspots",
+  "production_scope": "preserve current production state; PR only; no merge or deployment",
+  "local_tests": {
+    "python_unittest": {"run": 798, "passed": 796, "skipped": 2, "failed": 0, "seconds": 31.441},
+    "skipped": ["existing PostgreSQL schema integration", "new independent PostgreSQL tracking lock"],
+    "postgres_note": "No local TEST_DATABASE_URL; CI uses an isolated PostgreSQL 16 service, never production",
+    "ruff": "passed",
+    "project_validator": "passed",
+    "local_ui_dom_scenarios": 75,
+    "local_ui_dom_external_network_calls": 0,
+    "offline_demo": {"generated_synthetic": 5, "submitted": 0, "status": "dry_run_complete"},
+    "offline_simulation": {"days": 7, "scenario": "normal", "synthetic_scheduled": 105, "daily": 15, "peak_queue": 8, "network_calls": 0, "ai_calls": 0, "real_posts": 0, "safety_check": true}
+  },
+  "compatibility": {
+    "main_default_effective_config_equal": true,
+    "old_approval_policy_hash_equal": true,
+    "old_content_job_hash_equal": true,
+    "old_preview_ledger_signature_equal": true,
+    "old_sources_and_quality_cost_schedule_rules_equal": true,
+    "cloud_console_source_unchanged": true,
+    "schema_unchanged": true,
+    "new_snapshot_source_enabled": false,
+    "tracking_enabled": false,
+    "tracking_backend": "official_api"
+  },
+  "real_local_diagnosis": {
+    "pinned_source_metadata_version": "0.8.6",
+    "upstream_commit": "7c634e0d396b1e7af9f63315b414925fe4f29ae7",
+    "installation": "success in isolated temporary virtual environment",
+    "pure_modules_sha256_match_official_source": true,
+    "status": "missing_credentials",
+    "credential_present": false,
+    "online_verified": false,
+    "browser_credentials_accessed": false,
+    "x_authenticated_requests": 0,
+    "ai_calls": 0,
+    "buffer_calls": 0,
+    "production_database_accessed_by_reader": false,
+    "actual_local_ui": "Missing credentials and empty original-evidence pool verified after final server restart",
+    "unavailable_report_strictly_validated": true
+  },
+  "network_assessment": {
+    "authenticated_x_keyword_search": "not tested; no authorized X login state",
+    "authenticated_x_account_timeline": "not tested; no authorized X login state",
+    "authenticated_x_original_lookup": "not tested; no authorized X login state",
+    "exa_public_mcp": "HTTP 200 but search response lacks results; invalid_response; no usable original posts",
+    "jina_public_x_post": "HTTP 403 AbuseAlleviationError; stopped; no usable original posts",
+    "platform_trending": "not verified; sampled candidates are not a platform ranking"
+  },
+  "ci": "Verify exact PR head in GitHub Actions before merge; no production workflows dispatched during development",
+  "credentials_included": false
+}

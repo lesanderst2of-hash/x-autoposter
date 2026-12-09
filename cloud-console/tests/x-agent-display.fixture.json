@@ -1,0 +1,218 @@
+{
+  "fixture_only": true,
+  "now": "2026-10-13T08:17:08+00:00",
+  "expected": {
+    "enabled": true,
+    "backend": "agent_reach",
+    "scope": "币圈、华人博主、互联网趣事",
+    "scope_hash": "58691ce3b9cd641ff3d9a74624e59f2b2bba9cf702888efa427043e9f29aa565",
+    "config_fingerprint": "e254d53029ea48d0ddc0bddfcffd026582e3ff410303f8c1eb59f9157019b08b",
+    "max_snapshot_age_hours": 3,
+    "lookback_hours": 18,
+    "minimum_sample_minutes": 10,
+    "max_requests": 6
+  },
+  "report": {
+    "version": 2,
+    "backend": "agent_reach",
+    "reader": "twitter_cli",
+    "status": "sampled",
+    "reason": "",
+    "source": "Agent Reach / restricted X public-post reader",
+    "scope": "币圈、华人博主、互联网趣事",
+    "scope_hash": "58691ce3b9cd641ff3d9a74624e59f2b2bba9cf702888efa427043e9f29aa565",
+    "config_fingerprint": "e254d53029ea48d0ddc0bddfcffd026582e3ff410303f8c1eb59f9157019b08b",
+    "query": "lang:zh -filter:retweets -filter:replies min_faves:5",
+    "observed_at": "2026-10-13T08:17:00+00:00",
+    "checked_at": "2026-10-13T08:17:08+00:00",
+    "manual_preview": false,
+    "records": [
+      {
+        "id": "12345",
+        "url": "https://x.com/i/web/status/12345",
+        "text": "这场演唱会临时更改了入场流程，主办方公告只说明安检提前开放，没有说明原来的座位安排是否会受到影响。",
+        "author_id": "22222",
+        "author_handle": "fixture",
+        "author_name": "测试公开作者",
+        "identity_source": "reader_author_id",
+        "created_at": "2026-10-13T06:17:00+00:00",
+        "observed_at": "2026-10-13T08:17:00+00:00",
+        "lang": null,
+        "metrics": {
+          "likes": 130,
+          "reposts": 40,
+          "replies": 20,
+          "quotes": 8,
+          "views": null
+        },
+        "context_complete": true,
+        "context_reason": "complete_original",
+        "evidence_scope": "原帖仅证明该作者公开发言；公开互动计数不证明发言中的事实。",
+        "observations": [
+          {
+            "observed_at": "2026-10-13T07:17:00+00:00",
+            "metrics": {
+              "likes": 100,
+              "reposts": 30,
+              "replies": 10,
+              "quotes": 5,
+              "views": 1000
+            }
+          },
+          {
+            "observed_at": "2026-10-13T08:17:00+00:00",
+            "metrics": {
+              "likes": 130,
+              "reposts": 40,
+              "replies": 20,
+              "quotes": 8,
+              "views": null
+            }
+          }
+        ],
+        "growth": {
+          "from_observed_at": "2026-10-13T07:17:00+00:00",
+          "to_observed_at": "2026-10-13T08:17:00+00:00",
+          "interval_minutes": 60.0,
+          "deltas": {
+            "likes": 30,
+            "reposts": 10,
+            "replies": 10,
+            "quotes": 3,
+            "views": null
+          },
+          "interactions_delta": 53,
+          "interactions_per_hour": 53.0
+        },
+        "total_interactions": 198,
+        "velocity_per_hour": 53.0,
+        "score": 59.68
+      }
+    ],
+    "topics": [
+      {
+        "topic_id": "xhot-58d0cf61b39d37efb94799b613823af5f2da066383358814018c5b27142195b6",
+        "label": "这场演唱会临时更改了入场流程，主办方公告只说明安检提前开放，没有说明原来的座位安排是否会受到影响。",
+        "record_ids": [
+          "12345"
+        ],
+        "independent_authors": 1,
+        "score": 59.68,
+        "score_components": {
+          "relevance": 10.0,
+          "freshness": 13.33,
+          "interactions": 17.24,
+          "independent_discussion": 0.0,
+          "interaction_growth": 4.11,
+          "primary_statement": 5.0,
+          "novelty": 5.0,
+          "discussion_value": 5.0
+        },
+        "signals": [
+          "fast_observed_interaction_growth",
+          "high_observed_interactions",
+          "limited_sample_only"
+        ],
+        "discussion_growth": {
+          "from_observed_at": "2026-10-13T07:17:00+00:00",
+          "to_observed_at": "2026-10-13T08:17:00+00:00",
+          "previous_authors": 1,
+          "current_authors": 1,
+          "new_observed_authors": 0,
+          "interval_minutes": 60.0
+        },
+        "history_match": false,
+        "tracking_state": "growing",
+        "eligible": true,
+        "reason_codes": [
+          "heuristic_event_group",
+          "single_independent_author",
+          "unverified_platform_trend"
+        ]
+      }
+    ],
+    "baseline": {
+      "observed_at": "2026-10-13T07:17:00+00:00",
+      "records": [
+        {
+          "text": "这场演唱会临时更改了入场流程，主办方公告只说明安检提前开放，没有说明原来的座位安排是否会受到影响。",
+          "lang": null,
+          "identity_source": "reader_author_id",
+          "observations": [
+            {
+              "observed_at": "2026-10-13T07:17:00+00:00",
+              "metrics": {
+                "likes": 100,
+                "reposts": 30,
+                "replies": 10,
+                "quotes": 5,
+                "views": 1000
+              }
+            }
+          ],
+          "evidence_scope": "原帖仅证明该作者公开发言；公开互动计数不证明发言中的事实。",
+          "observed_at": "2026-10-13T07:17:00+00:00",
+          "velocity_per_hour": null,
+          "id": "12345",
+          "metrics": {
+            "likes": 100,
+            "reposts": 30,
+            "replies": 10,
+            "quotes": 5,
+            "views": 1000
+          },
+          "created_at": "2026-10-13T06:17:00+00:00",
+          "url": "https://x.com/i/web/status/12345",
+          "author_id": "22222",
+          "author_name": "测试公开作者",
+          "total_interactions": 145,
+          "context_reason": "complete_original",
+          "context_complete": true,
+          "growth": null,
+          "author_handle": "fixture"
+        }
+      ],
+      "topics": [
+        {
+          "topic_id": "xhot-58d0cf61b39d37efb94799b613823af5f2da066383358814018c5b27142195b6",
+          "record_ids": [
+            "12345"
+          ]
+        }
+      ]
+    },
+    "discussed_topic_ids": [],
+    "sample_count": 1,
+    "sample_author_count": 1,
+    "returned_count": 3,
+    "max_results": 10,
+    "max_requests": 6,
+    "requests_attempted": 3,
+    "requests_completed": 3,
+    "partial_sample": true,
+    "sample_is_exhaustive": false,
+    "filter_counts": {
+      "duplicate_post": 2
+    },
+    "scoring_method": "bounded_event_candidate_priority_v2",
+    "metric_basis": "observed_public_counters_or_null",
+    "scope_notice": "仅代表配置关键词和观察账号的有限公开样本，不是 X 全站或华语圈官方热榜。",
+    "evidence_notice": "原帖仅证明该作者公开发言；公开互动计数不证明发言中的事实。",
+    "connection": {
+      "backend": "agent_reach",
+      "status": "ok",
+      "reason": "",
+      "checked_at": "2026-10-13T08:17:08+00:00",
+      "installed": true,
+      "version": "0.8.6",
+      "supported_version": "0.8.6",
+      "available": true,
+      "credential_present": true,
+      "online_verified": true,
+      "browser_credentials_accessed": false
+    },
+    "discoveries": [],
+    "ai_calls": 0,
+    "publication_calls": 0
+  }
+}

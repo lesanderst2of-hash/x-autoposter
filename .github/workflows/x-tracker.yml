@@ -1,0 +1,46 @@
+name: Chinese X trend tracker
+on:
+  # Scheduled production runs are owned by the DigitalOcean systemd timer.
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        description: 'Status reads no credentials; sample requires approved X read charges and both gates'
+        default: status
+        options: [status, sample]
+permissions:
+  contents: read
+concurrency:
+  group: x-autoposter
+  cancel-in-progress: false
+jobs:
+  sample:
+    if: github.event_name == 'workflow_dispatch' || vars.X_TRACKER_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Keyless status
+        if: github.event_name == 'workflow_dispatch' && inputs.mode == 'status'
+        run: python -m xautoposter track-x
+      - name: Read public X sample
+        if: github.event_name == 'schedule' || inputs.mode == 'sample'
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          SOURCE_X_BEARER_TOKEN: ${{ secrets.SOURCE_X_BEARER_TOKEN }}
+          X_TRACKER_ENABLED: ${{ vars.X_TRACKER_ENABLED }}
+        run: python -m xautoposter track-x --paid
+      - name: Saved public sample report
+        if: always() && hashFiles('reports/x-trends.json') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: x-trends-public-sample
+          path: reports/x-trends.json
+          retention-days: 3

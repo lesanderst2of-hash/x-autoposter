@@ -1,0 +1,611 @@
+{
+  "fixture_only": true,
+  "source_commit": "51ef677e4af0897ba4c3ba32b690db5a5f1f97b9",
+  "description": "Synthetic report evaluated by the original v1 adaptive algorithm; no real posts or metrics.",
+  "decision": {
+    "version": 1,
+    "content_mix": {
+      "ai_news": 25,
+      "hot_take": 19,
+      "tool_review": 19,
+      "life_discussion": 19,
+      "quote": 18
+    },
+    "status": "adjusted",
+    "evaluated_at": "2026-10-18T00:00:00.000000+00:00",
+    "last_adjusted_at": "2026-10-18T00:00:00.000000+00:00",
+    "evidence_hash": "151f656f167aa24794362aa8ce4848d263e8458e25f90def927d1ef01883280b",
+    "previous_id": null,
+    "scope": {
+      "account_id": "1234567890123456789",
+      "provider": "csv",
+      "options_hash": "d9c4bd89b16517fd563b4651c5908fdd972a4b60883103ed53d3758ffd4baf97",
+      "checkpoint_hours": 72,
+      "period_days": 28,
+      "snapshot_tolerance_hours": 24
+    },
+    "options": {
+      "checkpoint_hours": 72,
+      "period_days": 28,
+      "snapshot_tolerance_hours": 24,
+      "min_posts_per_category": 20,
+      "min_publication_days": 7,
+      "min_impressions_per_category": 5000,
+      "min_impressions_per_post": 100,
+      "metric_weights": {
+        "replies": 30,
+        "profile_clicks": 30,
+        "attributed_follows": 40
+      },
+      "exposure_cap": 1000,
+      "trim_fraction": 0.1,
+      "prior_exposure": 2000,
+      "min_share": 10,
+      "max_share": 40,
+      "max_change": 5,
+      "adjustment_interval_days": 7,
+      "min_new_posts_per_category": 5,
+      "minimum_score_lift": 0.1
+    },
+    "categories": [
+      {
+        "label": "ai_news",
+        "sample_count": 20,
+        "eligible_sample_count": 20,
+        "comparable_count": 20,
+        "publication_days": 10,
+        "total_impressions": 10000,
+        "median_impressions": 500.0,
+        "effective_impressions": 10000,
+        "metric_sample_counts": {
+          "replies": 20,
+          "profile_clicks": 20,
+          "attributed_follows": 20
+        },
+        "metric_coverage": {
+          "replies": {
+            "known_posts": 20,
+            "eligible_posts": 20,
+            "fraction": 1.0
+          },
+          "profile_clicks": {
+            "known_posts": 20,
+            "eligible_posts": 20,
+            "fraction": 1.0
+          },
+          "attributed_follows": {
+            "known_posts": 20,
+            "eligible_posts": 20,
+            "fraction": 1.0
+          }
+        },
+        "per_1000": {
+          "replies": 10.0,
+          "profile_clicks": 20.0,
+          "attributed_follows": 10.0
+        },
+        "robust_per_1000": {
+          "replies": 10.0,
+          "profile_clicks": 20.0,
+          "attributed_follows": 10.0
+        },
+        "shrunk_per_1000": {
+          "replies": 8.933333,
+          "profile_clicks": 17.866667,
+          "attributed_follows": 8.933333
+        },
+        "winsor_bounds": {
+          "replies": [
+            10.0,
+            10.0
+          ],
+          "profile_clicks": [
+            20.0,
+            20.0
+          ],
+          "attributed_follows": [
+            10.0,
+            10.0
+          ]
+        },
+        "score": 2.481481,
+        "new_sample_count": 20,
+        "confidence": "descriptive_only",
+        "reasons": [],
+        "post_ids": [
+          "ai_news-0",
+          "ai_news-1",
+          "ai_news-10",
+          "ai_news-11",
+          "ai_news-12",
+          "ai_news-13",
+          "ai_news-14",
+          "ai_news-15",
+          "ai_news-16",
+          "ai_news-17",
+          "ai_news-18",
+          "ai_news-19",
+          "ai_news-2",
+          "ai_news-3",
+          "ai_news-4",
+          "ai_news-5",
+          "ai_news-6",
+          "ai_news-7",
+          "ai_news-8",
+          "ai_news-9"
+        ]
+      },
+      {
+        "label": "hot_take",
+        "sample_count": 20,
+        "eligible_sample_count": 20,
+        "comparable_count": 20,
+        "publication_days": 10,
+        "total_impressions": 10000,
+        "median_impressions": 500.0,
+        "effective_impressions": 10000,
+        "metric_sample_counts": {
+          "replies": 20,
+          "profile_clicks": 20,
+          "attributed_follows": 20
+        },
+        "metric_coverage": {
+          "replies": {
+            "known_posts": 20,
+            "eligible_posts": 20,
+            "fraction": 1.0
+          },
+          "profile_clicks": {
+            "known_posts": 20,
+            "eligible_posts": 20,
+            "fraction": 1.0
+          },
+          "attributed_follows": {
+            "known_posts": 20,
+            "eligible_posts": 20,
+            "fraction": 1.0
+          }
+        },
+        "per_1000": {
+          "replies": 2.0,
+          "profile_clicks": 4.0,
+          "attributed_follows": 2.0
+        },
+        "robust_per_1000": {
+          "replies": 2.0,
+          "profile_clicks": 4.0,
+          "attributed_follows": 2.0
+        },
+        "shrunk_per_1000": {
+          "replies": 2.266667,
+          "profile_clicks": 4.533333,
+          "attributed_follows": 2.266667
+        },
+        "winsor_bounds": {
+          "replies": [
+            2.0,
+            2.0
+          ],
+          "profile_clicks": [
+            4.0,
+            4.0
+          ],
+          "attributed_follows": [
+            2.0,
+            2.0
+          ]
+        },
+        "score": 0.62963,
+        "new_sample_count": 20,
+        "confidence": "descriptive_only",
+        "reasons": [],
+        "post_ids": [
+          "hot_take-0",
+          "hot_take-1",
+          "hot_take-10",
+          "hot_take-11",
+          "hot_take-12",
+          "hot_take-13",
+          "hot_take-14",
+          "hot_take-15",
+          "hot_take-16",
+          "hot_take-17",
+          "hot_take-18",
+          "hot_take-19",
+          "hot_take-2",
+          "hot_take-3",
+          "hot_take-4",
+          "hot_take-5",
+          "hot_take-6",
+          "hot_take-7",
+          "hot_take-8",
+          "hot_take-9"
+        ]
+      },
+      {
+        "label": "tool_review",
+        "sample_count": 20,
+        "eligible_sample_count": 20,
+        "comparable_count": 20,
+        "publication_days": 10,
+        "total_impressions": 10000,
+        "median_impressions": 500.0,
+        "effective_impressions": 10000,
+        "metric_sample_counts": {
+          "replies": 20,
+          "profile_clicks": 20,
+          "attributed_follows": 20
+        },
+        "metric_coverage": {
+          "replies": {
+            "known_posts": 20,
+            "eligible_posts": 20,
+            "fraction": 1.0
+          },
+          "profile_clicks": {
+            "known_posts": 20,
+            "eligible_posts": 20,
+            "fraction": 1.0
+          },
+          "attributed_follows": {
+            "known_posts": 20,
+            "eligible_posts": 20,
+            "fraction": 1.0
+          }
+        },
+        "per_1000": {
+          "replies": 2.0,
+          "profile_clicks": 4.0,
+          "attributed_follows": 2.0
+        },
+        "robust_per_1000": {
+          "replies": 2.0,
+          "profile_clicks": 4.0,
+          "attributed_follows": 2.0
+        },
+        "shrunk_per_1000": {
+          "replies": 2.266667,
+          "profile_clicks": 4.533333,
+          "attributed_follows": 2.266667
+        },
+        "winsor_bounds": {
+          "replies": [
+            2.0,
+            2.0
+          ],
+          "profile_clicks": [
+            4.0,
+            4.0
+          ],
+          "attributed_follows": [
+            2.0,
+            2.0
+          ]
+        },
+        "score": 0.62963,
+        "new_sample_count": 20,
+        "confidence": "descriptive_only",
+        "reasons": [],
+        "post_ids": [
+          "tool_review-0",
+          "tool_review-1",
+          "tool_review-10",
+          "tool_review-11",
+          "tool_review-12",
+          "tool_review-13",
+          "tool_review-14",
+          "tool_review-15",
+          "tool_review-16",
+          "tool_review-17",
+          "tool_review-18",
+          "tool_review-19",
+          "tool_review-2",
+          "tool_review-3",
+          "tool_review-4",
+          "tool_review-5",
+          "tool_review-6",
+          "tool_review-7",
+          "tool_review-8",
+          "tool_review-9"
+        ]
+      },
+      {
+        "label": "life_discussion",
+        "sample_count": 20,
+        "eligible_sample_count": 20,
+        "comparable_count": 20,
+        "publication_days": 10,
+        "total_impressions": 10000,
+        "median_impressions": 500.0,
+        "effective_impressions": 10000,
+        "metric_sample_counts": {
+          "replies": 20,
+          "profile_clicks": 20,
+          "attributed_follows": 20
+        },
+        "metric_coverage": {
+          "replies": {
+            "known_posts": 20,
+            "eligible_posts": 20,
+            "fraction": 1.0
+          },
+          "profile_clicks": {
+            "known_posts": 20,
+            "eligible_posts": 20,
+            "fraction": 1.0
+          },
+          "attributed_follows": {
+            "known_posts": 20,
+            "eligible_posts": 20,
+            "fraction": 1.0
+          }
+        },
+        "per_1000": {
+          "replies": 2.0,
+          "profile_clicks": 4.0,
+          "attributed_follows": 2.0
+        },
+        "robust_per_1000": {
+          "replies": 2.0,
+          "profile_clicks": 4.0,
+          "attributed_follows": 2.0
+        },
+        "shrunk_per_1000": {
+          "replies": 2.266667,
+          "profile_clicks": 4.533333,
+          "attributed_follows": 2.266667
+        },
+        "winsor_bounds": {
+          "replies": [
+            2.0,
+            2.0
+          ],
+          "profile_clicks": [
+            4.0,
+            4.0
+          ],
+          "attributed_follows": [
+            2.0,
+            2.0
+          ]
+        },
+        "score": 0.62963,
+        "new_sample_count": 20,
+        "confidence": "descriptive_only",
+        "reasons": [],
+        "post_ids": [
+          "life_discussion-0",
+          "life_discussion-1",
+          "life_discussion-10",
+          "life_discussion-11",
+          "life_discussion-12",
+          "life_discussion-13",
+          "life_discussion-14",
+          "life_discussion-15",
+          "life_discussion-16",
+          "life_discussion-17",
+          "life_discussion-18",
+          "life_discussion-19",
+          "life_discussion-2",
+          "life_discussion-3",
+          "life_discussion-4",
+          "life_discussion-5",
+          "life_discussion-6",
+          "life_discussion-7",
+          "life_discussion-8",
+          "life_discussion-9"
+        ]
+      },
+      {
+        "label": "quote",
+        "sample_count": 20,
+        "eligible_sample_count": 20,
+        "comparable_count": 20,
+        "publication_days": 10,
+        "total_impressions": 10000,
+        "median_impressions": 500.0,
+        "effective_impressions": 10000,
+        "metric_sample_counts": {
+          "replies": 20,
+          "profile_clicks": 20,
+          "attributed_follows": 20
+        },
+        "metric_coverage": {
+          "replies": {
+            "known_posts": 20,
+            "eligible_posts": 20,
+            "fraction": 1.0
+          },
+          "profile_clicks": {
+            "known_posts": 20,
+            "eligible_posts": 20,
+            "fraction": 1.0
+          },
+          "attributed_follows": {
+            "known_posts": 20,
+            "eligible_posts": 20,
+            "fraction": 1.0
+          }
+        },
+        "per_1000": {
+          "replies": 2.0,
+          "profile_clicks": 4.0,
+          "attributed_follows": 2.0
+        },
+        "robust_per_1000": {
+          "replies": 2.0,
+          "profile_clicks": 4.0,
+          "attributed_follows": 2.0
+        },
+        "shrunk_per_1000": {
+          "replies": 2.266667,
+          "profile_clicks": 4.533333,
+          "attributed_follows": 2.266667
+        },
+        "winsor_bounds": {
+          "replies": [
+            2.0,
+            2.0
+          ],
+          "profile_clicks": [
+            4.0,
+            4.0
+          ],
+          "attributed_follows": [
+            2.0,
+            2.0
+          ]
+        },
+        "score": 0.62963,
+        "new_sample_count": 20,
+        "confidence": "descriptive_only",
+        "reasons": [],
+        "post_ids": [
+          "quote-0",
+          "quote-1",
+          "quote-10",
+          "quote-11",
+          "quote-12",
+          "quote-13",
+          "quote-14",
+          "quote-15",
+          "quote-16",
+          "quote-17",
+          "quote-18",
+          "quote-19",
+          "quote-2",
+          "quote-3",
+          "quote-4",
+          "quote-5",
+          "quote-6",
+          "quote-7",
+          "quote-8",
+          "quote-9"
+        ]
+      }
+    ],
+    "prior_per_1000": {
+      "replies": 3.6,
+      "profile_clicks": 7.2,
+      "attributed_follows": 3.6
+    },
+    "reasons": [],
+    "excluded_counts": {},
+    "exploration_floor_percent": 50,
+    "state": {
+      "scope": {
+        "account_id": "1234567890123456789",
+        "provider": "csv",
+        "options_hash": "d9c4bd89b16517fd563b4651c5908fdd972a4b60883103ed53d3758ffd4baf97",
+        "checkpoint_hours": 72,
+        "period_days": 28,
+        "snapshot_tolerance_hours": 24
+      },
+      "last_adjusted_at": "2026-10-18T00:00:00.000000+00:00",
+      "last_adjusted_evidence_hash": "151f656f167aa24794362aa8ce4848d263e8458e25f90def927d1ef01883280b",
+      "post_ids_at_last_adjustment": [
+        "ai_news-0",
+        "ai_news-1",
+        "ai_news-10",
+        "ai_news-11",
+        "ai_news-12",
+        "ai_news-13",
+        "ai_news-14",
+        "ai_news-15",
+        "ai_news-16",
+        "ai_news-17",
+        "ai_news-18",
+        "ai_news-19",
+        "ai_news-2",
+        "ai_news-3",
+        "ai_news-4",
+        "ai_news-5",
+        "ai_news-6",
+        "ai_news-7",
+        "ai_news-8",
+        "ai_news-9",
+        "hot_take-0",
+        "hot_take-1",
+        "hot_take-10",
+        "hot_take-11",
+        "hot_take-12",
+        "hot_take-13",
+        "hot_take-14",
+        "hot_take-15",
+        "hot_take-16",
+        "hot_take-17",
+        "hot_take-18",
+        "hot_take-19",
+        "hot_take-2",
+        "hot_take-3",
+        "hot_take-4",
+        "hot_take-5",
+        "hot_take-6",
+        "hot_take-7",
+        "hot_take-8",
+        "hot_take-9",
+        "life_discussion-0",
+        "life_discussion-1",
+        "life_discussion-10",
+        "life_discussion-11",
+        "life_discussion-12",
+        "life_discussion-13",
+        "life_discussion-14",
+        "life_discussion-15",
+        "life_discussion-16",
+        "life_discussion-17",
+        "life_discussion-18",
+        "life_discussion-19",
+        "life_discussion-2",
+        "life_discussion-3",
+        "life_discussion-4",
+        "life_discussion-5",
+        "life_discussion-6",
+        "life_discussion-7",
+        "life_discussion-8",
+        "life_discussion-9",
+        "quote-0",
+        "quote-1",
+        "quote-10",
+        "quote-11",
+        "quote-12",
+        "quote-13",
+        "quote-14",
+        "quote-15",
+        "quote-16",
+        "quote-17",
+        "quote-18",
+        "quote-19",
+        "quote-2",
+        "quote-3",
+        "quote-4",
+        "quote-5",
+        "quote-6",
+        "quote-7",
+        "quote-8",
+        "quote-9",
+        "tool_review-0",
+        "tool_review-1",
+        "tool_review-10",
+        "tool_review-11",
+        "tool_review-12",
+        "tool_review-13",
+        "tool_review-14",
+        "tool_review-15",
+        "tool_review-16",
+        "tool_review-17",
+        "tool_review-18",
+        "tool_review-19",
+        "tool_review-2",
+        "tool_review-3",
+        "tool_review-4",
+        "tool_review-5",
+        "tool_review-6",
+        "tool_review-7",
+        "tool_review-8",
+        "tool_review-9"
+      ]
+    },
+    "id": "6356259fb31046684947fc64f3309eb29a157a3f83e76f374e94e2953be78c01"
+  }
+}

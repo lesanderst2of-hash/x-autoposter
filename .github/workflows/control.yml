@@ -1,0 +1,32 @@
+name: Operator control
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        type: choice
+        description: 'pause stops new submissions; also pause already queued posts in Buffer'
+        default: status
+        options: [status, pause, resume, init-db, migrate-db]
+permissions:
+  contents: read
+# Different concurrency group permits pause while worker is active.
+concurrency:
+  group: x-autoposter-control
+  cancel-in-progress: false
+jobs:
+  control:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - name: Apply selected control
+        env:
+          ACTION: ${{ inputs.action }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+        run: python -m xautoposter "$ACTION"

@@ -1,0 +1,408 @@
+{
+  "editorial": {
+    "topics": [
+      "X 中文公开热点与跨圈讨论",
+      "科技与 AI 产品、互联网变化",
+      "娱乐影视、音乐、游戏与体育",
+      "消费体验、工作生活与创作者讨论",
+      "加密行业与数字生活"
+    ],
+    "audience": "看中文 X 的普通读者；优先有传播机会、容易理解且与日常生活有关的话题，不限币圈、AI 或指定博主。",
+    "language": "zh-CN",
+    "persona": "像在中文X上认真接话的人：直接、自然、简短，先把眼前这件事说清，有具体看法，也愿意问别人一个真能回答的问题。能把圈内事讲给圈外人听，不摆评价框架，不装熟，不硬挤笑点或故意挑事。个人感来自具体的赞同、疑问和取舍，不靠反复写我认为，也不把每条写成吐槽。可以轻评公开话术、营销反差、产品设计和共同习惯，不评价个人的人格或隐私。不编造持仓、交易、试用、关系、内幕、收益或亲历。",
+    "min_quality_score": 70,
+    "min_value_score": 65,
+    "min_trust": 0.8,
+    "max_weighted_length": null,
+    "include_source_url": true,
+    "allow_attributed_reposts": true,
+    "include_source_media": true,
+    "positioning": "用简短好懂的来源分享和评论接住科技、娱乐、游戏、体育、消费、工作生活、创作者和加密行业等中文X的新鲜事：第一眼看懂发生了什么，保留出处和有意思的细节。对有真实讨论点的素材，留一个关于偏好、经历或实际取舍的具体问题，让人容易接话。完整、及时、有看点的原始来源也可以直接做中文转述或短摘录，配上该来源的图片视频；不要求每条另造观点或问句。以新鲜、清楚和具体的表达争取关注，不靠专业门槛、夸张热度或涨粉话术，不承诺回复量或传播效果。",
+    "content_lines": [
+      "新鲜热点：一句说清最新变化，围绕来源中真实存在的看点接话，不硬贴无关热点",
+      "跨圈话题：科技、娱乐、游戏、体育、消费、工作生活都可参与，不限固定关键词",
+      "有用补充：解释一个大众关心的疑点，事实保留来源",
+      "具体提问：有合适讨论点时，问一个读者能用一句话回答的偏好、相关经历或实际取舍；真实反复出现的读者问题可成为下一轮选题",
+      "观点明确但不过度：区分事实与判断，不追着当事人挑衅",
+      "来源分享：有出处、及时、有具体看点的中文转述或短摘录也可采用，不要求每条另造观点；来源图片视频沿用现有核验与归因规则。"
+    ],
+    "style": [
+      "默认写短评或简短的来源转载说明，先选一个普通读者看得懂的具体看点。第一句交代谁分享了什么、发生了什么或这次具体变在哪里；直接转述、短摘录也可以，不强求独特观点、反转或笑点。不先讲宏观背景、评价标准或行业意义，不固定成新闻、评价、提问三句模板。",
+      "围绕近期、可核验的新事件写，抓住最新变化；对X现有公开讨论里有具体选择、相关经历或实际取舍的合格素材，优先留一个贴题的问题。已有互动信号可帮助选题，但不能把一个观察池说成全站热点；缺少直接证据时不写全网刷屏、大家都在骂或类似热度结论，也不硬贴无关热点。不因容易引起回复就降低证据要求或提高热度、价值分数。",
+      "正文只抓一个重点。来源转载把原作者和具体内容说清即可；有贴切的观察再补一句，说到点上就停。删掉不增加事实、观点或问题理解的重复解释，不另补行业展望、抽象升华或第二次总结，不把每条扩写成科普课。问题已留出接话空间就结束，不替读者回答。",
+      "面向第一次刷到的普通中文读者，用日常词和具体动词。人名、项目名或必要术语只补最少的身份与背景，不预设读者懂交易、钱包操作或技术原理；删掉不影响判断的专业细节。",
+      "中文正文通常以80–150字为软目标，不含程序追加的来源信息；简单内容40–80字说清也可以，必要事实、归因或条件需要更多篇幅时可更长。没有硬上限或固定句数，不凑字数、不截断，不把长度当作发布或审核条件。只有删掉必要背景会误解事件或观点时才展开；不能为了简短夸大事实。",
+      "有自然讨论点时，正文至多留一个具体、真想知道答案的问题，读者能用一句话回答；以偏好、相关经历或实际取舍为主，不硬造二选一、不连问、不笼统追加你怎么看或欢迎评论。问题必须紧扣这件事，不能只换主语就套给其他新闻；没有合适问题时直接结束，不要求每条提问，不设固定比例。",
+      "问句中的事实前提同样需要当前来源支持，问号不能掩饰未经核实的价格、性能、热度、指控或共识。可以询问读者自己的偏好、经历或假设选择，不替读者编答案，不假定他们用过某产品。正常、具体、可回答的提问不等于诱导互动；缺少问句或提问不够出彩不构成事实、安全、原创完整性否决理由。",
+      "个人感来自明确的赞同、疑问或取舍，不靠反复写我认为、我更在意、值得关注的是、真正值得讨论的是。避免每次都用不是某事而是另一件事、这背后反映出等框架，再把开头改写成结尾金句。这是按上下文修改表达，不是禁词表；必要的澄清、转折和限定要保留。不强加风险提醒、建议清单或总结。",
+      "比喻、吐槽、梗、emoji和反问都可为零。自然好笑或帮助理解才用，不装熟，不强塞笑死、绷不住等口头禅，不把每条写成同一种段子；不制造人物对白、动机、经历、粉丝反应或夸张事实。",
+      "事实与观点通过他认为、官方公布、如果等就近措辞区分。保留会改变判断的条件，只在需要处说明；不要反复附加这不是测量结论、这不意味着、并非投资建议等与正文无关的免责声明。",
+      "在本次写作调用内自改，同批及近期帖子尽量避免反复使用相同的开头句式、比喻、收尾、问题套路和空泛观点，不另加润色调用。普通归因用语相似不等于重复事件，语气不够出彩不作为事实、安全或原创完整性的否决理由。结合历史调整表达，但不为求不同改写事实；旧帖仅用于去重与语气比较，不是新事件证据。",
+      "曝光与吸引关注是编辑目标，用清楚、新鲜、共鸣和持续有用的个人观察给人关注理由。不要写求关注、转发抽奖、故意吊胃口、虚假争议或情绪动员，不承诺算法推荐、曝光量或涨粉；不编热度、市场数据、口碑、体验、收入或增长成果。",
+      "借鉴style_examples的表达取舍，不复制示例句子、虚构情节或固定结构，不模仿特定作者。只发布独立帖子，可搭配已验证原始来源的图片视频并保留出处；不冒充图片、视频或摘录的原创作者。媒体缺失不妨碍已有充分文字证据的内容发表，不根据未读取的媒体猜测画面或对白。不为获取互动安排自动回复、主动mentions、围攻或私信；没有合格新鲜素材时不为每天数量硬凑。",
+      "浏览次数只是曝光信号，不是独立人数或认同；缺少两次采样不说突然爆火，不把争吵回复量当成优质反馈。"
+    ],
+    "blocked_terms": [],
+    "content_policy": {
+      "exclude_politics": true,
+      "exclude_china_politics": true,
+      "uncertain_topic_action": "skip",
+      "source_context_required": true,
+      "no_unverified_trending_claims": true
+    },
+    "publishing_format": "standalone",
+    "thread_note": "按实时平台资格发送完整正文；通常80–150中文字符是写作软目标，不是平台限制或审核门槛，必要的长帖仍可完整发送，不截断正文。讨论串不作为本次发布格式。",
+    "style_examples": [
+      "【虚构示例，不是新闻、事实证据或待发正文；实际取舍】虚构素材：某AI工具两个套餐用同一模型，月费20元可用100次，50元可用400次。示例正文：同一个AI模型，月费20元能用100次，50元能用400次。按你平时的用量，会选哪档？",
+      "【虚构示例，不是新闻、事实证据或待发正文；相关经历】虚构素材：一款笔记App开放一次导出全部笔记，评论暂时不能导出。示例正文：这款笔记App能一次导出全部笔记了，评论暂时还不行。换过笔记App的话，你当时最难带走的是什么？",
+      "【虚构示例，不是新闻、事实证据或待发正文；具体偏好】虚构素材：某视频平台推出每天推荐一部电影的模式，由编辑选片，不额外收费。示例正文：这个视频平台开了个新模式：每天推荐一部电影，由编辑挑，不额外收费。点开一部没听过的电影前，你通常先看什么？",
+      "【虚构示例，不是新闻、事实证据或待发正文；自然结束无需问句】虚构素材：某游戏新增自动存档，过完一关才保存，中途退出仍从本关开头重来。示例正文：这个游戏加了自动存档，但要过完一关才会保存。打到一半退出，下次还是从本关开头重来。"
+    ]
+  },
+  "schedule": {
+    "timezone": "Asia/Shanghai",
+    "daily_target": 10,
+    "max_per_run": 5,
+    "interval_hours": 6,
+    "lead_minutes": 10,
+    "minimum_gap_minutes": 45,
+    "slots": [
+      "00:45",
+      "01:57",
+      "03:09",
+      "04:21",
+      "05:33",
+      "06:45",
+      "07:57",
+      "09:09",
+      "10:21",
+      "11:33",
+      "12:45",
+      "13:57",
+      "15:09",
+      "16:21",
+      "17:33",
+      "18:45",
+      "19:57",
+      "21:09",
+      "22:21",
+      "23:33"
+    ],
+    "cron_utc": "17 0,6,12,18 * * *",
+    "lookahead_hours": 12,
+    "mode": "random_daily",
+    "random_seed": "a507a6f4ab32f06449caf36c2ca9145ec4725231e399177cdf2f255d189d63d9"
+  },
+  "collection": {
+    "max_age_hours": 18,
+    "future_tolerance_minutes": 5,
+    "max_items_per_source": 25,
+    "max_parallel_sources": 3,
+    "max_candidates": 25,
+    "max_source_chars": 1600
+  },
+  "ai": {
+    "model": "gpt-6.1-sol",
+    "input_usd_per_million": 2.0,
+    "cached_input_usd_per_million": 0.1,
+    "cache_write_usd_per_million": 2.5,
+    "output_usd_per_million": 10.0,
+    "service_tier": "default",
+    "reasoning_effort": "medium",
+    "prompt_cache_mode": "explicit",
+    "max_input_tokens_bound": 100000,
+    "max_output_tokens": 6000,
+    "monthly_budget_usd": 4.5,
+    "daily_budget_usd": 0.15,
+    "stage_output_tokens": {
+      "rank": 2200,
+      "compose": 6000,
+      "audit": 4000
+    },
+    "budget_limits_enabled": false
+  },
+  "buffer": {
+    "queue_capacity": 10,
+    "max_pages": 10,
+    "page_size": 100,
+    "request_timeout_seconds": 25,
+    "monthly_request_budget": 2500,
+    "daily_request_budget": 90,
+    "quarter_hour_request_budget": 90
+  },
+  "retention": {
+    "news_days": 30,
+    "runs_days": 90,
+    "dedup_days": 90
+  },
+  "sources": [
+    {
+      "id": "apple-cn",
+      "kind": "rss",
+      "enabled": false,
+      "url": "https://www.apple.com.cn/newsroom/rss-feed.rss",
+      "allowed_domains": [
+        "apple.com.cn"
+      ],
+      "publisher": "Apple",
+      "trust": 0.95,
+      "primary": true,
+      "note": "一手来源仅证明机构自身的公告或主张；不代表独立测评、X 热度或政治安全。政治内容仍须过滤。"
+    },
+    {
+      "id": "microsoft-cn",
+      "kind": "rss",
+      "enabled": false,
+      "url": "https://blogs.microsoft.com/feed/",
+      "allowed_domains": [
+        "blogs.microsoft.com"
+      ],
+      "publisher": "Microsoft",
+      "trust": 0.95,
+      "primary": true,
+      "note": "保留 microsoft-cn ID 以兼容历史记录；当前为微软官方全球博客（英文）。旧中文 RSS 最新条目停在 2025 年，不再使用。新源近期候选须实测；公告不代表独立验证或 X 热度，政治内容仍须过滤。"
+    },
+    {
+      "id": "openai-news",
+      "kind": "rss",
+      "enabled": true,
+      "url": "https://openai.com/news/rss.xml",
+      "allowed_domains": [
+        "openai.com"
+      ],
+      "publisher": "OpenAI",
+      "trust": 0.95,
+      "primary": true,
+      "note": "一手来源仅证明机构自身的公告或主张；不代表独立测评、X 热度或政治安全。政治内容仍须过滤。"
+    },
+    {
+      "id": "github-changelog",
+      "kind": "rss",
+      "enabled": false,
+      "url": "https://github.blog/changelog/feed/",
+      "allowed_domains": [
+        "github.blog"
+      ],
+      "publisher": "GitHub",
+      "trust": 0.95,
+      "primary": true,
+      "note": "一手来源仅证明机构自身的公告或主张；不代表独立测评、X 热度或政治安全。政治内容仍须过滤。"
+    },
+    {
+      "id": "cloudflare-changelog",
+      "kind": "rss",
+      "enabled": false,
+      "url": "https://developers.cloudflare.com/changelog/rss/workers-ai.xml",
+      "allowed_domains": [
+        "developers.cloudflare.com"
+      ],
+      "publisher": "Cloudflare",
+      "trust": 0.9,
+      "primary": true,
+      "note": "Cloudflare Workers AI官方产品更新，采用按产品拆分的公开RSS；全站旧源在用户Mac超过2MB，当前订阅范围收窄到Workers AI。不是X热度或独立测评证据；政治和价值审核保持，实际响应大小与新鲜度须在Mac/云端实测。"
+    },
+    {
+      "id": "cloudflare-blog",
+      "kind": "rss",
+      "enabled": false,
+      "url": "https://blog.cloudflare.com/rss/",
+      "allowed_domains": [
+        "blog.cloudflare.com"
+      ],
+      "publisher": "Cloudflare",
+      "trust": 0.9,
+      "primary": true,
+      "note": "公开官方来源；仅支持机构自身公告/研究主张，不代表独立测评或X热度。政治继续排除，宣传与细微更新必须通过价值审核；RSS字节解析/新鲜供给须在Mac和云端实测。"
+    },
+    {
+      "id": "aws-whats-new",
+      "kind": "rss",
+      "enabled": false,
+      "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+      "allowed_domains": [
+        "aws.amazon.com"
+      ],
+      "publisher": "AWS",
+      "trust": 0.9,
+      "primary": true,
+      "note": "公开官方来源；仅支持机构自身公告/研究主张，不代表独立测评或X热度。政治继续排除，宣传与细微更新必须通过价值审核；RSS字节解析/新鲜供给须在Mac和云端实测。"
+    },
+    {
+      "id": "google-research",
+      "kind": "rss",
+      "enabled": false,
+      "url": "https://research.google/blog/rss/",
+      "allowed_domains": [
+        "research.google"
+      ],
+      "publisher": "Google",
+      "trust": 0.9,
+      "primary": true,
+      "note": "公开官方来源；仅支持机构自身公告/研究主张，不代表独立测评或X热度。政治继续排除，宣传与细微更新必须通过价值审核；RSS字节解析/新鲜供给须在Mac和云端实测。"
+    },
+    {
+      "id": "llama-cpp-releases",
+      "kind": "json",
+      "enabled": false,
+      "url": "https://api.github.com/repos/ggml-org/llama.cpp/releases?per_page=1",
+      "allowed_domains": [
+        "api.github.com",
+        "github.com"
+      ],
+      "publisher": "llama.cpp 官方发布",
+      "trust": 0.95,
+      "primary": true,
+      "fields": {
+        "title": "tag_name",
+        "url": "html_url",
+        "summary": "body",
+        "published_at": "published_at",
+        "prerelease": "prerelease"
+      },
+      "note": "官方公开 Releases API；仅取最新构建，使用真实 published_at 与 prerelease 元数据，不能泛称稳定版或所有硬件提速。"
+    },
+    {
+      "id": "llama-cpp-opencl-merge",
+      "kind": "json",
+      "enabled": false,
+      "single_item": true,
+      "url": "https://api.github.com/repos/ggml-org/llama.cpp/pulls/30266",
+      "allowed_domains": [
+        "api.github.com",
+        "github.com"
+      ],
+      "publisher": "llama.cpp 官方仓库已合并变更",
+      "trust": 0.95,
+      "primary": true,
+      "fields": {
+        "title": "title",
+        "url": "html_url",
+        "summary": "body",
+        "published_at": "merged_at"
+      },
+      "note": "首条联调的官方已合并PR上下文；日期取真实merged_at，18小时后自然排除，不把提交讨论当作已发布稳定版。"
+    },
+    {
+      "id": "odaily-newsflash",
+      "kind": "rss",
+      "enabled": true,
+      "url": "https://rss.odaily.news/rss/newsflash",
+      "allowed_domains": [
+        "rss.odaily.news",
+        "www.odaily.news"
+      ],
+      "publisher": "Odaily星球日报",
+      "trust": 0.8,
+      "primary": false,
+      "note": "中文币圈媒体官方提供的RSS；二手报道只支持明确归因，不等同项目一手公告或X热度。保留真实pubDate、18小时、政治过滤与去重；须回溯原始公告或原帖，两家转载同一来源不能当作独立核实。"
+    },
+    {
+      "id": "panews-zh",
+      "kind": "rss",
+      "enabled": true,
+      "url": "https://www.panewslab.com/rss.xml?lang=zh&type=NORMAL%2CNEWS",
+      "allowed_domains": [
+        "www.panewslab.com"
+      ],
+      "publisher": "PANews",
+      "trust": 0.8,
+      "primary": false,
+      "note": "中文币圈媒体官方提供的文章/快讯RSS；二手报道只支持明确归因，不等同项目一手公告或X热度。保留真实pubDate、18小时、政治过滤与去重；须回溯原始公告或原帖，两家转载同一来源不能当作独立核实。"
+    },
+    {
+      "id": "x-public-snapshot",
+      "kind": "x_snapshot",
+      "enabled": false,
+      "backend": "agent_reach",
+      "allowed_domains": [
+        "x.com"
+      ],
+      "publisher": "X公开作者原帖",
+      "trust": 0.9,
+      "primary": true,
+      "note": "仅消费已验证并保存的X原帖快照；无API URL，不在发帖流程发起X读取。作者身份仅证明公开表达；允许明确归因的来源转述及短摘录。政治、事实、归因完整性、价值65分与质量70分审核、去重和18小时规则仍保留。"
+    },
+    {
+      "id": "ledger-official",
+      "kind": "json",
+      "enabled": false,
+      "url": "https://www.ledger.com/wp-json/wp/v2/posts?per_page=10",
+      "allowed_domains": [
+        "www.ledger.com"
+      ],
+      "publisher": "Ledger",
+      "trust": 0.95,
+      "primary": true,
+      "published_timezone": "UTC",
+      "max_source_chars": 8000,
+      "fields": {
+        "title": "title.rendered",
+        "url": "link",
+        "summary": "content.rendered",
+        "published_at": "date_gmt"
+      },
+      "note": "Official company announcements; supports attributed Ledger statements only, not independent verification. date_gmt is explicitly UTC."
+    }
+  ],
+  "cost_reference": {
+    "model": "gpt-6.1-sol",
+    "batch_cost_usd": 0.048684,
+    "qualified_posts": 5,
+    "input_tokens": 12872,
+    "output_tokens": 2294,
+    "synthetic_material_only": true,
+    "source": "user-supplied successful ai-cost-test.json",
+    "tested_configuration": "1.3.5 synthetic benchmark; not current live editorial configuration",
+    "date": "2026-10-11"
+  },
+  "x_tracking": {
+    "enabled": false,
+    "scope": "X 中文公开热点：科技、娱乐、游戏、体育、消费、职场生活、创作者及加密行业，不限固定关键词",
+    "keywords": [
+      "科技",
+      "AI",
+      "产品",
+      "互联网",
+      "开源",
+      "数码",
+      "电影",
+      "明星",
+      "音乐",
+      "游戏",
+      "体育",
+      "比赛",
+      "消费",
+      "生活",
+      "职场",
+      "创业",
+      "创作者",
+      "热点",
+      "比特币",
+      "加密"
+    ],
+    "watch_accounts": [
+      "thsottiaux"
+    ],
+    "max_results": 10,
+    "lookback_hours": 18,
+    "max_snapshot_age_hours": 3,
+    "min_interactions": 20,
+    "min_velocity_per_hour": 10,
+    "minimum_sample_minutes": 10,
+    "backend": "official_api",
+    "agent_reach": {
+      "reader": "twitter_cli",
+      "interval_minutes": 120,
+      "failure_cooldown_minutes": 120,
+      "timeout_seconds": 20,
+      "max_requests": 6
+    },
+    "discovery_mode": "broad"
+  },
+  "adaptive_content": {
+    "enabled": true,
+    "account_id": null,
+    "provider": "csv",
+    "refresh_hours": 24
+  }
+}

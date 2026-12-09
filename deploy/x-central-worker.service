@@ -1,0 +1,33 @@
+[Unit]
+Description=X central content worker (unprivileged)
+Wants=network-online.target
+After=network-online.target x-central-manager.service
+
+[Service]
+Type=simple
+User=xautoposter
+Group=xautoposter
+WorkingDirectory=/var/lib/xautoposter
+EnvironmentFile=/etc/xautoposter/central-runtime.env
+EnvironmentFile=/etc/xautoposter/central-provider.env
+LoadCredential=postbox-github-read-token:/etc/xautoposter-deploy/github-read-token
+LoadCredential=postbox-target:/etc/xautoposter/postbox-target.json
+Environment=PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1 PYTHONSAFEPATH=1 CENTRAL_MANAGER_SOCKET=/run/x-central-manager/control.sock
+ExecStart=/usr/bin/python3 /usr/local/lib/xautoposter-central/launch.py --lane business
+Restart=on-failure
+RestartSec=10s
+TimeoutStopSec=20s
+KillMode=control-group
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/xautoposter
+RestrictSUIDSGID=true
+MemoryHigh=500M
+MemoryMax=650M
+TasksMax=64
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,62 @@
+{
+  "mode": "offline",
+  "platform": "Linux",
+  "architecture": "x86_64",
+  "offline_ready": true,
+  "checks": [
+    {
+      "name": "python",
+      "state": "passed",
+      "message": "Python 3.12.14；要求 3.11 或以上。",
+      "required": true
+    },
+    {
+      "name": "configuration",
+      "state": "passed",
+      "message": "本地配置格式与参数校验通过。",
+      "required": true
+    },
+    {
+      "name": "timezone",
+      "state": "passed",
+      "message": "IANA 时区数据可用。",
+      "required": true
+    },
+    {
+      "name": "local_write",
+      "state": "passed",
+      "message": "项目配置目录可写，临时 SQLite 可用；检查文件已清理。",
+      "required": true
+    },
+    {
+      "name": "web_assets",
+      "state": "passed",
+      "message": "控制台页面资源完整。",
+      "required": true
+    },
+    {
+      "name": "postgres_driver",
+      "state": "passed",
+      "message": "PostgreSQL 驱动已安装；未验证数据库连接。",
+      "required": false
+    },
+    {
+      "name": "editorial",
+      "state": "pending",
+      "message": "主题或受众尚未填写，可在运营设置中修改；不影响离线演练。",
+      "required": false
+    },
+    {
+      "name": "sources",
+      "state": "pending",
+      "message": "信息源尚未启用；离线演练使用虚构素材。",
+      "required": false
+    }
+  ],
+  "environment_file_read": false,
+  "accounts_checked": false,
+  "network_calls": 0,
+  "billable_calls": 0,
+  "real_posts": 0,
+  "note": "自检只验证本地启动条件，不证明云端部署或真实 API 可用。"
+}

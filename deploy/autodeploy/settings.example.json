@@ -1,0 +1,13 @@
+{
+  "repository": "lesanderst2of-hash/x-",
+  "branch": "main",
+  "release_root": "/opt/xautoposter-deploy",
+  "state_root": "/var/lib/xautoposter-deploy",
+  "production_config": "/var/lib/xautoposter/config/settings.json",
+  "release_lock": "/var/lib/xautoposter/release.lock",
+  "hourly_lock": "/var/lib/xautoposter/hourly.lock",
+  "stable_seconds": 120,
+  "github_read_access_approved": false,
+  "approved_bootstrap_sha": null,
+  "publish_status_to_existing_db": false
+}

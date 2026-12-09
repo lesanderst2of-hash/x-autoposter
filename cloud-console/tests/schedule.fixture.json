@@ -1,0 +1,1088 @@
+{
+  "version": 2,
+  "source": "Python xautoposter.scheduling.daily_slots and daily_quiet_window; public fixture seeds only, no config or credentials read",
+  "hash_format": "366 concatenated ASCII lines: YYYY-MM-DD=HH:MM,HH:MM,...\\n",
+  "cases": [
+    {
+      "schedule": {
+        "mode": "random_daily",
+        "timezone": "Asia/Shanghai",
+        "random_seed": "0123456789abcdef0123456789abcdef",
+        "daily_target": 1,
+        "minimum_gap_minutes": 1136
+      },
+      "start_date": "2028-01-01",
+      "days": 366,
+      "plans_sha256": "48fc2e44898992e51ec61b528a3f211996e101ba3a71b54ab56ebf2eb0d20067",
+      "first_slots": [
+        "14:32"
+      ],
+      "last_slots": [
+        "14:31"
+      ],
+      "first_quiet_window": {
+        "start": "04:23",
+        "end": "09:23",
+        "duration_minutes": 300
+      },
+      "last_quiet_window": {
+        "start": "08:17",
+        "end": "13:17",
+        "duration_minutes": 300
+      },
+      "quiet_windows_sha256": "f0946e7c98c799cd8252acf112aa8cbf64bdfa66cb8db52aa5126951f0160d4b"
+    },
+    {
+      "schedule": {
+        "mode": "random_daily",
+        "timezone": "Asia/Shanghai",
+        "random_seed": "ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789",
+        "daily_target": 2,
+        "minimum_gap_minutes": 45
+      },
+      "start_date": "2028-01-01",
+      "days": 366,
+      "plans_sha256": "3f708c3f6bed6b63b69b269c39ef842f10a21f9c19be56e8ed380c6c9bc59193",
+      "first_slots": [
+        "02:54",
+        "13:21"
+      ],
+      "last_slots": [
+        "13:19",
+        "23:32"
+      ],
+      "first_quiet_window": {
+        "start": "17:14",
+        "end": "22:14",
+        "duration_minutes": 300
+      },
+      "last_quiet_window": {
+        "start": "04:25",
+        "end": "09:25",
+        "duration_minutes": 300
+      },
+      "quiet_windows_sha256": "e684f64269d727d2212d9d9f8d4217e18c2dc814699e763f1d0e53e2f6531798"
+    },
+    {
+      "schedule": {
+        "mode": "random_daily",
+        "timezone": "Asia/Shanghai",
+        "random_seed": "13579bdf02468ace13579bdf02468ace13579bdf02468ace13579bdf02468ace13579bdf02468ace13579bdf02468ace13579bdf02468ace13579bdf02468ace",
+        "daily_target": 3,
+        "minimum_gap_minutes": 1
+      },
+      "start_date": "2028-01-01",
+      "days": 366,
+      "plans_sha256": "1e4fb0fef9e33bbb48b217b6d3c51083368a52d804ffe7bb3c34bb951eef02be",
+      "first_slots": [
+        "01:33",
+        "12:30",
+        "17:56"
+      ],
+      "last_slots": [
+        "04:01",
+        "07:31",
+        "17:54"
+      ],
+      "first_quiet_window": {
+        "start": "02:53",
+        "end": "07:53",
+        "duration_minutes": 300
+      },
+      "last_quiet_window": {
+        "start": "18:05",
+        "end": "23:05",
+        "duration_minutes": 300
+      },
+      "quiet_windows_sha256": "90bb17e99beeb324eff3cadcdcfe0b3c34d6b526a89859599c4a15ceb1bdac1b"
+    },
+    {
+      "schedule": {
+        "mode": "random_daily",
+        "timezone": "Asia/Shanghai",
+        "random_seed": "0123456789abcdef0123456789abcdef",
+        "daily_target": 4,
+        "minimum_gap_minutes": 45
+      },
+      "start_date": "2028-01-01",
+      "days": 366,
+      "plans_sha256": "1b85db30610d7986ebf68e7f84087bfeeadb64c5dada6e73066b68bad5c63bcd",
+      "first_slots": [
+        "02:53",
+        "13:09",
+        "18:11",
+        "19:51"
+      ],
+      "last_slots": [
+        "02:31",
+        "13:34",
+        "17:22",
+        "21:02"
+      ],
+      "first_quiet_window": {
+        "start": "04:23",
+        "end": "09:23",
+        "duration_minutes": 300
+      },
+      "last_quiet_window": {
+        "start": "08:17",
+        "end": "13:17",
+        "duration_minutes": 300
+      },
+      "quiet_windows_sha256": "f0946e7c98c799cd8252acf112aa8cbf64bdfa66cb8db52aa5126951f0160d4b"
+    },
+    {
+      "schedule": {
+        "mode": "random_daily",
+        "timezone": "Asia/Shanghai",
+        "random_seed": "ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789",
+        "daily_target": 5,
+        "minimum_gap_minutes": 45
+      },
+      "start_date": "2028-01-01",
+      "days": 366,
+      "plans_sha256": "196c3b03748a3bb380aedd9dfe4d1690d55dfb303d2e79ba38e446c18c13ac96",
+      "first_slots": [
+        "01:01",
+        "05:03",
+        "08:25",
+        "14:13",
+        "16:08"
+      ],
+      "last_slots": [
+        "02:22",
+        "11:20",
+        "13:01",
+        "18:21",
+        "22:08"
+      ],
+      "first_quiet_window": {
+        "start": "17:14",
+        "end": "22:14",
+        "duration_minutes": 300
+      },
+      "last_quiet_window": {
+        "start": "04:25",
+        "end": "09:25",
+        "duration_minutes": 300
+      },
+      "quiet_windows_sha256": "e684f64269d727d2212d9d9f8d4217e18c2dc814699e763f1d0e53e2f6531798"
+    },
+    {
+      "schedule": {
+        "mode": "random_daily",
+        "timezone": "Asia/Shanghai",
+        "random_seed": "13579bdf02468ace13579bdf02468ace13579bdf02468ace13579bdf02468ace13579bdf02468ace13579bdf02468ace13579bdf02468ace13579bdf02468ace",
+        "daily_target": 6,
+        "minimum_gap_minutes": 45
+      },
+      "start_date": "2028-01-01",
+      "days": 366,
+      "plans_sha256": "8c6e469b6850d23ed7ba68d967412620beb435091275dc96ff8f80c8bb655202",
+      "first_slots": [
+        "01:09",
+        "09:08",
+        "11:50",
+        "16:49",
+        "20:25",
+        "23:30"
+      ],
+      "last_slots": [
+        "02:23",
+        "04:08",
+        "08:14",
+        "10:05",
+        "15:07",
+        "23:23"
+      ],
+      "first_quiet_window": {
+        "start": "02:53",
+        "end": "07:53",
+        "duration_minutes": 300
+      },
+      "last_quiet_window": {
+        "start": "18:05",
+        "end": "23:05",
+        "duration_minutes": 300
+      },
+      "quiet_windows_sha256": "90bb17e99beeb324eff3cadcdcfe0b3c34d6b526a89859599c4a15ceb1bdac1b"
+    },
+    {
+      "schedule": {
+        "mode": "random_daily",
+        "timezone": "Asia/Shanghai",
+        "random_seed": "0123456789abcdef0123456789abcdef",
+        "daily_target": 7,
+        "minimum_gap_minutes": 45
+      },
+      "start_date": "2028-01-01",
+      "days": 366,
+      "plans_sha256": "4af5b32cd3d79145625a6b53245fe5d6a618c4bf681e86beca9b3748adab369c",
+      "first_slots": [
+        "01:38",
+        "09:36",
+        "12:28",
+        "13:39",
+        "16:43",
+        "19:31",
+        "22:36"
+      ],
+      "last_slots": [
+        "01:27",
+        "04:49",
+        "07:04",
+        "14:14",
+        "16:39",
+        "20:50",
+        "23:33"
+      ],
+      "first_quiet_window": {
+        "start": "04:23",
+        "end": "09:23",
+        "duration_minutes": 300
+      },
+      "last_quiet_window": {
+        "start": "08:17",
+        "end": "13:17",
+        "duration_minutes": 300
+      },
+      "quiet_windows_sha256": "f0946e7c98c799cd8252acf112aa8cbf64bdfa66cb8db52aa5126951f0160d4b"
+    },
+    {
+      "schedule": {
+        "mode": "random_daily",
+        "timezone": "Asia/Shanghai",
+        "random_seed": "ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789",
+        "daily_target": 8,
+        "minimum_gap_minutes": 45
+      },
+      "start_date": "2028-01-01",
+      "days": 366,
+      "plans_sha256": "e4248c65f6098285d9487a2cfde3e97d4a6650b222070c6344700973abe61d0b",
+      "first_slots": [
+        "00:41",
+        "03:11",
+        "05:20",
+        "08:42",
+        "10:10",
+        "12:45",
+        "16:01",
+        "23:06"
+      ],
+      "last_slots": [
+        "01:22",
+        "03:49",
+        "10:08",
+        "13:17",
+        "15:39",
+        "17:48",
+        "20:37",
+        "22:55"
+      ],
+      "first_quiet_window": {
+        "start": "17:14",
+        "end": "22:14",
+        "duration_minutes": 300
+      },
+      "last_quiet_window": {
+        "start": "04:25",
+        "end": "09:25",
+        "duration_minutes": 300
+      },
+      "quiet_windows_sha256": "e684f64269d727d2212d9d9f8d4217e18c2dc814699e763f1d0e53e2f6531798"
+    },
+    {
+      "schedule": {
+        "mode": "random_daily",
+        "timezone": "Asia/Shanghai",
+        "random_seed": "13579bdf02468ace13579bdf02468ace13579bdf02468ace13579bdf02468ace13579bdf02468ace13579bdf02468ace13579bdf02468ace13579bdf02468ace",
+        "daily_target": 9,
+        "minimum_gap_minutes": 45
+      },
+      "start_date": "2028-01-01",
+      "days": 366,
+      "plans_sha256": "4dc806f6385376b5f56cca8d9edcdde82f1bc0f7791510e7d4e0d3ebf26cf648",
+      "first_slots": [
+        "00:45",
+        "02:47",
+        "09:39",
+        "12:41",
+        "15:02",
+        "17:05",
+        "18:41",
+        "20:22",
+        "22:48"
+      ],
+      "last_slots": [
+        "01:23",
+        "02:47",
+        "05:54",
+        "07:28",
+        "08:55",
+        "11:58",
+        "14:08",
+        "16:19",
+        "18:03"
+      ],
+      "first_quiet_window": {
+        "start": "02:53",
+        "end": "07:53",
+        "duration_minutes": 300
+      },
+      "last_quiet_window": {
+        "start": "18:05",
+        "end": "23:05",
+        "duration_minutes": 300
+      },
+      "quiet_windows_sha256": "90bb17e99beeb324eff3cadcdcfe0b3c34d6b526a89859599c4a15ceb1bdac1b"
+    },
+    {
+      "schedule": {
+        "mode": "random_daily",
+        "timezone": "Asia/Shanghai",
+        "random_seed": "0123456789abcdef0123456789abcdef",
+        "daily_target": 10,
+        "minimum_gap_minutes": 45
+      },
+      "start_date": "2028-01-01",
+      "days": 366,
+      "plans_sha256": "40acd3436ff869dc4607c8c4c85788fcb0b0180b2514fa4c34a75d2d1e3ab756",
+      "first_slots": [
+        "00:30",
+        "02:46",
+        "09:44",
+        "12:01",
+        "13:12",
+        "15:20",
+        "17:08",
+        "19:12",
+        "21:26",
+        "23:18"
+      ],
+      "last_slots": [
+        "01:27",
+        "02:58",
+        "04:36",
+        "06:07",
+        "14:07",
+        "15:45",
+        "17:52",
+        "19:45",
+        "20:58",
+        "22:33"
+      ],
+      "first_quiet_window": {
+        "start": "04:23",
+        "end": "09:23",
+        "duration_minutes": 300
+      },
+      "last_quiet_window": {
+        "start": "08:17",
+        "end": "13:17",
+        "duration_minutes": 300
+      },
+      "quiet_windows_sha256": "f0946e7c98c799cd8252acf112aa8cbf64bdfa66cb8db52aa5126951f0160d4b"
+    },
+    {
+      "schedule": {
+        "mode": "random_daily",
+        "timezone": "Asia/Shanghai",
+        "random_seed": "ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789",
+        "daily_target": 11,
+        "minimum_gap_minutes": 45
+      },
+      "start_date": "2028-01-01",
+      "days": 366,
+      "plans_sha256": "a6fcb1256c0a98122c07c927b33e7e82e7c2f4186081000a63e418e875d6d1ce",
+      "first_slots": [
+        "01:20",
+        "02:15",
+        "04:03",
+        "05:39",
+        "07:52",
+        "09:52",
+        "10:52",
+        "13:23",
+        "14:26",
+        "16:36",
+        "23:12"
+      ],
+      "last_slots": [
+        "00:51",
+        "02:37",
+        "09:39",
+        "10:33",
+        "12:40",
+        "14:58",
+        "16:34",
+        "17:50",
+        "19:27",
+        "21:25",
+        "23:07"
+      ],
+      "first_quiet_window": {
+        "start": "17:14",
+        "end": "22:14",
+        "duration_minutes": 300
+      },
+      "last_quiet_window": {
+        "start": "04:25",
+        "end": "09:25",
+        "duration_minutes": 300
+      },
+      "quiet_windows_sha256": "e684f64269d727d2212d9d9f8d4217e18c2dc814699e763f1d0e53e2f6531798"
+    },
+    {
+      "schedule": {
+        "mode": "random_daily",
+        "timezone": "Asia/Shanghai",
+        "random_seed": "13579bdf02468ace13579bdf02468ace13579bdf02468ace13579bdf02468ace13579bdf02468ace13579bdf02468ace13579bdf02468ace13579bdf02468ace",
+        "daily_target": 12,
+        "minimum_gap_minutes": 93
+      },
+      "start_date": "2028-01-01",
+      "days": 366,
+      "plans_sha256": "6b5dce6c715760d0646cf0957596e20f38803b2920ae1e9922f9cd5df7c9f7d2",
+      "first_slots": [
+        "00:46",
+        "02:21",
+        "08:56",
+        "10:33",
+        "12:07",
+        "13:43",
+        "15:18",
+        "16:52",
+        "18:26",
+        "20:03",
+        "21:38",
+        "23:12"
+      ],
+      "last_slots": [
+        "00:47",
+        "02:21",
+        "03:58",
+        "05:32",
+        "07:06",
+        "08:42",
+        "10:18",
+        "11:53",
+        "13:28",
+        "15:02",
+        "16:37",
+        "23:11"
+      ],
+      "first_quiet_window": {
+        "start": "02:53",
+        "end": "07:53",
+        "duration_minutes": 300
+      },
+      "last_quiet_window": {
+        "start": "18:05",
+        "end": "23:05",
+        "duration_minutes": 300
+      },
+      "quiet_windows_sha256": "90bb17e99beeb324eff3cadcdcfe0b3c34d6b526a89859599c4a15ceb1bdac1b"
+    },
+    {
+      "schedule": {
+        "mode": "random_daily",
+        "timezone": "Asia/Shanghai",
+        "random_seed": "0123456789abcdef0123456789abcdef",
+        "daily_target": 13,
+        "minimum_gap_minutes": 45
+      },
+      "start_date": "2028-01-01",
+      "days": 366,
+      "plans_sha256": "0bea6643c58beb0fbde0b83e2dec24e8c323142d2c386a3a54809889bbf31bf2",
+      "first_slots": [
+        "00:59",
+        "01:53",
+        "03:32",
+        "10:02",
+        "11:40",
+        "12:47",
+        "14:48",
+        "16:13",
+        "17:17",
+        "18:42",
+        "20:15",
+        "21:52",
+        "23:31"
+      ],
+      "last_slots": [
+        "00:53",
+        "02:27",
+        "03:38",
+        "04:57",
+        "06:14",
+        "08:15",
+        "14:34",
+        "16:09",
+        "17:35",
+        "18:43",
+        "20:02",
+        "21:39",
+        "23:09"
+      ],
+      "first_quiet_window": {
+        "start": "04:23",
+        "end": "09:23",
+        "duration_minutes": 300
+      },
+      "last_quiet_window": {
+        "start": "08:17",
+        "end": "13:17",
+        "duration_minutes": 300
+      },
+      "quiet_windows_sha256": "f0946e7c98c799cd8252acf112aa8cbf64bdfa66cb8db52aa5126951f0160d4b"
+    },
+    {
+      "schedule": {
+        "mode": "random_daily",
+        "timezone": "Asia/Shanghai",
+        "random_seed": "ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789",
+        "daily_target": 14,
+        "minimum_gap_minutes": 45
+      },
+      "start_date": "2028-01-01",
+      "days": 366,
+      "plans_sha256": "c8d7c4dc676cf2ea23b4d6860c9a2e65f50bfa3da8520341c39228b5aa8466e0",
+      "first_slots": [
+        "00:31",
+        "01:56",
+        "03:11",
+        "05:03",
+        "05:56",
+        "07:24",
+        "09:04",
+        "10:25",
+        "11:42",
+        "13:07",
+        "14:31",
+        "15:42",
+        "17:11",
+        "23:26"
+      ],
+      "last_slots": [
+        "00:51",
+        "02:16",
+        "03:05",
+        "09:50",
+        "11:11",
+        "12:25",
+        "14:01",
+        "15:20",
+        "16:34",
+        "17:48",
+        "19:18",
+        "20:33",
+        "21:40",
+        "23:14"
+      ],
+      "first_quiet_window": {
+        "start": "17:14",
+        "end": "22:14",
+        "duration_minutes": 300
+      },
+      "last_quiet_window": {
+        "start": "04:25",
+        "end": "09:25",
+        "duration_minutes": 300
+      },
+      "quiet_windows_sha256": "e684f64269d727d2212d9d9f8d4217e18c2dc814699e763f1d0e53e2f6531798"
+    },
+    {
+      "schedule": {
+        "mode": "random_daily",
+        "timezone": "Asia/Shanghai",
+        "random_seed": "13579bdf02468ace13579bdf02468ace13579bdf02468ace13579bdf02468ace13579bdf02468ace13579bdf02468ace13579bdf02468ace13579bdf02468ace",
+        "daily_target": 15,
+        "minimum_gap_minutes": 60
+      },
+      "start_date": "2028-01-01",
+      "days": 366,
+      "plans_sha256": "12d29b4672fab681644216243eb388aa199d0935ecf223422a1f72d42273f52e",
+      "first_slots": [
+        "00:35",
+        "01:50",
+        "08:02",
+        "09:32",
+        "10:50",
+        "11:59",
+        "13:09",
+        "14:30",
+        "15:39",
+        "16:54",
+        "18:20",
+        "19:38",
+        "20:43",
+        "22:10",
+        "23:28"
+      ],
+      "last_slots": [
+        "00:44",
+        "01:50",
+        "03:13",
+        "04:19",
+        "05:49",
+        "07:02",
+        "08:18",
+        "09:28",
+        "10:47",
+        "11:59",
+        "13:13",
+        "14:28",
+        "15:56",
+        "17:07",
+        "23:25"
+      ],
+      "first_quiet_window": {
+        "start": "02:53",
+        "end": "07:53",
+        "duration_minutes": 300
+      },
+      "last_quiet_window": {
+        "start": "18:05",
+        "end": "23:05",
+        "duration_minutes": 300
+      },
+      "quiet_windows_sha256": "90bb17e99beeb324eff3cadcdcfe0b3c34d6b526a89859599c4a15ceb1bdac1b"
+    },
+    {
+      "schedule": {
+        "mode": "random_daily",
+        "timezone": "Asia/Shanghai",
+        "random_seed": "0123456789abcdef0123456789abcdef",
+        "daily_target": 16,
+        "minimum_gap_minutes": 45
+      },
+      "start_date": "2028-01-01",
+      "days": 366,
+      "plans_sha256": "9e358d3c398f729761c72e02572db3065aece5ed2e35013d337faa5bd3ddf4e6",
+      "first_slots": [
+        "00:40",
+        "01:55",
+        "03:10",
+        "03:57",
+        "10:14",
+        "11:26",
+        "12:43",
+        "13:44",
+        "15:12",
+        "16:21",
+        "17:21",
+        "18:31",
+        "19:44",
+        "21:01",
+        "22:18",
+        "23:29"
+      ],
+      "last_slots": [
+        "00:37",
+        "01:58",
+        "03:04",
+        "04:07",
+        "05:13",
+        "06:18",
+        "07:53",
+        "13:57",
+        "15:18",
+        "16:15",
+        "17:31",
+        "18:50",
+        "19:52",
+        "20:53",
+        "22:02",
+        "23:17"
+      ],
+      "first_quiet_window": {
+        "start": "04:23",
+        "end": "09:23",
+        "duration_minutes": 300
+      },
+      "last_quiet_window": {
+        "start": "08:17",
+        "end": "13:17",
+        "duration_minutes": 300
+      },
+      "quiet_windows_sha256": "f0946e7c98c799cd8252acf112aa8cbf64bdfa66cb8db52aa5126951f0160d4b"
+    },
+    {
+      "schedule": {
+        "mode": "random_daily",
+        "timezone": "Asia/Shanghai",
+        "random_seed": "ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789",
+        "daily_target": 17,
+        "minimum_gap_minutes": 45
+      },
+      "start_date": "2028-01-01",
+      "days": 366,
+      "plans_sha256": "14c5d0940e9d41ec7afd0986d19f3b681dac1c5850275527a62c6027ff11d48e",
+      "first_slots": [
+        "00:26",
+        "01:35",
+        "02:39",
+        "04:01",
+        "04:54",
+        "06:05",
+        "07:24",
+        "08:27",
+        "09:35",
+        "10:40",
+        "11:53",
+        "12:55",
+        "14:04",
+        "15:07",
+        "16:16",
+        "22:20",
+        "23:29"
+      ],
+      "last_slots": [
+        "00:36",
+        "01:44",
+        "02:36",
+        "03:54",
+        "10:02",
+        "11:06",
+        "12:18",
+        "13:24",
+        "14:29",
+        "15:47",
+        "16:39",
+        "17:58",
+        "18:57",
+        "20:02",
+        "21:01",
+        "22:30",
+        "23:36"
+      ],
+      "first_quiet_window": {
+        "start": "17:14",
+        "end": "22:14",
+        "duration_minutes": 300
+      },
+      "last_quiet_window": {
+        "start": "04:25",
+        "end": "09:25",
+        "duration_minutes": 300
+      },
+      "quiet_windows_sha256": "e684f64269d727d2212d9d9f8d4217e18c2dc814699e763f1d0e53e2f6531798"
+    },
+    {
+      "schedule": {
+        "mode": "random_daily",
+        "timezone": "Asia/Shanghai",
+        "random_seed": "13579bdf02468ace13579bdf02468ace13579bdf02468ace13579bdf02468ace13579bdf02468ace13579bdf02468ace13579bdf02468ace13579bdf02468ace",
+        "daily_target": 18,
+        "minimum_gap_minutes": 45
+      },
+      "start_date": "2028-01-01",
+      "days": 366,
+      "plans_sha256": "3f3a0cb2b0eb5dea1d60b193a2e8e1104ed11dfe7624a200ac959c0910d44635",
+      "first_slots": [
+        "00:27",
+        "01:30",
+        "02:29",
+        "08:46",
+        "09:53",
+        "10:55",
+        "11:51",
+        "12:49",
+        "13:57",
+        "14:53",
+        "15:56",
+        "17:10",
+        "18:14",
+        "19:07",
+        "20:20",
+        "21:26",
+        "22:33",
+        "23:25"
+      ],
+      "last_slots": [
+        "00:36",
+        "01:30",
+        "02:40",
+        "03:33",
+        "04:51",
+        "05:55",
+        "06:59",
+        "07:57",
+        "09:02",
+        "09:58",
+        "11:06",
+        "12:05",
+        "13:05",
+        "14:08",
+        "15:23",
+        "16:20",
+        "17:27",
+        "23:35"
+      ],
+      "first_quiet_window": {
+        "start": "02:53",
+        "end": "07:53",
+        "duration_minutes": 300
+      },
+      "last_quiet_window": {
+        "start": "18:05",
+        "end": "23:05",
+        "duration_minutes": 300
+      },
+      "quiet_windows_sha256": "90bb17e99beeb324eff3cadcdcfe0b3c34d6b526a89859599c4a15ceb1bdac1b"
+    },
+    {
+      "schedule": {
+        "mode": "random_daily",
+        "timezone": "Asia/Shanghai",
+        "random_seed": "0123456789abcdef0123456789abcdef",
+        "daily_target": 19,
+        "minimum_gap_minutes": 45
+      },
+      "start_date": "2028-01-01",
+      "days": 366,
+      "plans_sha256": "1867d200cfedaac87b5ad36c151178ed6137ad5024509fb5f89247cdc6185e0d",
+      "first_slots": [
+        "00:32",
+        "01:34",
+        "02:35",
+        "03:23",
+        "09:26",
+        "10:27",
+        "11:29",
+        "12:24",
+        "13:32",
+        "14:32",
+        "15:26",
+        "16:37",
+        "17:25",
+        "18:26",
+        "19:29",
+        "20:31",
+        "21:32",
+        "22:36",
+        "23:31"
+      ],
+      "last_slots": [
+        "00:30",
+        "01:35",
+        "02:32",
+        "03:28",
+        "04:26",
+        "05:36",
+        "06:36",
+        "07:23",
+        "13:34",
+        "14:31",
+        "15:37",
+        "16:35",
+        "17:29",
+        "18:31",
+        "19:35",
+        "20:30",
+        "21:25",
+        "22:23",
+        "23:26"
+      ],
+      "first_quiet_window": {
+        "start": "04:23",
+        "end": "09:23",
+        "duration_minutes": 300
+      },
+      "last_quiet_window": {
+        "start": "08:17",
+        "end": "13:17",
+        "duration_minutes": 300
+      },
+      "quiet_windows_sha256": "f0946e7c98c799cd8252acf112aa8cbf64bdfa66cb8db52aa5126951f0160d4b"
+    },
+    {
+      "schedule": {
+        "mode": "random_daily",
+        "timezone": "Asia/Shanghai",
+        "random_seed": "ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789",
+        "daily_target": 20,
+        "minimum_gap_minutes": 55
+      },
+      "start_date": "2028-01-01",
+      "days": 366,
+      "plans_sha256": "99aa6bffccfdfc9d86c7aeee1dd0c10d6c61de910f63a127cd1218c53060fba8",
+      "first_slots": [
+        "00:27",
+        "01:24",
+        "02:21",
+        "03:20",
+        "04:15",
+        "05:12",
+        "06:11",
+        "07:08",
+        "08:05",
+        "09:02",
+        "09:59",
+        "10:55",
+        "11:53",
+        "12:49",
+        "13:46",
+        "14:43",
+        "15:40",
+        "16:36",
+        "22:33",
+        "23:30"
+      ],
+      "last_slots": [
+        "00:28",
+        "01:25",
+        "02:21",
+        "03:19",
+        "04:16",
+        "10:13",
+        "11:10",
+        "12:07",
+        "13:04",
+        "14:01",
+        "14:59",
+        "15:56",
+        "16:52",
+        "17:48",
+        "18:45",
+        "19:44",
+        "20:41",
+        "21:38",
+        "22:33",
+        "23:30"
+      ],
+      "first_quiet_window": {
+        "start": "17:14",
+        "end": "22:14",
+        "duration_minutes": 300
+      },
+      "last_quiet_window": {
+        "start": "04:25",
+        "end": "09:25",
+        "duration_minutes": 300
+      },
+      "quiet_windows_sha256": "e684f64269d727d2212d9d9f8d4217e18c2dc814699e763f1d0e53e2f6531798"
+    },
+    {
+      "schedule": {
+        "mode": "random_daily",
+        "random_seed": "0123456789abcdef0123456789abcdef",
+        "daily_target": 15,
+        "minimum_gap_minutes": 45
+      },
+      "start_date": "2028-01-01",
+      "days": 366,
+      "plans_sha256": "c6ac666390079ebb6e82f842b392fa5d6e8ecfcaef973e19f63f39c5351caaac",
+      "first_slots": [
+        "00:46",
+        "01:45",
+        "03:08",
+        "09:24",
+        "10:45",
+        "11:51",
+        "13:23",
+        "14:38",
+        "15:42",
+        "16:57",
+        "18:15",
+        "19:36",
+        "20:57",
+        "22:15",
+        "23:29"
+      ],
+      "last_slots": [
+        "00:43",
+        "02:03",
+        "03:11",
+        "04:22",
+        "05:32",
+        "07:05",
+        "08:16",
+        "14:36",
+        "15:51",
+        "16:57",
+        "18:09",
+        "19:30",
+        "20:46",
+        "22:04",
+        "23:18"
+      ],
+      "first_quiet_window": {
+        "start": "04:23",
+        "end": "09:23",
+        "duration_minutes": 300
+      },
+      "last_quiet_window": {
+        "start": "08:17",
+        "end": "13:17",
+        "duration_minutes": 300
+      },
+      "quiet_windows_sha256": "f0946e7c98c799cd8252acf112aa8cbf64bdfa66cb8db52aa5126951f0160d4b"
+    }
+  ],
+  "quiet_hash_format": "366 concatenated ASCII lines: YYYY-MM-DD=HH:MM-HH:MM\\n",
+  "boundary_cases": [
+    {
+      "date": "2028-06-08",
+      "schedule": {
+        "mode": "random_daily",
+        "random_seed": "0123456789abcdef0123456789abcdef",
+        "daily_target": 15,
+        "minimum_gap_minutes": 45
+      },
+      "quiet_window": {
+        "start": "00:00",
+        "end": "05:00",
+        "duration_minutes": 300
+      },
+      "slots": [
+        "05:31",
+        "07:04",
+        "08:14",
+        "09:32",
+        "10:44",
+        "11:49",
+        "13:20",
+        "14:21",
+        "15:36",
+        "17:04",
+        "18:18",
+        "19:33",
+        "20:49",
+        "22:01",
+        "23:18"
+      ]
+    },
+    {
+      "date": "2030-11-26",
+      "schedule": {
+        "mode": "random_daily",
+        "random_seed": "0123456789abcdef0123456789abcdef",
+        "daily_target": 15,
+        "minimum_gap_minutes": 45
+      },
+      "quiet_window": {
+        "start": "19:00",
+        "end": "24:00",
+        "duration_minutes": 300
+      },
+      "slots": [
+        "00:42",
+        "01:52",
+        "03:04",
+        "04:21",
+        "05:40",
+        "06:48",
+        "08:13",
+        "09:21",
+        "10:46",
+        "12:06",
+        "13:10",
+        "14:42",
+        "15:57",
+        "16:58",
+        "18:16"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "project_version_when_tested": "1.5.0",
+  "evidence_origin": "User Mac reports + user confirmation; not calls from work environment",
+  "first_status": "scheduled",
+  "first_create_requests": 1,
+  "later_status": "sent",
+  "later_create_requests": 0,
+  "same_buffer_post_id_in_both_reports": true,
+  "user_confirmed_x_visible": true,
+  "later_finished_at_utc": "2026-10-11T15:51:33+00:00",
+  "ai_calls": 0,
+  "continuous_autopost_enabled": false,
+  "account_and_post_identifiers_omitted": true,
+  "real_news_pipeline_verified": false
+}

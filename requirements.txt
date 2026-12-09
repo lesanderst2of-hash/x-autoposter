@@ -1,0 +1,10 @@
+# Timezone fallback is needed on Windows and minimal OS images.
+tzdata==2026.5
+# Only production PostgreSQL needs this driver.
+psycopg[binary]==3.3.6
+
+# Bounded real image decoding for central media validation.
+Pillow==13.0.0
+
+# Manager-only hybrid credential envelopes; no custom cryptography.
+cryptography==50.0.2

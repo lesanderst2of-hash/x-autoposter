@@ -1,0 +1,79 @@
+{
+  "four_runs": {
+    "account_connections": 0,
+    "network_calls": 0,
+    "billable_calls": 0,
+    "assumptions": {
+      "days": 30,
+      "input_tokens_per_active_run": 30000,
+      "output_tokens_per_active_run": 4000,
+      "minutes_per_run": 3,
+      "buffer_reads_per_run": "4–5; 单页查询，不含人工操作/重试/额外分页",
+      "model": "gpt-6.1-sol",
+      "token_prices_from_config": true,
+      "output_tokens_include_reasoning": true,
+      "ordinary_input_no_cache_savings": true,
+      "service_tier": "default; Standard/global, short context",
+      "default_cache_mode": "explicit"
+    },
+    "runs_per_day": 4.0,
+    "maximum_posts_per_run": 5,
+    "daily_target": 15,
+    "nominal_generation_capacity": 20.0,
+    "one_missed_run_capacity": 15.0,
+    "ai_cost_estimate_usd": 12.0,
+    "ai_cache_write_upper_estimate_usd": 13.8,
+    "ai_monthly_cap_usd": 4.5,
+    "actions_estimated_minutes": 360,
+    "actions_timeout_bound_minutes": 960,
+    "buffer_estimated_requests": [
+      930,
+      1050
+    ],
+    "buffer_rolling_30_day_local_budget": 2500,
+    "publication_guarantee": false,
+    "warnings": [
+      "按给定 token 假设会触及预算；系统将少生成",
+      "队列覆盖约一个调度周期；漏跑会出现空窗"
+    ],
+    "limitations": "这是参数估算，未调用真实模型；合格率、token、免费额度及可用性需上线后测量。Actions分钟不含CI/其他仓库；费用预算按UTC自然月，Buffer按滚动30天。"
+  },
+  "six_runs": {
+    "account_connections": 0,
+    "network_calls": 0,
+    "billable_calls": 0,
+    "assumptions": {
+      "days": 30,
+      "input_tokens_per_active_run": 30000,
+      "output_tokens_per_active_run": 4000,
+      "minutes_per_run": 3,
+      "buffer_reads_per_run": "4–5; 单页查询，不含人工操作/重试/额外分页",
+      "model": "gpt-6.1-sol",
+      "token_prices_from_config": true,
+      "output_tokens_include_reasoning": true,
+      "ordinary_input_no_cache_savings": true,
+      "service_tier": "default; Standard/global, short context",
+      "default_cache_mode": "explicit"
+    },
+    "runs_per_day": 6.0,
+    "maximum_posts_per_run": 4,
+    "daily_target": 15,
+    "nominal_generation_capacity": 24.0,
+    "one_missed_run_capacity": 20.0,
+    "ai_cost_estimate_usd": 18.0,
+    "ai_cache_write_upper_estimate_usd": 20.7,
+    "ai_monthly_cap_usd": 4.5,
+    "actions_estimated_minutes": 540,
+    "actions_timeout_bound_minutes": 1440,
+    "buffer_estimated_requests": [
+      1170,
+      1350
+    ],
+    "buffer_rolling_30_day_local_budget": 2500,
+    "publication_guarantee": false,
+    "warnings": [
+      "按给定 token 假设会触及预算；系统将少生成"
+    ],
+    "limitations": "这是参数估算，未调用真实模型；合格率、token、免费额度及可用性需上线后测量。Actions分钟不含CI/其他仓库；费用预算按UTC自然月，Buffer按滚动30天。"
+  }
+}

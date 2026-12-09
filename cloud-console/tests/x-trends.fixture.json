@@ -1,0 +1,1315 @@
+{
+  "source": "Python xautoposter.x_trends.collect_sample, report_to_news and public_report using test_x_trends.API fixtures only",
+  "cases": [
+    {
+      "name": "first_complete",
+      "now": "2026-10-12T08:17:00+00:00",
+      "report": {
+        "version": 1,
+        "status": "sampled",
+        "source": "X official recent-search sampled posts",
+        "scope": "币圈、华人博主、互联网趣事",
+        "scope_hash": "64e6468fc79aecfab3dd42616f3a3ff052171050381fb544e9c9f2154656e2a7",
+        "config_fingerprint": "ecaf516aaf504216acfa4d0abc171fa87f4d5f43728b7cce0fc41684ac38dda2",
+        "query": "(\"币圈\" OR \"比特币\" OR \"Web3\" OR \"华语博主\" OR \"互联网趣事\") (lang:zh-CN OR lang:zh-TW) -is:retweet -is:reply -is:quote",
+        "observed_at": "2026-10-12T08:17:00+00:00",
+        "checked_at": "2026-10-12T08:17:00+00:00",
+        "records": [
+          {
+            "id": "12345",
+            "url": "https://x.com/fixture0/status/12345",
+            "text": "钱包由自己保管和卡业务的数据安全是两个不同的问题。公开说明需要分别解释受影响范围和后续支持，我更关心修复细节。",
+            "author_id": "22222",
+            "author_name": "公开作者",
+            "author_handle": "fixture0",
+            "identity_source": "api_expansion",
+            "created_at": "2026-10-12T07:17:00+00:00",
+            "observed_at": "2026-10-12T08:17:00+00:00",
+            "lang": "zh",
+            "metrics": {
+              "likes": 30,
+              "reposts": 3,
+              "replies": 2,
+              "quotes": 1,
+              "views": 1000
+            },
+            "total_interactions": 36,
+            "velocity_per_hour": null,
+            "growth": null,
+            "observations": [
+              {
+                "observed_at": "2026-10-12T08:17:00+00:00",
+                "metrics": {
+                  "likes": 30,
+                  "reposts": 3,
+                  "replies": 2,
+                  "quotes": 1,
+                  "views": 1000
+                }
+              }
+            ],
+            "score": 33.82,
+            "context_complete": true,
+            "context_reason": "complete_original",
+            "evidence_scope": "原帖仅证明该作者公开发言；互动值仅为采样时的公开计数，不证明发言中的事实。"
+          }
+        ],
+        "sample_count": 1,
+        "returned_count": 1,
+        "max_results": 10,
+        "max_pages": 1,
+        "pages_read": 1,
+        "sample_is_exhaustive": false,
+        "partial_sample": false,
+        "filter_counts": {},
+        "baseline_observed_at": null,
+        "sample_author_count": 1,
+        "metric_basis": "public_metrics",
+        "scoring_method": "sample_interactions_velocity_freshness_v1",
+        "scope_notice": "仅代表配置关键词和观察账号的有限公开搜索样本，不是 X 全站或华语圈官方热榜。",
+        "evidence_notice": "原帖仅证明该作者公开发言；互动值仅为采样时的公开计数，不证明发言中的事实。",
+        "requests_attempted": 1,
+        "requests_completed": 1,
+        "requested_resource_bounds": {
+          "posts": 10,
+          "users": 10
+        },
+        "resources_returned": {
+          "posts": 1,
+          "users": 1
+        },
+        "reason": ""
+      },
+      "expected": {
+        "enabled": true,
+        "scope": "币圈、华人博主、互联网趣事",
+        "max_snapshot_age_hours": 3,
+        "lookback_hours": 18,
+        "minimum_sample_minutes": 10,
+        "scope_hash": "64e6468fc79aecfab3dd42616f3a3ff052171050381fb544e9c9f2154656e2a7",
+        "config_fingerprint": "ecaf516aaf504216acfa4d0abc171fa87f4d5f43728b7cce0fc41684ac38dda2"
+      },
+      "python_public": {
+        "version": 1,
+        "status": "sampled",
+        "source": "X official recent-search sampled posts",
+        "scope": "币圈、华人博主、互联网趣事",
+        "observed_at": "2026-10-12T08:17:00+00:00",
+        "checked_at": "2026-10-12T08:17:00+00:00",
+        "records": [
+          {
+            "id": "12345",
+            "url": "https://x.com/fixture0/status/12345",
+            "text": "钱包由自己保管和卡业务的数据安全是两个不同的问题。公开说明需要分别解释受影响范围和后续支持，我更关心修复细节。",
+            "author_id": "22222",
+            "author_name": "公开作者",
+            "author_handle": "fixture0",
+            "identity_source": "api_expansion",
+            "created_at": "2026-10-12T07:17:00+00:00",
+            "observed_at": "2026-10-12T08:17:00+00:00",
+            "lang": "zh",
+            "metrics": {
+              "likes": 30,
+              "reposts": 3,
+              "replies": 2,
+              "quotes": 1,
+              "views": 1000
+            },
+            "total_interactions": 36,
+            "velocity_per_hour": null,
+            "growth": null,
+            "observations": [
+              {
+                "observed_at": "2026-10-12T08:17:00+00:00",
+                "metrics": {
+                  "likes": 30,
+                  "reposts": 3,
+                  "replies": 2,
+                  "quotes": 1,
+                  "views": 1000
+                }
+              }
+            ],
+            "score": 33.82,
+            "context_complete": true,
+            "context_reason": "complete_original",
+            "evidence_scope": "原帖仅证明该作者公开发言；互动值仅为采样时的公开计数，不证明发言中的事实。"
+          }
+        ],
+        "sample_count": 1,
+        "returned_count": 1,
+        "max_results": 10,
+        "max_pages": 1,
+        "pages_read": 1,
+        "sample_is_exhaustive": false,
+        "partial_sample": false,
+        "filter_counts": {},
+        "baseline_observed_at": null,
+        "sample_author_count": 1,
+        "metric_basis": "public_metrics",
+        "scoring_method": "sample_interactions_velocity_freshness_v1",
+        "scope_notice": "仅代表配置关键词和观察账号的有限公开搜索样本，不是 X 全站或华语圈官方热榜。",
+        "evidence_notice": "原帖仅证明该作者公开发言；互动值仅为采样时的公开计数，不证明发言中的事实。",
+        "requests_attempted": 1,
+        "requests_completed": 1,
+        "requested_resource_bounds": {
+          "posts": 10,
+          "users": 10
+        },
+        "resources_returned": {
+          "posts": 1,
+          "users": 1
+        },
+        "reason": "",
+        "public_posts_created": 0,
+        "ai_calls": 0,
+        "publication_calls": 0
+      },
+      "candidate_count": 1,
+      "candidate_context": {
+        "48e1d903dd4d31c7c9604fda121cec2a01db10348ca52c6e9694040ba10bbb37": {
+          "full_text": "钱包由自己保管和卡业务的数据安全是两个不同的问题。公开说明需要分别解释受影响范围和后续支持，我更关心修复细节。",
+          "original_url": "https://x.com/fixture0/status/12345",
+          "author_id": "22222",
+          "author_handle": "fixture0",
+          "author_name": "公开作者",
+          "created_at": "2026-10-12T07:17:00+00:00",
+          "observed_at": "2026-10-12T08:17:00+00:00",
+          "metrics": {
+            "likes": 30,
+            "reposts": 3,
+            "replies": 2,
+            "quotes": 1,
+            "views": 1000
+          },
+          "observations": [
+            {
+              "observed_at": "2026-10-12T08:17:00+00:00",
+              "metrics": {
+                "likes": 30,
+                "reposts": 3,
+                "replies": 2,
+                "quotes": 1,
+                "views": 1000
+              }
+            }
+          ],
+          "growth": null,
+          "score": 33.82,
+          "scope": "币圈、华人博主、互联网趣事",
+          "scope_hash": "64e6468fc79aecfab3dd42616f3a3ff052171050381fb544e9c9f2154656e2a7",
+          "scope_notice": "仅代表配置关键词和观察账号的有限公开搜索样本，不是 X 全站或华语圈官方热榜。",
+          "evidence_scope": "原帖仅证明该作者公开发言；互动值仅为采样时的公开计数，不证明发言中的事实。"
+        }
+      }
+    },
+    {
+      "name": "first_missing_views",
+      "now": "2026-10-12T08:17:00+00:00",
+      "report": {
+        "version": 1,
+        "status": "sampled",
+        "source": "X official recent-search sampled posts",
+        "scope": "币圈、华人博主、互联网趣事",
+        "scope_hash": "64e6468fc79aecfab3dd42616f3a3ff052171050381fb544e9c9f2154656e2a7",
+        "config_fingerprint": "ecaf516aaf504216acfa4d0abc171fa87f4d5f43728b7cce0fc41684ac38dda2",
+        "query": "(\"币圈\" OR \"比特币\" OR \"Web3\" OR \"华语博主\" OR \"互联网趣事\") (lang:zh-CN OR lang:zh-TW) -is:retweet -is:reply -is:quote",
+        "observed_at": "2026-10-12T08:17:00+00:00",
+        "checked_at": "2026-10-12T08:17:00+00:00",
+        "records": [
+          {
+            "id": "12345",
+            "url": "https://x.com/fixture0/status/12345",
+            "text": "钱包由自己保管和卡业务的数据安全是两个不同的问题。公开说明需要分别解释受影响范围和后续支持，我更关心修复细节。",
+            "author_id": "22222",
+            "author_name": "公开作者",
+            "author_handle": "fixture0",
+            "identity_source": "api_expansion",
+            "created_at": "2026-10-12T07:17:00+00:00",
+            "observed_at": "2026-10-12T08:17:00+00:00",
+            "lang": "zh",
+            "metrics": {
+              "likes": 30,
+              "reposts": 3,
+              "replies": 2,
+              "quotes": 1,
+              "views": null
+            },
+            "total_interactions": 36,
+            "velocity_per_hour": null,
+            "growth": null,
+            "observations": [
+              {
+                "observed_at": "2026-10-12T08:17:00+00:00",
+                "metrics": {
+                  "likes": 30,
+                  "reposts": 3,
+                  "replies": 2,
+                  "quotes": 1,
+                  "views": null
+                }
+              }
+            ],
+            "score": 33.82,
+            "context_complete": true,
+            "context_reason": "complete_original",
+            "evidence_scope": "原帖仅证明该作者公开发言；互动值仅为采样时的公开计数，不证明发言中的事实。"
+          }
+        ],
+        "sample_count": 1,
+        "returned_count": 1,
+        "max_results": 10,
+        "max_pages": 1,
+        "pages_read": 1,
+        "sample_is_exhaustive": false,
+        "partial_sample": false,
+        "filter_counts": {},
+        "baseline_observed_at": null,
+        "sample_author_count": 1,
+        "metric_basis": "public_metrics",
+        "scoring_method": "sample_interactions_velocity_freshness_v1",
+        "scope_notice": "仅代表配置关键词和观察账号的有限公开搜索样本，不是 X 全站或华语圈官方热榜。",
+        "evidence_notice": "原帖仅证明该作者公开发言；互动值仅为采样时的公开计数，不证明发言中的事实。",
+        "requests_attempted": 1,
+        "requests_completed": 1,
+        "requested_resource_bounds": {
+          "posts": 10,
+          "users": 10
+        },
+        "resources_returned": {
+          "posts": 1,
+          "users": 1
+        },
+        "reason": ""
+      },
+      "expected": {
+        "enabled": true,
+        "scope": "币圈、华人博主、互联网趣事",
+        "max_snapshot_age_hours": 3,
+        "lookback_hours": 18,
+        "minimum_sample_minutes": 10,
+        "scope_hash": "64e6468fc79aecfab3dd42616f3a3ff052171050381fb544e9c9f2154656e2a7",
+        "config_fingerprint": "ecaf516aaf504216acfa4d0abc171fa87f4d5f43728b7cce0fc41684ac38dda2"
+      },
+      "python_public": {
+        "version": 1,
+        "status": "sampled",
+        "source": "X official recent-search sampled posts",
+        "scope": "币圈、华人博主、互联网趣事",
+        "observed_at": "2026-10-12T08:17:00+00:00",
+        "checked_at": "2026-10-12T08:17:00+00:00",
+        "records": [
+          {
+            "id": "12345",
+            "url": "https://x.com/fixture0/status/12345",
+            "text": "钱包由自己保管和卡业务的数据安全是两个不同的问题。公开说明需要分别解释受影响范围和后续支持，我更关心修复细节。",
+            "author_id": "22222",
+            "author_name": "公开作者",
+            "author_handle": "fixture0",
+            "identity_source": "api_expansion",
+            "created_at": "2026-10-12T07:17:00+00:00",
+            "observed_at": "2026-10-12T08:17:00+00:00",
+            "lang": "zh",
+            "metrics": {
+              "likes": 30,
+              "reposts": 3,
+              "replies": 2,
+              "quotes": 1,
+              "views": null
+            },
+            "total_interactions": 36,
+            "velocity_per_hour": null,
+            "growth": null,
+            "observations": [
+              {
+                "observed_at": "2026-10-12T08:17:00+00:00",
+                "metrics": {
+                  "likes": 30,
+                  "reposts": 3,
+                  "replies": 2,
+                  "quotes": 1,
+                  "views": null
+                }
+              }
+            ],
+            "score": 33.82,
+            "context_complete": true,
+            "context_reason": "complete_original",
+            "evidence_scope": "原帖仅证明该作者公开发言；互动值仅为采样时的公开计数，不证明发言中的事实。"
+          }
+        ],
+        "sample_count": 1,
+        "returned_count": 1,
+        "max_results": 10,
+        "max_pages": 1,
+        "pages_read": 1,
+        "sample_is_exhaustive": false,
+        "partial_sample": false,
+        "filter_counts": {},
+        "baseline_observed_at": null,
+        "sample_author_count": 1,
+        "metric_basis": "public_metrics",
+        "scoring_method": "sample_interactions_velocity_freshness_v1",
+        "scope_notice": "仅代表配置关键词和观察账号的有限公开搜索样本，不是 X 全站或华语圈官方热榜。",
+        "evidence_notice": "原帖仅证明该作者公开发言；互动值仅为采样时的公开计数，不证明发言中的事实。",
+        "requests_attempted": 1,
+        "requests_completed": 1,
+        "requested_resource_bounds": {
+          "posts": 10,
+          "users": 10
+        },
+        "resources_returned": {
+          "posts": 1,
+          "users": 1
+        },
+        "reason": "",
+        "public_posts_created": 0,
+        "ai_calls": 0,
+        "publication_calls": 0
+      },
+      "candidate_count": 1,
+      "candidate_context": {
+        "48e1d903dd4d31c7c9604fda121cec2a01db10348ca52c6e9694040ba10bbb37": {
+          "full_text": "钱包由自己保管和卡业务的数据安全是两个不同的问题。公开说明需要分别解释受影响范围和后续支持，我更关心修复细节。",
+          "original_url": "https://x.com/fixture0/status/12345",
+          "author_id": "22222",
+          "author_handle": "fixture0",
+          "author_name": "公开作者",
+          "created_at": "2026-10-12T07:17:00+00:00",
+          "observed_at": "2026-10-12T08:17:00+00:00",
+          "metrics": {
+            "likes": 30,
+            "reposts": 3,
+            "replies": 2,
+            "quotes": 1,
+            "views": null
+          },
+          "observations": [
+            {
+              "observed_at": "2026-10-12T08:17:00+00:00",
+              "metrics": {
+                "likes": 30,
+                "reposts": 3,
+                "replies": 2,
+                "quotes": 1,
+                "views": null
+              }
+            }
+          ],
+          "growth": null,
+          "score": 33.82,
+          "scope": "币圈、华人博主、互联网趣事",
+          "scope_hash": "64e6468fc79aecfab3dd42616f3a3ff052171050381fb544e9c9f2154656e2a7",
+          "scope_notice": "仅代表配置关键词和观察账号的有限公开搜索样本，不是 X 全站或华语圈官方热榜。",
+          "evidence_scope": "原帖仅证明该作者公开发言；互动值仅为采样时的公开计数，不证明发言中的事实。"
+        }
+      }
+    },
+    {
+      "name": "first_missing_likes",
+      "now": "2026-10-12T08:17:00+00:00",
+      "report": {
+        "version": 1,
+        "status": "sampled",
+        "source": "X official recent-search sampled posts",
+        "scope": "币圈、华人博主、互联网趣事",
+        "scope_hash": "64e6468fc79aecfab3dd42616f3a3ff052171050381fb544e9c9f2154656e2a7",
+        "config_fingerprint": "ecaf516aaf504216acfa4d0abc171fa87f4d5f43728b7cce0fc41684ac38dda2",
+        "query": "(\"币圈\" OR \"比特币\" OR \"Web3\" OR \"华语博主\" OR \"互联网趣事\") (lang:zh-CN OR lang:zh-TW) -is:retweet -is:reply -is:quote",
+        "observed_at": "2026-10-12T08:17:00+00:00",
+        "checked_at": "2026-10-12T08:17:00+00:00",
+        "records": [
+          {
+            "id": "12345",
+            "url": "https://x.com/fixture0/status/12345",
+            "text": "钱包由自己保管和卡业务的数据安全是两个不同的问题。公开说明需要分别解释受影响范围和后续支持，我更关心修复细节。",
+            "author_id": "22222",
+            "author_name": "公开作者",
+            "author_handle": "fixture0",
+            "identity_source": "api_expansion",
+            "created_at": "2026-10-12T07:17:00+00:00",
+            "observed_at": "2026-10-12T08:17:00+00:00",
+            "lang": "zh",
+            "metrics": {
+              "likes": null,
+              "reposts": 3,
+              "replies": 2,
+              "quotes": 1,
+              "views": 1000
+            },
+            "total_interactions": null,
+            "velocity_per_hour": null,
+            "growth": null,
+            "observations": [
+              {
+                "observed_at": "2026-10-12T08:17:00+00:00",
+                "metrics": {
+                  "likes": null,
+                  "reposts": 3,
+                  "replies": 2,
+                  "quotes": 1,
+                  "views": 1000
+                }
+              }
+            ],
+            "score": 14.17,
+            "context_complete": true,
+            "context_reason": "complete_original",
+            "evidence_scope": "原帖仅证明该作者公开发言；互动值仅为采样时的公开计数，不证明发言中的事实。"
+          }
+        ],
+        "sample_count": 1,
+        "returned_count": 1,
+        "max_results": 10,
+        "max_pages": 1,
+        "pages_read": 1,
+        "sample_is_exhaustive": false,
+        "partial_sample": false,
+        "filter_counts": {},
+        "baseline_observed_at": null,
+        "sample_author_count": 1,
+        "metric_basis": "public_metrics",
+        "scoring_method": "sample_interactions_velocity_freshness_v1",
+        "scope_notice": "仅代表配置关键词和观察账号的有限公开搜索样本，不是 X 全站或华语圈官方热榜。",
+        "evidence_notice": "原帖仅证明该作者公开发言；互动值仅为采样时的公开计数，不证明发言中的事实。",
+        "requests_attempted": 1,
+        "requests_completed": 1,
+        "requested_resource_bounds": {
+          "posts": 10,
+          "users": 10
+        },
+        "resources_returned": {
+          "posts": 1,
+          "users": 1
+        },
+        "reason": ""
+      },
+      "expected": {
+        "enabled": true,
+        "scope": "币圈、华人博主、互联网趣事",
+        "max_snapshot_age_hours": 3,
+        "lookback_hours": 18,
+        "minimum_sample_minutes": 10,
+        "scope_hash": "64e6468fc79aecfab3dd42616f3a3ff052171050381fb544e9c9f2154656e2a7",
+        "config_fingerprint": "ecaf516aaf504216acfa4d0abc171fa87f4d5f43728b7cce0fc41684ac38dda2"
+      },
+      "python_public": {
+        "version": 1,
+        "status": "sampled",
+        "source": "X official recent-search sampled posts",
+        "scope": "币圈、华人博主、互联网趣事",
+        "observed_at": "2026-10-12T08:17:00+00:00",
+        "checked_at": "2026-10-12T08:17:00+00:00",
+        "records": [
+          {
+            "id": "12345",
+            "url": "https://x.com/fixture0/status/12345",
+            "text": "钱包由自己保管和卡业务的数据安全是两个不同的问题。公开说明需要分别解释受影响范围和后续支持，我更关心修复细节。",
+            "author_id": "22222",
+            "author_name": "公开作者",
+            "author_handle": "fixture0",
+            "identity_source": "api_expansion",
+            "created_at": "2026-10-12T07:17:00+00:00",
+            "observed_at": "2026-10-12T08:17:00+00:00",
+            "lang": "zh",
+            "metrics": {
+              "likes": null,
+              "reposts": 3,
+              "replies": 2,
+              "quotes": 1,
+              "views": 1000
+            },
+            "total_interactions": null,
+            "velocity_per_hour": null,
+            "growth": null,
+            "observations": [
+              {
+                "observed_at": "2026-10-12T08:17:00+00:00",
+                "metrics": {
+                  "likes": null,
+                  "reposts": 3,
+                  "replies": 2,
+                  "quotes": 1,
+                  "views": 1000
+                }
+              }
+            ],
+            "score": 14.17,
+            "context_complete": true,
+            "context_reason": "complete_original",
+            "evidence_scope": "原帖仅证明该作者公开发言；互动值仅为采样时的公开计数，不证明发言中的事实。"
+          }
+        ],
+        "sample_count": 1,
+        "returned_count": 1,
+        "max_results": 10,
+        "max_pages": 1,
+        "pages_read": 1,
+        "sample_is_exhaustive": false,
+        "partial_sample": false,
+        "filter_counts": {},
+        "baseline_observed_at": null,
+        "sample_author_count": 1,
+        "metric_basis": "public_metrics",
+        "scoring_method": "sample_interactions_velocity_freshness_v1",
+        "scope_notice": "仅代表配置关键词和观察账号的有限公开搜索样本，不是 X 全站或华语圈官方热榜。",
+        "evidence_notice": "原帖仅证明该作者公开发言；互动值仅为采样时的公开计数，不证明发言中的事实。",
+        "requests_attempted": 1,
+        "requests_completed": 1,
+        "requested_resource_bounds": {
+          "posts": 10,
+          "users": 10
+        },
+        "resources_returned": {
+          "posts": 1,
+          "users": 1
+        },
+        "reason": "",
+        "public_posts_created": 0,
+        "ai_calls": 0,
+        "publication_calls": 0
+      },
+      "candidate_count": 0,
+      "candidate_context": {}
+    },
+    {
+      "name": "second_valid_growth",
+      "now": "2026-10-12T09:17:00+00:00",
+      "report": {
+        "version": 1,
+        "status": "sampled",
+        "source": "X official recent-search sampled posts",
+        "scope": "币圈、华人博主、互联网趣事",
+        "scope_hash": "64e6468fc79aecfab3dd42616f3a3ff052171050381fb544e9c9f2154656e2a7",
+        "config_fingerprint": "ecaf516aaf504216acfa4d0abc171fa87f4d5f43728b7cce0fc41684ac38dda2",
+        "query": "(\"币圈\" OR \"比特币\" OR \"Web3\" OR \"华语博主\" OR \"互联网趣事\") (lang:zh-CN OR lang:zh-TW) -is:retweet -is:reply -is:quote",
+        "observed_at": "2026-10-12T09:17:00+00:00",
+        "checked_at": "2026-10-12T09:17:00+00:00",
+        "records": [
+          {
+            "id": "12345",
+            "url": "https://x.com/fixture0/status/12345",
+            "text": "钱包由自己保管和卡业务的数据安全是两个不同的问题。公开说明需要分别解释受影响范围和后续支持，我更关心修复细节。",
+            "author_id": "22222",
+            "author_name": "公开作者",
+            "author_handle": "fixture0",
+            "identity_source": "api_expansion",
+            "created_at": "2026-10-12T07:17:00+00:00",
+            "observed_at": "2026-10-12T09:17:00+00:00",
+            "lang": "zh",
+            "metrics": {
+              "likes": 60,
+              "reposts": 7,
+              "replies": 4,
+              "quotes": 2,
+              "views": 1400
+            },
+            "total_interactions": 73,
+            "velocity_per_hour": 37.0,
+            "growth": {
+              "from_observed_at": "2026-10-12T08:17:00+00:00",
+              "to_observed_at": "2026-10-12T09:17:00+00:00",
+              "interval_minutes": 60.0,
+              "deltas": {
+                "likes": 30,
+                "reposts": 4,
+                "replies": 2,
+                "quotes": 1,
+                "views": 400
+              },
+              "interactions_delta": 37,
+              "interactions_per_hour": 37.0
+            },
+            "observations": [
+              {
+                "observed_at": "2026-10-12T08:17:00+00:00",
+                "metrics": {
+                  "likes": 30,
+                  "reposts": 3,
+                  "replies": 2,
+                  "quotes": 1,
+                  "views": 1000
+                }
+              },
+              {
+                "observed_at": "2026-10-12T09:17:00+00:00",
+                "metrics": {
+                  "likes": 60,
+                  "reposts": 7,
+                  "replies": 4,
+                  "quotes": 2,
+                  "views": 1400
+                }
+              }
+            ],
+            "score": 53.19,
+            "context_complete": true,
+            "context_reason": "complete_original",
+            "evidence_scope": "原帖仅证明该作者公开发言；互动值仅为采样时的公开计数，不证明发言中的事实。"
+          }
+        ],
+        "sample_count": 1,
+        "returned_count": 1,
+        "max_results": 10,
+        "max_pages": 1,
+        "pages_read": 1,
+        "sample_is_exhaustive": false,
+        "partial_sample": false,
+        "filter_counts": {},
+        "baseline_observed_at": "2026-10-12T08:17:00+00:00",
+        "sample_author_count": 1,
+        "metric_basis": "public_metrics",
+        "scoring_method": "sample_interactions_velocity_freshness_v1",
+        "scope_notice": "仅代表配置关键词和观察账号的有限公开搜索样本，不是 X 全站或华语圈官方热榜。",
+        "evidence_notice": "原帖仅证明该作者公开发言；互动值仅为采样时的公开计数，不证明发言中的事实。",
+        "requests_attempted": 1,
+        "requests_completed": 1,
+        "requested_resource_bounds": {
+          "posts": 10,
+          "users": 10
+        },
+        "resources_returned": {
+          "posts": 1,
+          "users": 1
+        },
+        "reason": ""
+      },
+      "expected": {
+        "enabled": true,
+        "scope": "币圈、华人博主、互联网趣事",
+        "max_snapshot_age_hours": 3,
+        "lookback_hours": 18,
+        "minimum_sample_minutes": 10,
+        "scope_hash": "64e6468fc79aecfab3dd42616f3a3ff052171050381fb544e9c9f2154656e2a7",
+        "config_fingerprint": "ecaf516aaf504216acfa4d0abc171fa87f4d5f43728b7cce0fc41684ac38dda2"
+      },
+      "python_public": {
+        "version": 1,
+        "status": "sampled",
+        "source": "X official recent-search sampled posts",
+        "scope": "币圈、华人博主、互联网趣事",
+        "observed_at": "2026-10-12T09:17:00+00:00",
+        "checked_at": "2026-10-12T09:17:00+00:00",
+        "records": [
+          {
+            "id": "12345",
+            "url": "https://x.com/fixture0/status/12345",
+            "text": "钱包由自己保管和卡业务的数据安全是两个不同的问题。公开说明需要分别解释受影响范围和后续支持，我更关心修复细节。",
+            "author_id": "22222",
+            "author_name": "公开作者",
+            "author_handle": "fixture0",
+            "identity_source": "api_expansion",
+            "created_at": "2026-10-12T07:17:00+00:00",
+            "observed_at": "2026-10-12T09:17:00+00:00",
+            "lang": "zh",
+            "metrics": {
+              "likes": 60,
+              "reposts": 7,
+              "replies": 4,
+              "quotes": 2,
+              "views": 1400
+            },
+            "total_interactions": 73,
+            "velocity_per_hour": 37.0,
+            "growth": {
+              "from_observed_at": "2026-10-12T08:17:00+00:00",
+              "to_observed_at": "2026-10-12T09:17:00+00:00",
+              "interval_minutes": 60.0,
+              "deltas": {
+                "likes": 30,
+                "reposts": 4,
+                "replies": 2,
+                "quotes": 1,
+                "views": 400
+              },
+              "interactions_delta": 37,
+              "interactions_per_hour": 37.0
+            },
+            "observations": [
+              {
+                "observed_at": "2026-10-12T08:17:00+00:00",
+                "metrics": {
+                  "likes": 30,
+                  "reposts": 3,
+                  "replies": 2,
+                  "quotes": 1,
+                  "views": 1000
+                }
+              },
+              {
+                "observed_at": "2026-10-12T09:17:00+00:00",
+                "metrics": {
+                  "likes": 60,
+                  "reposts": 7,
+                  "replies": 4,
+                  "quotes": 2,
+                  "views": 1400
+                }
+              }
+            ],
+            "score": 53.19,
+            "context_complete": true,
+            "context_reason": "complete_original",
+            "evidence_scope": "原帖仅证明该作者公开发言；互动值仅为采样时的公开计数，不证明发言中的事实。"
+          }
+        ],
+        "sample_count": 1,
+        "returned_count": 1,
+        "max_results": 10,
+        "max_pages": 1,
+        "pages_read": 1,
+        "sample_is_exhaustive": false,
+        "partial_sample": false,
+        "filter_counts": {},
+        "baseline_observed_at": "2026-10-12T08:17:00+00:00",
+        "sample_author_count": 1,
+        "metric_basis": "public_metrics",
+        "scoring_method": "sample_interactions_velocity_freshness_v1",
+        "scope_notice": "仅代表配置关键词和观察账号的有限公开搜索样本，不是 X 全站或华语圈官方热榜。",
+        "evidence_notice": "原帖仅证明该作者公开发言；互动值仅为采样时的公开计数，不证明发言中的事实。",
+        "requests_attempted": 1,
+        "requests_completed": 1,
+        "requested_resource_bounds": {
+          "posts": 10,
+          "users": 10
+        },
+        "resources_returned": {
+          "posts": 1,
+          "users": 1
+        },
+        "reason": "",
+        "public_posts_created": 0,
+        "ai_calls": 0,
+        "publication_calls": 0
+      },
+      "candidate_count": 1,
+      "candidate_context": {
+        "48e1d903dd4d31c7c9604fda121cec2a01db10348ca52c6e9694040ba10bbb37": {
+          "full_text": "钱包由自己保管和卡业务的数据安全是两个不同的问题。公开说明需要分别解释受影响范围和后续支持，我更关心修复细节。",
+          "original_url": "https://x.com/fixture0/status/12345",
+          "author_id": "22222",
+          "author_handle": "fixture0",
+          "author_name": "公开作者",
+          "created_at": "2026-10-12T07:17:00+00:00",
+          "observed_at": "2026-10-12T09:17:00+00:00",
+          "metrics": {
+            "likes": 60,
+            "reposts": 7,
+            "replies": 4,
+            "quotes": 2,
+            "views": 1400
+          },
+          "observations": [
+            {
+              "observed_at": "2026-10-12T08:17:00+00:00",
+              "metrics": {
+                "likes": 30,
+                "reposts": 3,
+                "replies": 2,
+                "quotes": 1,
+                "views": 1000
+              }
+            },
+            {
+              "observed_at": "2026-10-12T09:17:00+00:00",
+              "metrics": {
+                "likes": 60,
+                "reposts": 7,
+                "replies": 4,
+                "quotes": 2,
+                "views": 1400
+              }
+            }
+          ],
+          "growth": {
+            "from_observed_at": "2026-10-12T08:17:00+00:00",
+            "to_observed_at": "2026-10-12T09:17:00+00:00",
+            "interval_minutes": 60.0,
+            "deltas": {
+              "likes": 30,
+              "reposts": 4,
+              "replies": 2,
+              "quotes": 1,
+              "views": 400
+            },
+            "interactions_delta": 37,
+            "interactions_per_hour": 37.0
+          },
+          "score": 53.19,
+          "scope": "币圈、华人博主、互联网趣事",
+          "scope_hash": "64e6468fc79aecfab3dd42616f3a3ff052171050381fb544e9c9f2154656e2a7",
+          "scope_notice": "仅代表配置关键词和观察账号的有限公开搜索样本，不是 X 全站或华语圈官方热榜。",
+          "evidence_scope": "原帖仅证明该作者公开发言；互动值仅为采样时的公开计数，不证明发言中的事实。"
+        }
+      }
+    },
+    {
+      "name": "decreasing_counters_reset_baseline",
+      "now": "2026-10-12T09:17:00+00:00",
+      "report": {
+        "version": 1,
+        "status": "sampled",
+        "source": "X official recent-search sampled posts",
+        "scope": "币圈、华人博主、互联网趣事",
+        "scope_hash": "64e6468fc79aecfab3dd42616f3a3ff052171050381fb544e9c9f2154656e2a7",
+        "config_fingerprint": "ecaf516aaf504216acfa4d0abc171fa87f4d5f43728b7cce0fc41684ac38dda2",
+        "query": "(\"币圈\" OR \"比特币\" OR \"Web3\" OR \"华语博主\" OR \"互联网趣事\") (lang:zh-CN OR lang:zh-TW) -is:retweet -is:reply -is:quote",
+        "observed_at": "2026-10-12T09:17:00+00:00",
+        "checked_at": "2026-10-12T09:17:00+00:00",
+        "records": [
+          {
+            "id": "12345",
+            "url": "https://x.com/fixture0/status/12345",
+            "text": "钱包由自己保管和卡业务的数据安全是两个不同的问题。公开说明需要分别解释受影响范围和后续支持，我更关心修复细节。",
+            "author_id": "22222",
+            "author_name": "公开作者",
+            "author_handle": "fixture0",
+            "identity_source": "api_expansion",
+            "created_at": "2026-10-12T07:17:00+00:00",
+            "observed_at": "2026-10-12T09:17:00+00:00",
+            "lang": "zh",
+            "metrics": {
+              "likes": 20,
+              "reposts": 3,
+              "replies": 2,
+              "quotes": 1,
+              "views": 900
+            },
+            "total_interactions": 26,
+            "velocity_per_hour": null,
+            "growth": null,
+            "observations": [
+              {
+                "observed_at": "2026-10-12T09:17:00+00:00",
+                "metrics": {
+                  "likes": 20,
+                  "reposts": 3,
+                  "replies": 2,
+                  "quotes": 1,
+                  "views": 900
+                }
+              }
+            ],
+            "score": 28.21,
+            "context_complete": true,
+            "context_reason": "complete_original",
+            "evidence_scope": "原帖仅证明该作者公开发言；互动值仅为采样时的公开计数，不证明发言中的事实。"
+          }
+        ],
+        "sample_count": 1,
+        "returned_count": 1,
+        "max_results": 10,
+        "max_pages": 1,
+        "pages_read": 1,
+        "sample_is_exhaustive": false,
+        "partial_sample": false,
+        "filter_counts": {},
+        "baseline_observed_at": "2026-10-12T08:17:00+00:00",
+        "sample_author_count": 1,
+        "metric_basis": "public_metrics",
+        "scoring_method": "sample_interactions_velocity_freshness_v1",
+        "scope_notice": "仅代表配置关键词和观察账号的有限公开搜索样本，不是 X 全站或华语圈官方热榜。",
+        "evidence_notice": "原帖仅证明该作者公开发言；互动值仅为采样时的公开计数，不证明发言中的事实。",
+        "requests_attempted": 1,
+        "requests_completed": 1,
+        "requested_resource_bounds": {
+          "posts": 10,
+          "users": 10
+        },
+        "resources_returned": {
+          "posts": 1,
+          "users": 1
+        },
+        "reason": ""
+      },
+      "expected": {
+        "enabled": true,
+        "scope": "币圈、华人博主、互联网趣事",
+        "max_snapshot_age_hours": 3,
+        "lookback_hours": 18,
+        "minimum_sample_minutes": 10,
+        "scope_hash": "64e6468fc79aecfab3dd42616f3a3ff052171050381fb544e9c9f2154656e2a7",
+        "config_fingerprint": "ecaf516aaf504216acfa4d0abc171fa87f4d5f43728b7cce0fc41684ac38dda2"
+      },
+      "python_public": {
+        "version": 1,
+        "status": "sampled",
+        "source": "X official recent-search sampled posts",
+        "scope": "币圈、华人博主、互联网趣事",
+        "observed_at": "2026-10-12T09:17:00+00:00",
+        "checked_at": "2026-10-12T09:17:00+00:00",
+        "records": [
+          {
+            "id": "12345",
+            "url": "https://x.com/fixture0/status/12345",
+            "text": "钱包由自己保管和卡业务的数据安全是两个不同的问题。公开说明需要分别解释受影响范围和后续支持，我更关心修复细节。",
+            "author_id": "22222",
+            "author_name": "公开作者",
+            "author_handle": "fixture0",
+            "identity_source": "api_expansion",
+            "created_at": "2026-10-12T07:17:00+00:00",
+            "observed_at": "2026-10-12T09:17:00+00:00",
+            "lang": "zh",
+            "metrics": {
+              "likes": 20,
+              "reposts": 3,
+              "replies": 2,
+              "quotes": 1,
+              "views": 900
+            },
+            "total_interactions": 26,
+            "velocity_per_hour": null,
+            "growth": null,
+            "observations": [
+              {
+                "observed_at": "2026-10-12T09:17:00+00:00",
+                "metrics": {
+                  "likes": 20,
+                  "reposts": 3,
+                  "replies": 2,
+                  "quotes": 1,
+                  "views": 900
+                }
+              }
+            ],
+            "score": 28.21,
+            "context_complete": true,
+            "context_reason": "complete_original",
+            "evidence_scope": "原帖仅证明该作者公开发言；互动值仅为采样时的公开计数，不证明发言中的事实。"
+          }
+        ],
+        "sample_count": 1,
+        "returned_count": 1,
+        "max_results": 10,
+        "max_pages": 1,
+        "pages_read": 1,
+        "sample_is_exhaustive": false,
+        "partial_sample": false,
+        "filter_counts": {},
+        "baseline_observed_at": "2026-10-12T08:17:00+00:00",
+        "sample_author_count": 1,
+        "metric_basis": "public_metrics",
+        "scoring_method": "sample_interactions_velocity_freshness_v1",
+        "scope_notice": "仅代表配置关键词和观察账号的有限公开搜索样本，不是 X 全站或华语圈官方热榜。",
+        "evidence_notice": "原帖仅证明该作者公开发言；互动值仅为采样时的公开计数，不证明发言中的事实。",
+        "requests_attempted": 1,
+        "requests_completed": 1,
+        "requested_resource_bounds": {
+          "posts": 10,
+          "users": 10
+        },
+        "resources_returned": {
+          "posts": 1,
+          "users": 1
+        },
+        "reason": "",
+        "public_posts_created": 0,
+        "ai_calls": 0,
+        "publication_calls": 0
+      },
+      "candidate_count": 1,
+      "candidate_context": {
+        "48e1d903dd4d31c7c9604fda121cec2a01db10348ca52c6e9694040ba10bbb37": {
+          "full_text": "钱包由自己保管和卡业务的数据安全是两个不同的问题。公开说明需要分别解释受影响范围和后续支持，我更关心修复细节。",
+          "original_url": "https://x.com/fixture0/status/12345",
+          "author_id": "22222",
+          "author_handle": "fixture0",
+          "author_name": "公开作者",
+          "created_at": "2026-10-12T07:17:00+00:00",
+          "observed_at": "2026-10-12T09:17:00+00:00",
+          "metrics": {
+            "likes": 20,
+            "reposts": 3,
+            "replies": 2,
+            "quotes": 1,
+            "views": 900
+          },
+          "observations": [
+            {
+              "observed_at": "2026-10-12T09:17:00+00:00",
+              "metrics": {
+                "likes": 20,
+                "reposts": 3,
+                "replies": 2,
+                "quotes": 1,
+                "views": 900
+              }
+            }
+          ],
+          "growth": null,
+          "score": 28.21,
+          "scope": "币圈、华人博主、互联网趣事",
+          "scope_hash": "64e6468fc79aecfab3dd42616f3a3ff052171050381fb544e9c9f2154656e2a7",
+          "scope_notice": "仅代表配置关键词和观察账号的有限公开搜索样本，不是 X 全站或华语圈官方热榜。",
+          "evidence_scope": "原帖仅证明该作者公开发言；互动值仅为采样时的公开计数，不证明发言中的事实。"
+        }
+      }
+    },
+    {
+      "name": "decreasing_two_observations_is_invalid",
+      "now": "2026-10-12T09:17:00+00:00",
+      "report": {
+        "version": 1,
+        "status": "sampled",
+        "source": "X official recent-search sampled posts",
+        "scope": "币圈、华人博主、互联网趣事",
+        "scope_hash": "64e6468fc79aecfab3dd42616f3a3ff052171050381fb544e9c9f2154656e2a7",
+        "config_fingerprint": "ecaf516aaf504216acfa4d0abc171fa87f4d5f43728b7cce0fc41684ac38dda2",
+        "query": "(\"币圈\" OR \"比特币\" OR \"Web3\" OR \"华语博主\" OR \"互联网趣事\") (lang:zh-CN OR lang:zh-TW) -is:retweet -is:reply -is:quote",
+        "observed_at": "2026-10-12T09:17:00+00:00",
+        "checked_at": "2026-10-12T09:17:00+00:00",
+        "records": [
+          {
+            "id": "12345",
+            "url": "https://x.com/fixture0/status/12345",
+            "text": "钱包由自己保管和卡业务的数据安全是两个不同的问题。公开说明需要分别解释受影响范围和后续支持，我更关心修复细节。",
+            "author_id": "22222",
+            "author_name": "公开作者",
+            "author_handle": "fixture0",
+            "identity_source": "api_expansion",
+            "created_at": "2026-10-12T07:17:00+00:00",
+            "observed_at": "2026-10-12T09:17:00+00:00",
+            "lang": "zh",
+            "metrics": {
+              "likes": 20,
+              "reposts": 3,
+              "replies": 2,
+              "quotes": 1,
+              "views": 900
+            },
+            "total_interactions": 26,
+            "velocity_per_hour": null,
+            "growth": null,
+            "observations": [
+              {
+                "observed_at": "2026-10-12T08:17:00+00:00",
+                "metrics": {
+                  "likes": 30,
+                  "reposts": 3,
+                  "replies": 2,
+                  "quotes": 1,
+                  "views": 1000
+                }
+              },
+              {
+                "observed_at": "2026-10-12T09:17:00+00:00",
+                "metrics": {
+                  "likes": 20,
+                  "reposts": 3,
+                  "replies": 2,
+                  "quotes": 1,
+                  "views": 900
+                }
+              }
+            ],
+            "score": 28.21,
+            "context_complete": true,
+            "context_reason": "complete_original",
+            "evidence_scope": "原帖仅证明该作者公开发言；互动值仅为采样时的公开计数，不证明发言中的事实。"
+          }
+        ],
+        "sample_count": 1,
+        "returned_count": 1,
+        "max_results": 10,
+        "max_pages": 1,
+        "pages_read": 1,
+        "sample_is_exhaustive": false,
+        "partial_sample": false,
+        "filter_counts": {},
+        "baseline_observed_at": "2026-10-12T08:17:00+00:00",
+        "sample_author_count": 1,
+        "metric_basis": "public_metrics",
+        "scoring_method": "sample_interactions_velocity_freshness_v1",
+        "scope_notice": "仅代表配置关键词和观察账号的有限公开搜索样本，不是 X 全站或华语圈官方热榜。",
+        "evidence_notice": "原帖仅证明该作者公开发言；互动值仅为采样时的公开计数，不证明发言中的事实。",
+        "requests_attempted": 1,
+        "requests_completed": 1,
+        "requested_resource_bounds": {
+          "posts": 10,
+          "users": 10
+        },
+        "resources_returned": {
+          "posts": 1,
+          "users": 1
+        },
+        "reason": ""
+      },
+      "expected": {
+        "enabled": true,
+        "scope": "币圈、华人博主、互联网趣事",
+        "max_snapshot_age_hours": 3,
+        "lookback_hours": 18,
+        "minimum_sample_minutes": 10,
+        "scope_hash": "64e6468fc79aecfab3dd42616f3a3ff052171050381fb544e9c9f2154656e2a7",
+        "config_fingerprint": "ecaf516aaf504216acfa4d0abc171fa87f4d5f43728b7cce0fc41684ac38dda2"
+      },
+      "python_public": {
+        "version": 1,
+        "status": "invalid_snapshot",
+        "source": "X official recent-search sampled posts",
+        "scope": "币圈、华人博主、互联网趣事",
+        "observed_at": null,
+        "checked_at": "2026-10-12T09:17:00+00:00",
+        "records": [],
+        "sample_count": 0,
+        "returned_count": 0,
+        "max_results": 10,
+        "max_pages": 1,
+        "pages_read": 0,
+        "sample_is_exhaustive": false,
+        "partial_sample": false,
+        "filter_counts": {},
+        "baseline_observed_at": null,
+        "sample_author_count": 0,
+        "metric_basis": "public_metrics",
+        "scoring_method": "sample_interactions_velocity_freshness_v1",
+        "scope_notice": "仅代表配置关键词和观察账号的有限公开搜索样本，不是 X 全站或华语圈官方热榜。",
+        "evidence_notice": "原帖仅证明该作者公开发言；互动值仅为采样时的公开计数，不证明发言中的事实。",
+        "requests_attempted": 0,
+        "requests_completed": 0,
+        "requested_resource_bounds": {
+          "posts": 0,
+          "users": 0
+        },
+        "resources_returned": {
+          "posts": 0,
+          "users": 0
+        },
+        "reason": "",
+        "public_posts_created": 0,
+        "ai_calls": 0,
+        "publication_calls": 0
+      },
+      "candidate_count": 0,
+      "candidate_context": {}
+    },
+    {
+      "name": "expired_snapshot",
+      "now": "2026-10-12T12:17:00+00:00",
+      "report": {
+        "version": 1,
+        "status": "sampled",
+        "source": "X official recent-search sampled posts",
+        "scope": "币圈、华人博主、互联网趣事",
+        "scope_hash": "64e6468fc79aecfab3dd42616f3a3ff052171050381fb544e9c9f2154656e2a7",
+        "config_fingerprint": "ecaf516aaf504216acfa4d0abc171fa87f4d5f43728b7cce0fc41684ac38dda2",
+        "query": "(\"币圈\" OR \"比特币\" OR \"Web3\" OR \"华语博主\" OR \"互联网趣事\") (lang:zh-CN OR lang:zh-TW) -is:retweet -is:reply -is:quote",
+        "observed_at": "2026-10-12T08:17:00+00:00",
+        "checked_at": "2026-10-12T08:17:00+00:00",
+        "records": [
+          {
+            "id": "12345",
+            "url": "https://x.com/fixture0/status/12345",
+            "text": "钱包由自己保管和卡业务的数据安全是两个不同的问题。公开说明需要分别解释受影响范围和后续支持，我更关心修复细节。",
+            "author_id": "22222",
+            "author_name": "公开作者",
+            "author_handle": "fixture0",
+            "identity_source": "api_expansion",
+            "created_at": "2026-10-12T07:17:00+00:00",
+            "observed_at": "2026-10-12T08:17:00+00:00",
+            "lang": "zh",
+            "metrics": {
+              "likes": 30,
+              "reposts": 3,
+              "replies": 2,
+              "quotes": 1,
+              "views": 1000
+            },
+            "total_interactions": 36,
+            "velocity_per_hour": null,
+            "growth": null,
+            "observations": [
+              {
+                "observed_at": "2026-10-12T08:17:00+00:00",
+                "metrics": {
+                  "likes": 30,
+                  "reposts": 3,
+                  "replies": 2,
+                  "quotes": 1,
+                  "views": 1000
+                }
+              }
+            ],
+            "score": 33.82,
+            "context_complete": true,
+            "context_reason": "complete_original",
+            "evidence_scope": "原帖仅证明该作者公开发言；互动值仅为采样时的公开计数，不证明发言中的事实。"
+          }
+        ],
+        "sample_count": 1,
+        "returned_count": 1,
+        "max_results": 10,
+        "max_pages": 1,
+        "pages_read": 1,
+        "sample_is_exhaustive": false,
+        "partial_sample": false,
+        "filter_counts": {},
+        "baseline_observed_at": null,
+        "sample_author_count": 1,
+        "metric_basis": "public_metrics",
+        "scoring_method": "sample_interactions_velocity_freshness_v1",
+        "scope_notice": "仅代表配置关键词和观察账号的有限公开搜索样本，不是 X 全站或华语圈官方热榜。",
+        "evidence_notice": "原帖仅证明该作者公开发言；互动值仅为采样时的公开计数，不证明发言中的事实。",
+        "requests_attempted": 1,
+        "requests_completed": 1,
+        "requested_resource_bounds": {
+          "posts": 10,
+          "users": 10
+        },
+        "resources_returned": {
+          "posts": 1,
+          "users": 1
+        },
+        "reason": ""
+      },
+      "expected": {
+        "enabled": true,
+        "scope": "币圈、华人博主、互联网趣事",
+        "max_snapshot_age_hours": 3,
+        "lookback_hours": 18,
+        "minimum_sample_minutes": 10,
+        "scope_hash": "64e6468fc79aecfab3dd42616f3a3ff052171050381fb544e9c9f2154656e2a7",
+        "config_fingerprint": "ecaf516aaf504216acfa4d0abc171fa87f4d5f43728b7cce0fc41684ac38dda2"
+      },
+      "python_public": {
+        "version": 1,
+        "status": "expired",
+        "source": "X official recent-search sampled posts",
+        "scope": "币圈、华人博主、互联网趣事",
+        "observed_at": "2026-10-12T08:17:00+00:00",
+        "checked_at": "2026-10-12T08:17:00+00:00",
+        "records": [],
+        "sample_count": 0,
+        "returned_count": 1,
+        "max_results": 10,
+        "max_pages": 1,
+        "pages_read": 1,
+        "sample_is_exhaustive": false,
+        "partial_sample": false,
+        "filter_counts": {},
+        "baseline_observed_at": null,
+        "sample_author_count": 0,
+        "metric_basis": "public_metrics",
+        "scoring_method": "sample_interactions_velocity_freshness_v1",
+        "scope_notice": "仅代表配置关键词和观察账号的有限公开搜索样本，不是 X 全站或华语圈官方热榜。",
+        "evidence_notice": "原帖仅证明该作者公开发言；互动值仅为采样时的公开计数，不证明发言中的事实。",
+        "requests_attempted": 1,
+        "requests_completed": 1,
+        "requested_resource_bounds": {
+          "posts": 10,
+          "users": 10
+        },
+        "resources_returned": {
+          "posts": 1,
+          "users": 1
+        },
+        "reason": "",
+        "public_posts_created": 0,
+        "ai_calls": 0,
+        "publication_calls": 0
+      },
+      "candidate_count": 0,
+      "candidate_context": {}
+    }
+  ]
+}

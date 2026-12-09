@@ -1,0 +1,133 @@
+name: X workbench connection check
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/studio-connection.yml'
+      - 'cloud-console/scripts/inspect-studio-connection.mjs'
+      - 'cloud-console/scripts/verify-studio-connection.mjs'
+      - 'cloud-console/tests/studio-connection*.test.mjs'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: x-workbench-connection-check
+  cancel-in-progress: false
+
+jobs:
+  inspect:
+    if: github.repository == 'lesanderst2of-hash/x-' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Install locked connection diagnostic dependencies
+        working-directory: cloud-console
+        run: npm ci --omit=dev --ignore-scripts --no-audit --no-fund
+      - name: Verify connection diagnostics before granting credentials
+        id: offline
+        run: node --test cloud-console/tests/studio-connection*.test.mjs
+      - name: Inspect existing Cloudflare configuration without making changes
+        id: cloudflare
+        continue-on-error: true
+        env:
+          CLOUDFLARE_CONSOLE_TOKEN: ${{ secrets.CLOUDFLARE_CONSOLE_TOKEN }}
+        run: |
+          mkdir -p reports
+          node cloud-console/scripts/inspect-studio-connection.mjs > reports/studio-cloudflare.json
+      - name: Check the actual MCP endpoint without credentials
+        id: discovery
+        if: ${{ !cancelled() && steps.offline.outcome == 'success' }}
+        continue-on-error: true
+        run: |
+          node --input-type=module <<'NODE'
+          import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+          import { spawnSync } from 'node:child_process';
+          mkdirSync('reports', { recursive: true });
+          let audit;
+          try { audit = JSON.parse(readFileSync('reports/studio-cloudflare.json', 'utf8')); } catch {}
+          let report = {
+            status: 'unknown',
+            scope: 'anonymous_oauth_discovery_only',
+            chatgpt_connection: 'unverified',
+            checks: { discovery: { status: 'unknown', code: 'actual_resource_not_available' } },
+          };
+          let code = 2;
+          if (typeof audit?.resource_url === 'string') {
+            const args = ['cloud-console/scripts/verify-studio-connection.mjs', '--resource', audit.resource_url];
+            if (typeof audit.oauth_issuer === 'string') args.push('--expected-issuer', audit.oauth_issuer);
+            const result = spawnSync(process.execPath, args, { encoding: 'utf8', timeout: 60000, maxBuffer: 131072 });
+            try {
+              const parsed = JSON.parse(result.stdout);
+              if (['ready', 'blocked', 'unknown'].includes(parsed.status) && parsed.chatgpt_connection === 'unverified') {
+                report = parsed;
+                code = result.status ?? 2;
+              }
+            } catch {}
+          }
+          writeFileSync('reports/studio-discovery.json', JSON.stringify(report, null, 2) + '\n', { mode: 0o600 });
+          process.exitCode = code;
+          NODE
+      - name: Write a bounded connection report
+        if: ${{ !cancelled() && steps.offline.outcome == 'success' }}
+        run: |
+          node --input-type=module <<'NODE'
+          import { readFileSync, appendFileSync, statSync } from 'node:fs';
+          const read = path => {
+            try {
+              if (statSync(path).size > 32768) throw new Error('report_too_large');
+              return JSON.parse(readFileSync(path, 'utf8'));
+            }
+            catch { return { status: 'unknown', chatgpt_connection: 'unverified', reason: 'report_not_available' }; }
+          };
+          const report = {
+            commit: process.env.GITHUB_SHA,
+            cloudflare: read('reports/studio-cloudflare.json'),
+            discovery: read('reports/studio-discovery.json'),
+            chatgpt_connection: 'unverified',
+          };
+          console.log(JSON.stringify(report));
+          appendFileSync(process.env.GITHUB_STEP_SUMMARY,
+            '# X 工作台连接检查\n\n此任务只读取现有部署与匿名 OAuth 元数据，不保存草稿、调用模型或发送帖子。\n\n' +
+            '检查通过仅代表连接前置条件通过；ChatGPT 本人授权、刷新工具目录及真实工具调用仍需分别验证。\n\n' +
+            '```json\n' + JSON.stringify(report, null, 2) + '\n```\n');
+          NODE
+      - name: Keep sanitized diagnostic reports
+        if: ${{ !cancelled() && steps.offline.outcome == 'success' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: x-workbench-connection-${{ github.run_id }}
+          path: |
+            reports/studio-cloudflare.json
+            reports/studio-discovery.json
+          retention-days: 3
+          if-no-files-found: warn
+      - name: Report incomplete prerequisites
+        if: ${{ !cancelled() && steps.offline.outcome == 'success' }}
+        env:
+          CLOUDFLARE_OUTCOME: ${{ steps.cloudflare.outcome }}
+          DISCOVERY_OUTCOME: ${{ steps.discovery.outcome }}
+        run: |
+          node --input-type=module <<'NODE'
+          import { readFileSync, statSync } from 'node:fs';
+          const ready = path => {
+            try {
+              if (statSync(path).size > 32768) return false;
+              const report = JSON.parse(readFileSync(path, 'utf8'));
+              return report.status === 'ready' && report.chatgpt_connection === 'unverified';
+            } catch { return false; }
+          };
+          if (process.env.CLOUDFLARE_OUTCOME !== 'success' || process.env.DISCOVERY_OUTCOME !== 'success'
+              || !ready('reports/studio-cloudflare.json') || !ready('reports/studio-discovery.json')) {
+            console.error('Connection prerequisites are incomplete. See the sanitized report; ChatGPT connection remains unverified.');
+            process.exitCode = 1;
+          }
+          NODE

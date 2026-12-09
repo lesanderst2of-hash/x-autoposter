@@ -1,0 +1,39 @@
+{
+  "collected": 5,
+  "generated": 5,
+  "submitted": 0,
+  "status": "dry_run_complete",
+  "dry_run": true,
+  "queue_size": 0,
+  "available_slots": 5,
+  "editorial_source_rejections": 0,
+  "fresh_candidates": 5,
+  "selected_topics": 5,
+  "preview": [
+    {
+      "text": "[DEMO] Atlas 开放了卫星校准记录。我的判断：有了测量假设，外部研究者才能检查结果的基础；开放记录比只公布结论更有用。\nhttps://fixture.example/event/0/0",
+      "due_at": "2026-10-11T08:21:00+00:00",
+      "quality": 92.0
+    },
+    {
+      "text": "[DEMO] Birch 发布车站入口无障碍数据。我的判断：路线是否方便，不能只看车站的位置，还要看从入口到站台的实际路径。\nhttps://fixture.example/event/0/1",
+      "due_at": "2026-10-11T09:33:00+00:00",
+      "quality": 92.0
+    },
+    {
+      "text": "[DEMO] Cedar 随实验报告公布了材料操作流程。我的判断：看到结论之后，先看看别人能否重复这套过程，比只盯着亮眼结果更有用。\nhttps://fixture.example/event/0/2",
+      "due_at": "2026-10-11T10:45:00+00:00",
+      "quality": 92.0
+    },
+    {
+      "text": "[DEMO] Delta 公开了能源核算的边界假设。我的判断：比较不同结果之前，得先确认它们算了哪些环节，别把口径差异当成效果差异。\nhttps://fixture.example/event/0/3",
+      "due_at": "2026-10-11T11:57:00+00:00",
+      "quality": 92.0
+    },
+    {
+      "text": "[DEMO] Elm 公开了教育资源审核标准。我的判断：标准透明后，老师才有机会判断这套筛选方式是否适合自己的课堂。\nhttps://fixture.example/event/0/4",
+      "due_at": "2026-10-11T13:09:00+00:00",
+      "quality": 92.0
+    }
+  ]
+}

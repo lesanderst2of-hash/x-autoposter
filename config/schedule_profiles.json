@@ -1,0 +1,16 @@
+{
+  "four_runs": {
+    "description": "每天四次，每次最多五条；预排未来12小时，保持线上每日目标（新配置默认10条）",
+    "interval_hours": 6,
+    "max_per_run": 5,
+    "lookahead_hours": 12,
+    "cron_utc": "17 0,6,12,18 * * *"
+  },
+  "six_runs": {
+    "description": "每天六次，每次最多四条；保持线上每日目标（新配置默认10条），预留补充机会",
+    "interval_hours": 4,
+    "max_per_run": 4,
+    "lookahead_hours": 12,
+    "cron_utc": "17 0,4,8,12,16,20 * * *"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "approval_ref": "owner-production-feedback-20261019",
+  "provider": "buffer",
+  "daily_calls": 10,
+  "daily_reserved_usd": 0,
+  "per_call_reserved_usd": 0,
+  "max_posts_per_run": 1,
+  "buffer_headroom": 10
+}

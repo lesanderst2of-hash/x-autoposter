@@ -1,0 +1,32 @@
+{
+  "checks": 25,
+  "passed": [
+    "startup_controls_wait_for_configuration",
+    "overview_model_loaded",
+    "budget_warning_visible",
+    "configured_editorial_status_visible",
+    "editorial_positioning_and_exclusion_visible",
+    "measured_reference_keeps_sample_limitations_visible",
+    "offline_doctor_rendered",
+    "settings_saved_with_revision_and_csrf",
+    "operator_exclusions_saved_without_policy_toggle",
+    "untrusted_text_rendered_without_html_execution",
+    "history_result_lazy_loaded",
+    "simulation_result_rendered",
+    "double_save_while_pending_blocked",
+    "edits_during_save_preserved",
+    "preserved_edits_can_be_saved_next",
+    "dirty_refresh_preserves_local_edits",
+    "conflict_does_not_adopt_remote_revision_or_overwrite",
+    "reload_cancel_preserves_edit",
+    "explicit_reload_resolves_conflict",
+    "reconnection_preserves_unsaved_form",
+    "restart_recovers_csrf_without_automatic_write_retry",
+    "job_poll_recovered_from_history_without_resubmit",
+    "clipboard_denial_has_manual_fallback",
+    "no_credential_entry",
+    "no_live_route_used"
+  ],
+  "external_network_calls": 0,
+  "scope": "DOM + mock API interaction; not browser visual/CSP or real Mac verification"
+}

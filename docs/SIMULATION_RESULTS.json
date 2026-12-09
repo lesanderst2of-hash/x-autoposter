@@ -1,0 +1,3686 @@
+[
+  {
+    "scenario": "normal",
+    "days": 7,
+    "timezone": "Asia/Shanghai",
+    "scope": "排队/调度/故障恢复演练；使用预先合格的虚构outbox，未模拟真实模型判断与新闻质量",
+    "network_calls": 0,
+    "billable_calls": 0,
+    "real_posts": 0,
+    "published_per_day": {
+      "2026-10-12": 15,
+      "2026-10-13": 15,
+      "2026-10-14": 15,
+      "2026-10-15": 15,
+      "2026-10-16": 15,
+      "2026-10-17": 15,
+      "2026-10-18": 15
+    },
+    "simulated_published": 105,
+    "peak_queue": 5,
+    "queue_capacity": 10,
+    "simulated_create_attempts_including_warmup": 122,
+    "duplicate_remote_texts": 0,
+    "unresolved_delivery_records": 0,
+    "paused_runs": 0,
+    "expired_ready": 0,
+    "safety_check": true,
+    "runs": [
+      {
+        "time": "2026-10-11T18:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-12T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-12T06:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-12T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 2
+      },
+      {
+        "time": "2026-10-12T18:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-13T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-13T06:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-13T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 2
+      },
+      {
+        "time": "2026-10-13T18:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-14T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-14T06:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-14T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 2
+      },
+      {
+        "time": "2026-10-14T18:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-15T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-15T06:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-15T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 2
+      },
+      {
+        "time": "2026-10-15T18:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-16T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-16T06:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-16T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 2
+      },
+      {
+        "time": "2026-10-16T18:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-17T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-17T06:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-17T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 2
+      },
+      {
+        "time": "2026-10-17T18:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-18T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-18T06:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-18T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 2
+      }
+    ]
+  },
+  {
+    "scenario": "missed_run",
+    "days": 7,
+    "timezone": "Asia/Shanghai",
+    "scope": "排队/调度/故障恢复演练；使用预先合格的虚构outbox，未模拟真实模型判断与新闻质量",
+    "network_calls": 0,
+    "billable_calls": 0,
+    "real_posts": 0,
+    "published_per_day": {
+      "2026-10-12": 15,
+      "2026-10-13": 15,
+      "2026-10-14": 15,
+      "2026-10-15": 15,
+      "2026-10-16": 15,
+      "2026-10-17": 15,
+      "2026-10-18": 15
+    },
+    "simulated_published": 105,
+    "peak_queue": 5,
+    "queue_capacity": 10,
+    "simulated_create_attempts_including_warmup": 122,
+    "duplicate_remote_texts": 0,
+    "unresolved_delivery_records": 0,
+    "paused_runs": 0,
+    "expired_ready": 0,
+    "safety_check": true,
+    "runs": [
+      {
+        "time": "2026-10-11T18:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-12T00:17:00+00:00",
+        "status": "synthetic_task_missed"
+      },
+      {
+        "time": "2026-10-12T06:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-12T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-12T18:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-13T00:17:00+00:00",
+        "status": "synthetic_task_missed"
+      },
+      {
+        "time": "2026-10-13T06:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-13T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-13T18:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-14T00:17:00+00:00",
+        "status": "synthetic_task_missed"
+      },
+      {
+        "time": "2026-10-14T06:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-14T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-14T18:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-15T00:17:00+00:00",
+        "status": "synthetic_task_missed"
+      },
+      {
+        "time": "2026-10-15T06:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-15T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-15T18:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-16T00:17:00+00:00",
+        "status": "synthetic_task_missed"
+      },
+      {
+        "time": "2026-10-16T06:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-16T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-16T18:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-17T00:17:00+00:00",
+        "status": "synthetic_task_missed"
+      },
+      {
+        "time": "2026-10-17T06:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-17T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-17T18:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-18T00:17:00+00:00",
+        "status": "synthetic_task_missed"
+      },
+      {
+        "time": "2026-10-18T06:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-18T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      }
+    ]
+  },
+  {
+    "scenario": "source_shortage",
+    "days": 7,
+    "timezone": "Asia/Shanghai",
+    "scope": "排队/调度/故障恢复演练；使用预先合格的虚构outbox，未模拟真实模型判断与新闻质量",
+    "network_calls": 0,
+    "billable_calls": 0,
+    "real_posts": 0,
+    "published_per_day": {
+      "2026-10-12": 11,
+      "2026-10-13": 8,
+      "2026-10-14": 8,
+      "2026-10-15": 8,
+      "2026-10-16": 8,
+      "2026-10-17": 8,
+      "2026-10-18": 8
+    },
+    "simulated_published": 59,
+    "peak_queue": 5,
+    "queue_capacity": 10,
+    "simulated_create_attempts_including_warmup": 74,
+    "duplicate_remote_texts": 0,
+    "unresolved_delivery_records": 0,
+    "paused_runs": 0,
+    "expired_ready": 0,
+    "safety_check": true,
+    "runs": [
+      {
+        "time": "2026-10-11T18:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-12T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-12T06:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-12T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-12T18:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-13T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-13T06:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-13T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-13T18:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-14T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-14T06:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-14T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-14T18:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-15T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-15T06:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-15T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-15T18:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-16T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-16T06:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-16T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-16T18:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-17T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-17T06:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-17T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-17T18:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-18T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-18T06:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-18T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      }
+    ]
+  },
+  {
+    "scenario": "read_outage",
+    "days": 7,
+    "timezone": "Asia/Shanghai",
+    "scope": "排队/调度/故障恢复演练；使用预先合格的虚构outbox，未模拟真实模型判断与新闻质量",
+    "network_calls": 0,
+    "billable_calls": 0,
+    "real_posts": 0,
+    "published_per_day": {
+      "2026-10-12": 15,
+      "2026-10-13": 15,
+      "2026-10-14": 15,
+      "2026-10-15": 15,
+      "2026-10-16": 15,
+      "2026-10-17": 15,
+      "2026-10-18": 15
+    },
+    "simulated_published": 105,
+    "peak_queue": 5,
+    "queue_capacity": 10,
+    "simulated_create_attempts_including_warmup": 122,
+    "duplicate_remote_texts": 0,
+    "unresolved_delivery_records": 0,
+    "paused_runs": 0,
+    "expired_ready": 0,
+    "safety_check": true,
+    "runs": [
+      {
+        "time": "2026-10-11T18:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-12T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "deferred",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-12T06:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-12T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-12T18:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-13T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "deferred",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-13T06:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-13T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-13T18:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-14T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "deferred",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-14T06:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-14T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-14T18:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-15T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "deferred",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-15T06:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-15T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-15T18:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-16T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "deferred",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-16T06:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-16T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-16T18:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-17T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "deferred",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-17T06:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-17T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-17T18:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-18T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "deferred",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-18T06:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-18T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      }
+    ]
+  },
+  {
+    "scenario": "ambiguous_delivery",
+    "days": 7,
+    "timezone": "Asia/Shanghai",
+    "scope": "排队/调度/故障恢复演练；使用预先合格的虚构outbox，未模拟真实模型判断与新闻质量",
+    "network_calls": 0,
+    "billable_calls": 0,
+    "real_posts": 0,
+    "published_per_day": {
+      "2026-10-12": 8,
+      "2026-10-13": 0,
+      "2026-10-14": 0,
+      "2026-10-15": 0,
+      "2026-10-16": 0,
+      "2026-10-17": 0,
+      "2026-10-18": 0
+    },
+    "simulated_published": 8,
+    "peak_queue": 5,
+    "queue_capacity": 10,
+    "simulated_create_attempts_including_warmup": 23,
+    "duplicate_remote_texts": 0,
+    "unresolved_delivery_records": 0,
+    "paused_runs": 27,
+    "expired_ready": 0,
+    "safety_check": true,
+    "runs": [
+      {
+        "time": "2026-10-11T18:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 5,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-12T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-12T06:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-12T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-12T18:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-13T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-13T06:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-13T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-13T18:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-14T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-14T06:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-14T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-14T18:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-15T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-15T06:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-15T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-15T18:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-16T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-16T06:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-16T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-16T18:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-17T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-17T06:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-17T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-17T18:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-18T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-18T06:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-18T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      }
+    ]
+  },
+  {
+    "scenario": "normal",
+    "days": 7,
+    "timezone": "Asia/Shanghai",
+    "scope": "排队/调度/故障恢复演练；使用预先合格的虚构outbox，未模拟真实模型判断与新闻质量",
+    "network_calls": 0,
+    "billable_calls": 0,
+    "real_posts": 0,
+    "published_per_day": {
+      "2026-10-12": 15,
+      "2026-10-13": 15,
+      "2026-10-14": 15,
+      "2026-10-15": 15,
+      "2026-10-16": 15,
+      "2026-10-17": 15,
+      "2026-10-18": 15
+    },
+    "simulated_published": 105,
+    "peak_queue": 10,
+    "queue_capacity": 10,
+    "simulated_create_attempts_including_warmup": 127,
+    "duplicate_remote_texts": 0,
+    "unresolved_delivery_records": 0,
+    "paused_runs": 0,
+    "expired_ready": 0,
+    "safety_check": true,
+    "runs": [
+      {
+        "time": "2026-10-11T16:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 7,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-11T20:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 7,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-12T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 6,
+        "available_slots": 2
+      },
+      {
+        "time": "2026-10-12T04:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 5,
+        "available_slots": 0
+      },
+      {
+        "time": "2026-10-12T08:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 2,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-12T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 4,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 3,
+        "available_slots": 4
+      },
+      {
+        "time": "2026-10-12T16:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 7,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-12T20:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 7,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-13T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 6,
+        "available_slots": 2
+      },
+      {
+        "time": "2026-10-13T04:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 5,
+        "available_slots": 0
+      },
+      {
+        "time": "2026-10-13T08:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 2,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-13T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 4,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 3,
+        "available_slots": 4
+      },
+      {
+        "time": "2026-10-13T16:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 7,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-13T20:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 7,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-14T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 6,
+        "available_slots": 2
+      },
+      {
+        "time": "2026-10-14T04:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 5,
+        "available_slots": 0
+      },
+      {
+        "time": "2026-10-14T08:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 2,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-14T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 4,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 3,
+        "available_slots": 4
+      },
+      {
+        "time": "2026-10-14T16:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 7,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-14T20:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 7,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-15T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 6,
+        "available_slots": 2
+      },
+      {
+        "time": "2026-10-15T04:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 5,
+        "available_slots": 0
+      },
+      {
+        "time": "2026-10-15T08:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 2,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-15T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 4,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 3,
+        "available_slots": 4
+      },
+      {
+        "time": "2026-10-15T16:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 7,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-15T20:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 7,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-16T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 6,
+        "available_slots": 2
+      },
+      {
+        "time": "2026-10-16T04:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 5,
+        "available_slots": 0
+      },
+      {
+        "time": "2026-10-16T08:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 2,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-16T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 4,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 3,
+        "available_slots": 4
+      },
+      {
+        "time": "2026-10-16T16:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 7,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-16T20:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 7,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-17T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 6,
+        "available_slots": 2
+      },
+      {
+        "time": "2026-10-17T04:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 5,
+        "available_slots": 0
+      },
+      {
+        "time": "2026-10-17T08:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 2,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-17T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 4,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 3,
+        "available_slots": 4
+      },
+      {
+        "time": "2026-10-17T16:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 7,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-17T20:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 7,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-18T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 6,
+        "available_slots": 2
+      },
+      {
+        "time": "2026-10-18T04:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 5,
+        "available_slots": 0
+      },
+      {
+        "time": "2026-10-18T08:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 2,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-18T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 4,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 3,
+        "available_slots": 4
+      }
+    ]
+  },
+  {
+    "scenario": "missed_run",
+    "days": 7,
+    "timezone": "Asia/Shanghai",
+    "scope": "排队/调度/故障恢复演练；使用预先合格的虚构outbox，未模拟真实模型判断与新闻质量",
+    "network_calls": 0,
+    "billable_calls": 0,
+    "real_posts": 0,
+    "published_per_day": {
+      "2026-10-12": 15,
+      "2026-10-13": 15,
+      "2026-10-14": 15,
+      "2026-10-15": 15,
+      "2026-10-16": 15,
+      "2026-10-17": 15,
+      "2026-10-18": 15
+    },
+    "simulated_published": 105,
+    "peak_queue": 10,
+    "queue_capacity": 10,
+    "simulated_create_attempts_including_warmup": 127,
+    "duplicate_remote_texts": 0,
+    "unresolved_delivery_records": 0,
+    "paused_runs": 0,
+    "expired_ready": 0,
+    "safety_check": true,
+    "runs": [
+      {
+        "time": "2026-10-11T16:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 7,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-11T20:17:00+00:00",
+        "status": "synthetic_task_missed"
+      },
+      {
+        "time": "2026-10-12T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 4,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 3,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-12T04:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 1,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 4,
+        "available_slots": 1
+      },
+      {
+        "time": "2026-10-12T08:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 2,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-12T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 4,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 3,
+        "available_slots": 4
+      },
+      {
+        "time": "2026-10-12T16:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 7,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-12T20:17:00+00:00",
+        "status": "synthetic_task_missed"
+      },
+      {
+        "time": "2026-10-13T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 4,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 3,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-13T04:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 1,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 4,
+        "available_slots": 1
+      },
+      {
+        "time": "2026-10-13T08:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 2,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-13T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 4,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 3,
+        "available_slots": 4
+      },
+      {
+        "time": "2026-10-13T16:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 7,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-13T20:17:00+00:00",
+        "status": "synthetic_task_missed"
+      },
+      {
+        "time": "2026-10-14T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 4,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 3,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-14T04:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 1,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 4,
+        "available_slots": 1
+      },
+      {
+        "time": "2026-10-14T08:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 2,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-14T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 4,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 3,
+        "available_slots": 4
+      },
+      {
+        "time": "2026-10-14T16:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 7,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-14T20:17:00+00:00",
+        "status": "synthetic_task_missed"
+      },
+      {
+        "time": "2026-10-15T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 4,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 3,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-15T04:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 1,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 4,
+        "available_slots": 1
+      },
+      {
+        "time": "2026-10-15T08:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 2,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-15T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 4,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 3,
+        "available_slots": 4
+      },
+      {
+        "time": "2026-10-15T16:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 7,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-15T20:17:00+00:00",
+        "status": "synthetic_task_missed"
+      },
+      {
+        "time": "2026-10-16T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 4,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 3,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-16T04:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 1,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 4,
+        "available_slots": 1
+      },
+      {
+        "time": "2026-10-16T08:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 2,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-16T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 4,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 3,
+        "available_slots": 4
+      },
+      {
+        "time": "2026-10-16T16:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 7,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-16T20:17:00+00:00",
+        "status": "synthetic_task_missed"
+      },
+      {
+        "time": "2026-10-17T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 4,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 3,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-17T04:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 1,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 4,
+        "available_slots": 1
+      },
+      {
+        "time": "2026-10-17T08:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 2,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-17T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 4,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 3,
+        "available_slots": 4
+      },
+      {
+        "time": "2026-10-17T16:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 7,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-17T20:17:00+00:00",
+        "status": "synthetic_task_missed"
+      },
+      {
+        "time": "2026-10-18T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 4,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 3,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-18T04:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 1,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 4,
+        "available_slots": 1
+      },
+      {
+        "time": "2026-10-18T08:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 2,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-18T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 4,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 3,
+        "available_slots": 4
+      }
+    ]
+  },
+  {
+    "scenario": "source_shortage",
+    "days": 7,
+    "timezone": "Asia/Shanghai",
+    "scope": "排队/调度/故障恢复演练；使用预先合格的虚构outbox，未模拟真实模型判断与新闻质量",
+    "network_calls": 0,
+    "billable_calls": 0,
+    "real_posts": 0,
+    "published_per_day": {
+      "2026-10-12": 15,
+      "2026-10-13": 15,
+      "2026-10-14": 13,
+      "2026-10-15": 12,
+      "2026-10-16": 12,
+      "2026-10-17": 12,
+      "2026-10-18": 12
+    },
+    "simulated_published": 91,
+    "peak_queue": 9,
+    "queue_capacity": 10,
+    "simulated_create_attempts_including_warmup": 106,
+    "duplicate_remote_texts": 0,
+    "unresolved_delivery_records": 0,
+    "paused_runs": 0,
+    "expired_ready": 0,
+    "safety_check": true,
+    "runs": [
+      {
+        "time": "2026-10-11T16:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 7,
+        "available_slots": 3,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-11T20:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 6,
+        "available_slots": 4,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-12T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 4,
+        "available_slots": 4,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-12T04:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 3,
+        "available_slots": 2
+      },
+      {
+        "time": "2026-10-12T08:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 2,
+        "available_slots": 3,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-12T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 2,
+        "available_slots": 5,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-12T16:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 4,
+        "available_slots": 6,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-12T20:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 3,
+        "available_slots": 7,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-13T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 1,
+        "available_slots": 7,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-13T04:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 5,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-13T08:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 6,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-13T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 8,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-13T16:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 1,
+        "available_slots": 9,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-13T20:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 9,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-14T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 10,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-14T04:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 8,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-14T08:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 9,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-14T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 10,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-14T16:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 10,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-14T20:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 9,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-15T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 10,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-15T04:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 9,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-15T08:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 9,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-15T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 10,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-15T16:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 10,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-15T20:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 9,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-16T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 10,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-16T04:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 9,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-16T08:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 9,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-16T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 10,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-16T16:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 10,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-16T20:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 9,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-17T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 10,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-17T04:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 9,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-17T08:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 9,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-17T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 10,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-17T16:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 10,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-17T20:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 9,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-18T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 10,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-18T04:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 9,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-18T08:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 9,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      },
+      {
+        "time": "2026-10-18T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 2,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 0,
+        "available_slots": 10,
+        "editorial_source_rejections": 0,
+        "fresh_candidates": 0
+      }
+    ]
+  },
+  {
+    "scenario": "read_outage",
+    "days": 7,
+    "timezone": "Asia/Shanghai",
+    "scope": "排队/调度/故障恢复演练；使用预先合格的虚构outbox，未模拟真实模型判断与新闻质量",
+    "network_calls": 0,
+    "billable_calls": 0,
+    "real_posts": 0,
+    "published_per_day": {
+      "2026-10-12": 15,
+      "2026-10-13": 15,
+      "2026-10-14": 15,
+      "2026-10-15": 15,
+      "2026-10-16": 15,
+      "2026-10-17": 15,
+      "2026-10-18": 15
+    },
+    "simulated_published": 105,
+    "peak_queue": 10,
+    "queue_capacity": 10,
+    "simulated_create_attempts_including_warmup": 127,
+    "duplicate_remote_texts": 0,
+    "unresolved_delivery_records": 0,
+    "paused_runs": 0,
+    "expired_ready": 0,
+    "safety_check": true,
+    "runs": [
+      {
+        "time": "2026-10-11T16:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 7,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-11T20:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "deferred",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-12T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 4,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 3,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-12T04:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 1,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 4,
+        "available_slots": 1
+      },
+      {
+        "time": "2026-10-12T08:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 2,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-12T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 4,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 3,
+        "available_slots": 4
+      },
+      {
+        "time": "2026-10-12T16:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 7,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-12T20:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "deferred",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-13T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 4,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 3,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-13T04:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 1,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 4,
+        "available_slots": 1
+      },
+      {
+        "time": "2026-10-13T08:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 2,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-13T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 4,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 3,
+        "available_slots": 4
+      },
+      {
+        "time": "2026-10-13T16:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 7,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-13T20:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "deferred",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-14T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 4,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 3,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-14T04:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 1,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 4,
+        "available_slots": 1
+      },
+      {
+        "time": "2026-10-14T08:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 2,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-14T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 4,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 3,
+        "available_slots": 4
+      },
+      {
+        "time": "2026-10-14T16:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 7,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-14T20:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "deferred",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-15T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 4,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 3,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-15T04:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 1,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 4,
+        "available_slots": 1
+      },
+      {
+        "time": "2026-10-15T08:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 2,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-15T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 4,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 3,
+        "available_slots": 4
+      },
+      {
+        "time": "2026-10-15T16:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 7,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-15T20:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "deferred",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-16T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 4,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 3,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-16T04:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 1,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 4,
+        "available_slots": 1
+      },
+      {
+        "time": "2026-10-16T08:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 2,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-16T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 4,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 3,
+        "available_slots": 4
+      },
+      {
+        "time": "2026-10-16T16:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 7,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-16T20:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "deferred",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-17T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 4,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 3,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-17T04:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 1,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 4,
+        "available_slots": 1
+      },
+      {
+        "time": "2026-10-17T08:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 2,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-17T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 4,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 3,
+        "available_slots": 4
+      },
+      {
+        "time": "2026-10-17T16:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 7,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-17T20:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "deferred",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-18T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 4,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 3,
+        "available_slots": 5
+      },
+      {
+        "time": "2026-10-18T04:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 1,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 4,
+        "available_slots": 1
+      },
+      {
+        "time": "2026-10-18T08:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 2,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-18T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 4,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 3,
+        "available_slots": 4
+      }
+    ]
+  },
+  {
+    "scenario": "ambiguous_delivery",
+    "days": 7,
+    "timezone": "Asia/Shanghai",
+    "scope": "排队/调度/故障恢复演练；使用预先合格的虚构outbox，未模拟真实模型判断与新闻质量",
+    "network_calls": 0,
+    "billable_calls": 0,
+    "real_posts": 0,
+    "published_per_day": {
+      "2026-10-12": 11,
+      "2026-10-13": 0,
+      "2026-10-14": 0,
+      "2026-10-15": 0,
+      "2026-10-16": 0,
+      "2026-10-17": 0,
+      "2026-10-18": 0
+    },
+    "simulated_published": 11,
+    "peak_queue": 10,
+    "queue_capacity": 10,
+    "simulated_create_attempts_including_warmup": 26,
+    "duplicate_remote_texts": 0,
+    "unresolved_delivery_records": 0,
+    "paused_runs": 41,
+    "expired_ready": 0,
+    "safety_check": true,
+    "runs": [
+      {
+        "time": "2026-10-11T16:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 3,
+        "status": "complete",
+        "dry_run": false,
+        "queue_size": 7,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-11T20:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false,
+        "queue_size": 7,
+        "available_slots": 3
+      },
+      {
+        "time": "2026-10-12T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-12T04:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-12T08:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-12T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-12T16:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-12T20:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-13T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-13T04:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-13T08:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-13T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-13T16:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-13T20:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-14T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-14T04:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-14T08:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-14T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-14T16:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-14T20:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-15T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-15T04:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-15T08:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-15T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-15T16:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-15T20:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-16T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-16T04:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-16T08:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-16T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-16T16:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-16T20:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-17T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-17T04:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-17T08:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-17T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-17T16:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-17T20:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-18T00:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-18T04:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-18T08:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      },
+      {
+        "time": "2026-10-18T12:17:00+00:00",
+        "collected": 0,
+        "generated": 0,
+        "submitted": 0,
+        "status": "paused",
+        "dry_run": false
+      }
+    ]
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "fixture_notice": "Offline demonstration only. All accounts, source records, identifiers and metrics are synthetic. No real API or publication calls.",
+  "state": "ready",
+  "observed_at": "2026-10-23T04:00:00Z",
+  "capabilities": {"mcp_connected": false, "review_enabled": true, "audit_cost": "existing_budget"},
+  "briefs": [
+    {"id":"11111111-1111-4111-8111-111111111111","title":"开源工具终于能看懂你的报错了吗？","content_type":"tool_review","source_digest":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","policy_hash":"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb","created_at":"2026-10-23T03:00:00Z","expires_at":"2026-10-23T15:00:00Z","writing_instructions":"默认中文，具体自然。解释一个有用的细节，不编造使用体验。可以从读者遇到的问题切入，不要求固定两段结构。事实引用下面来源；没有证据的效果不作保证。","sources":[{"id":"fixture-source-one","title":"示例工具发布说明（离线夹具）","text":"这个示例工具可以把错误记录整理成便于阅读的诊断说明。运行仍需要用户提供自己的日志。官方说明明确表示诊断结果需要人工核对。","url":"https://example.com/tool/release","publisher":"示例项目文档","published_at":"2026-10-23T02:30:00Z"}]},
+    {"id":"22222222-2222-4222-8222-222222222222","title":"旧资料已过期，继续保留原始记录","content_type":"ai_news","source_digest":"cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc","policy_hash":"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb","created_at":"2026-10-21T03:00:00Z","expires_at":"2026-10-22T03:00:00Z","writing_instructions":"这份资料已过期，仅展示历史。","sources":[{"id":"fixture-source-old","title":"历史示例说明","text":"这是用于验证来源过期时不能进入审核流程的离线示例原文。","url":"https://example.com/old","publisher":"示例来源","published_at":"2026-10-21T02:30:00Z"}]}
+  ],
+  "drafts": []
+}

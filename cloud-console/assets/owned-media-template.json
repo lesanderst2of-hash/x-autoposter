@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "asset_file": "./my-photo.png",
+  "source_url": "https://example.com/project",
+  "basis": "owned",
+  "reference": "请填写本人所有权或明确转载授权的核对记录",
+  "attested_for_x_attachment": false,
+  "alt_text": "请根据实际画面填写，不要编造内容"
+}

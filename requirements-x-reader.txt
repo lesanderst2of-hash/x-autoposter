@@ -1,0 +1,2 @@
+# Optional isolated reader only; upstream 0.8.6 is not published on PyPI.
+twitter-cli @ https://github.com/public-clis/twitter-cli/archive/7c634e0d396b1e7af9f63315b414925fe4f29ae7.zip

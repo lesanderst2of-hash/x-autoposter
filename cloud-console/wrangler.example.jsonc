@@ -1,0 +1,35 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "x-autoposter-console",
+  "main": "console-worker.mjs",
+  "compatibility_date": "2026-10-13",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": { "enabled": true, "head_sampling_rate": 1 },
+  "assets": { "directory": "./assets", "binding": "ASSETS", "run_worker_first": true },
+  "hyperdrive": [{ "binding": "HYPERDRIVE", "id": "REPLACE_WITH_CACHE_DISABLED_HYPERDRIVE_ID" }],
+  // SQLite Durable Objects work on Workers Free; over-quota operations fail.
+  // This binding takes precedence over an optional existing R2 media binding.
+  // Keep the flag below false until origin/secret and private readback pass.
+  "durable_objects": {
+    "bindings": [{ "name": "CENTRAL_MEDIA_STORAGE", "class_name": "PostboxMediaStore" }]
+  },
+  "migrations": [{ "tag": "postbox-media-v1", "new_sqlite_classes": ["PostboxMediaStore"] }],
+  "vars": {
+    "OWNER_EMAIL": "REPLACE_WITH_OWNER_EMAIL",
+    "TEAM_DOMAIN": "https://REPLACE_WITH_TEAM.cloudflareaccess.com",
+    "POLICY_AUD": "REPLACE_WITH_ACCESS_APPLICATION_AUD",
+    "CONSOLE_ORIGIN": "https://REPLACE_WITH_WORKER.workers.dev",
+    // This guard is required; separately verify the binding itself was created
+    // with --caching-disabled. Merely setting this variable does not disable caching.
+    "HYPERDRIVE_CACHE_DISABLED": "false",
+    "CONTENT_WORKBENCH_ENABLED": "false",
+    "CONTENT_WORKBENCH_REVIEW_ENABLED": "false",
+    "CENTRAL_CONTROL_ENABLED": "false",
+    "CENTRAL_MEDIA_ENABLED": "false",
+    "CENTRAL_MEDIA_ORIGIN": "https://REPLACE_WITH_WORKER.workers.dev",
+    "TRACKING_DISPLAY_JSON": "{\"enabled\":false}"
+  }
+  // No DATABASE_URL, AI or Buffer credentials belong in this file or ASSETS.
+}

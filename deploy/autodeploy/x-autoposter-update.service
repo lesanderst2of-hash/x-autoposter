@@ -1,0 +1,27 @@
+[Unit]
+Description=Check main and validate an isolated X autoposter release
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=root
+ExecStart=/usr/bin/python3 /usr/local/lib/xautoposter-deploy/controller.py
+ExecStopPost=-/usr/bin/python3 /usr/local/lib/xautoposter-deploy/relay-launch.py
+LoadCredential=github-read-token:/etc/xautoposter-deploy/github-read-token
+Environment=PYTHONDONTWRITEBYTECODE=1
+TimeoutStartSec=10min
+Restart=no
+UMask=0077
+Nice=15
+CPUQuota=25%
+MemoryMax=160M
+TasksMax=64
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+NoNewPrivileges=yes
+RestrictSUIDSGID=yes
+ReadWritePaths=/opt/xautoposter-deploy /var/lib/xautoposter-deploy /var/lib/xautoposter/hourly.lock /var/lib/xautoposter/release.lock
+ReadOnlyPaths=/var/lib/xautoposter/config
+InaccessiblePaths=/etc/xautoposter/runtime.env

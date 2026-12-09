@@ -1,0 +1,8 @@
+{
+  "notice": "示例均默认关闭；先确定领域、核对源授权和可用性，再复制到 settings.json 的 sources。不要把示例当作已确定的运营方向。",
+  "sources": [
+    {"id": "openai-blog", "kind": "rss", "enabled": false, "url": "https://openai.com/news/rss.xml", "allowed_domains": ["openai.com"], "trust": 0.95, "primary": true, "publisher": "OpenAI"},
+    {"id": "arxiv-cs-ai", "kind": "rss", "enabled": false, "url": "https://rss.arxiv.org/rss/cs.AI", "allowed_domains": ["arxiv.org", "rss.arxiv.org"], "trust": 0.85, "primary": true, "publisher": "arXiv", "note": "预印本不等同于同行评审结论；正文必须标注其性质。"},
+    {"id": "your-official-api", "kind": "json", "enabled": false, "url": "https://example.org/api/news", "allowed_domains": ["example.org"], "trust": 0.9, "primary": true, "publisher": "填写机构", "items_path": "data.items", "fields": {"url": "url", "title": "title", "published_at": "published_at", "summary": "summary"}, "token_env": "SOURCE_NEWS_TOKEN"}
+  ]
+}

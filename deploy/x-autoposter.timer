@@ -1,0 +1,11 @@
+[Unit]
+Description=Run X autoposter once every hour
+
+[Timer]
+OnCalendar=*-*-* *:17:00 UTC
+Persistent=true
+AccuracySec=30s
+Unit=x-autoposter.service
+
+[Install]
+WantedBy=timers.target

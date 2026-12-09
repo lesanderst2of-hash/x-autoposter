@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "x-autoposter"
+version = "1.6.3"
+description = "Evidence-grounded, budget-limited X publishing through the official Buffer API"
+requires-python = ">=3.11"
+dependencies = ["psycopg[binary]==3.3.6", "tzdata==2026.5", "Pillow==13.0.0", "cryptography==50.0.2"]
+
+[project.scripts]
+x-autoposter = "xautoposter.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["xautoposter*"]
+
+[tool.ruff]
+# Explicit project scope; no inheritance from machine-wide lint settings.
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "F"]
+
+[tool.setuptools.package-data]
+xautoposter = ["schema.sql", "analytics_schema.sql", "content_workbench_schema.sql", "central_control_schema.sql", "central_content_schema.sql", "web/*"]

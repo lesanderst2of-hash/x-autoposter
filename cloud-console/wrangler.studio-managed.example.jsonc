@@ -1,0 +1,39 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "x-content-studio-mcp",
+  "main": "studio-mcp.mjs",
+  "compatibility_date": "2026-10-23",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": { "enabled": false },
+  // New dedicated, cache-disabled Hyperdrive using only xstudio_reader/editor.
+  "hyperdrive": [{ "binding": "HYPERDRIVE", "id": "REPLACE_WITH_NEW_MCP_ONLY_HYPERDRIVE" }],
+  "vars": {
+    "CONTENT_MCP_ENABLED": "false",
+    "CONTENT_MCP_AUTH_MODE": "cloudflare_managed_owner_app",
+    "CONTENT_MCP_OWNER_APP_POLICY_APPROVED": "false",
+    "CONTENT_MCP_LONG_GRANT_APPROVED": "false",
+    "CONTENT_MCP_MANAGED_ASSERTION_MAX_SECONDS": "3600",
+    "CONTENT_WORKBENCH_ENABLED": "false",
+    "CONTENT_MANUAL_PUBLICATION_ENABLED": "false",
+    "CONTENT_MCP_OWNER_PUBLICATION_APPROVED": "false",
+    "CONTENT_MANUAL_X_ACCOUNT_ID": "REPLACE_WITH_VERIFIED_FIXED_X_ACCOUNT_ID",
+    "CONTENT_MANUAL_BUFFER_CHANNEL": "REPLACE_WITH_VERIFIED_FIXED_BUFFER_CHANNEL",
+    "HYPERDRIVE_CACHE_DISABLED": "false",
+    "CONSOLE_ORIGIN": "https://REPLACE_WITH_EXISTING_CONSOLE.workers.dev",
+    "CONTENT_MCP_RESOURCE": "https://REPLACE_WITH_MCP.workers.dev/mcp",
+    "CONTENT_MCP_ACCESS_ISSUER": "https://REPLACE_WITH_TEAM.cloudflareaccess.com",
+    "CONTENT_MCP_MANAGED_OAUTH_ISSUER": "https://REPLACE_WITH_ACTUAL_METADATA_ISSUER.cloudflareaccess.com",
+    "CONTENT_MCP_ACCESS_AUD": "REPLACE_WITH_NEW_MCP_ONLY_ACCESS_AUDIENCE",
+    "CONTENT_MCP_ORIGINAL_CONSOLE_AUD": "REPLACE_WITH_READ_BACK_EXISTING_CONSOLE_AUDIENCE",
+    "CONTENT_MCP_OWNER_SUB": "REPLACE_WITH_VERIFIED_OWNER_ACCESS_SUBJECT",
+    "CONTENT_MCP_OWNER_EMAIL": "REPLACE_WITH_EXISTING_OWNER_EMAIL"
+  }
+  // Independent Access app: Managed OAuth on, owner-only policy, no shared console audience.
+  // Public delivery remains disabled by default. Enabling both publication flags requires
+  // assertion max 3600, a matching provider assertion lifetime, fixed target readback,
+  // and the reviewed central studio-request consumer. Long assertions cannot publish.
+  // Optional private long grants: see docs/CHATGPT_CONNECTOR.md. Defaults remain one hour.
+  // No JWT, API key, password or OAuth token belongs in this file.
+}

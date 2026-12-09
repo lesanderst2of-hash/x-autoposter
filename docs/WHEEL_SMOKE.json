@@ -1,0 +1,33 @@
+{
+  "version": "1.6.3",
+  "status": "passed",
+  "scope": "Linux installed wheel; fixture RSS/OpenAI/Buffer; real loopback console. No real provider calls or native Mac/Finder test.",
+  "checks": {
+    "installed_import": true,
+    "installed_response_size_limit_classification": true,
+    "installed_stock_cloudflare_migration": true,
+    "sqlite_schema_v2": true,
+    "web_assets": true,
+    "console_loopback_csp": true,
+    "chinese_demo": true,
+    "synthetic_demo_previews": 5,
+    "offline_expansion_preserves_preferences": true,
+    "expansion_repeat_preserves_source_choices": true,
+    "collection_filter_diagnostics": true,
+    "keyless_public_source_preview": true,
+    "three_stage_preview_fixtures": true,
+    "private_approval_receipt": true,
+    "durable_repeat_no_charge": true,
+    "three_stage_news_one_buffer_post_fixture": true,
+    "news_repeat_no_charge_or_resend": true,
+    "private_reports": true,
+    "reports_without_credentials": true
+  },
+  "synthetic_demo_previews": 5,
+  "fixture_news_previews": 1,
+  "fixture_buffer_news_posts": 1,
+  "real_provider_calls": 0,
+  "public_posts": 0,
+  "wheel_bytes": 111876,
+  "wheel_sha256": "4002e3735c7819838bd237ab707b7afa1634327dea22f016f8b023e0d597efe9"
+}

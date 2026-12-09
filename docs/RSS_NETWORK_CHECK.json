@@ -1,0 +1,57 @@
+{
+  "preview_version": "1.1.0",
+  "status": "no_recent_news",
+  "paid_mode": false,
+  "model": "gpt-6.1-sol",
+  "synthetic_material_only": false,
+  "public_posts_created": 0,
+  "buffer_accessed": false,
+  "production_database_accessed": false,
+  "config_changed": false,
+  "credentials_written": false,
+  "credentials_read": false,
+  "maximum_billable_calls": 0,
+  "maximum_preview_posts": 1,
+  "daily_shared_test_cap_usd": 0.1,
+  "monthly_shared_test_cap_usd": 0.3,
+  "single_test_cap_usd": 0.1,
+  "max_age_hours": 18,
+  "eligible_news_items": 0,
+  "qualified_posts": 0,
+  "preview_posts": [],
+  "stages": [],
+  "monthly_estimate_status": "insufficient_single_topic_sample",
+  "note": "真实公开 RSS 的隔离预览；不代表 X 热度。审核只核对所附摘录，不能保证现实事实。测试与旧模拟计费测试共用账本/上限，独立于生产预算。",
+  "enabled_public_rss_sources": 4,
+  "skipped_other_or_authenticated_sources": 0,
+  "source_errors": [
+    {
+      "source": "apple-cn",
+      "error_type": "gaierror"
+    },
+    {
+      "source": "microsoft-cn",
+      "error_type": "gaierror"
+    },
+    {
+      "source": "openai-news",
+      "error_type": "gaierror"
+    },
+    {
+      "source": "github-changelog",
+      "error_type": "gaierror"
+    }
+  ],
+  "collected_news_items": 0,
+  "news_sources": [],
+  "message": "没有合格的新素材，未读取密钥、未调用 AI。",
+  "request_budgets": [],
+  "billable_requests_attempted": 0,
+  "cost_or_reserved_upper_bound_usd": 0,
+  "batch_cost_total_usd": 0,
+  "saved_next_stage": null,
+  "unresolved_request_count": 0,
+  "rejected_draft_counts": {},
+  "finished_at_utc": "2026-10-11T16:22:50+00:00",
+  "verification_scope": "Executed free check in work environment; DNS unavailable for RSS. Not a Mac or GitHub runner network test."
+}

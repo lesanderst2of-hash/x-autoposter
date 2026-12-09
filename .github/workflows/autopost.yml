@@ -1,0 +1,64 @@
+name: Autopost
+on:
+  # Scheduled production runs are owned by the DigitalOcean systemd timer.
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        description: 'Offline demo, preflight, or live run'
+        default: demo
+        options: [demo, simulate, preflight, live]
+permissions:
+  contents: read
+concurrency:
+  group: x-autoposter
+  cancel-in-progress: false
+jobs:
+  run:
+    if: github.event_name == 'workflow_dispatch' || vars.AUTOPOST_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Run offline tests
+        run: python -m unittest discover -s tests -v
+      - name: Offline demo
+        if: github.event_name == 'workflow_dispatch' && inputs.mode == 'demo'
+        run: python -m xautoposter demo
+      - name: Offline simulation
+        if: github.event_name == 'workflow_dispatch' && inputs.mode == 'simulate'
+        run: python -m xautoposter simulate --days 7 --scenario missed_run
+      - name: Build approved production configuration
+        if: github.event_name == 'schedule' || inputs.mode == 'preflight' || inputs.mode == 'live'
+        run: python -m xautoposter.production_config --output "$RUNNER_TEMP/x-production-settings.json"
+      - name: Preflight
+        if: github.event_name == 'workflow_dispatch' && inputs.mode == 'preflight'
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          BUFFER_ORGANIZATION_ID: ${{ vars.BUFFER_ORGANIZATION_ID }}
+          BUFFER_CHANNEL_ID: ${{ vars.BUFFER_CHANNEL_ID }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: python -m xautoposter --config "$RUNNER_TEMP/x-production-settings.json" preflight
+      - name: Live worker
+        if: github.event_name == 'schedule' || inputs.mode == 'live'
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          BUFFER_ORGANIZATION_ID: ${{ vars.BUFFER_ORGANIZATION_ID }}
+          BUFFER_CHANNEL_ID: ${{ vars.BUFFER_CHANNEL_ID }}
+          AUTOPOST_ENABLED: ${{ vars.AUTOPOST_ENABLED }}
+          ALERT_WEBHOOK_URL: ${{ secrets.ALERT_WEBHOOK_URL }}
+          SOURCE_NEWS_TOKEN: ${{ secrets.SOURCE_NEWS_TOKEN }}
+        run: python -m xautoposter --config "$RUNNER_TEMP/x-production-settings.json" run
+      - name: Failure notice
+        if: failure()
+        run: echo 'Worker stopped. Check logs and database control; pause queued posts in Buffer if necessary.' >> "$GITHUB_STEP_SUMMARY"

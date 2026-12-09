@@ -1,0 +1,27 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "x-content-studio-mcp",
+  "main": "studio-mcp.mjs",
+  "compatibility_date": "2026-10-23",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": { "enabled": false },
+  // Separate Worker: do not replace the Access-protected console deployment.
+  "hyperdrive": [{ "binding": "HYPERDRIVE", "id": "REPLACE_WITH_APPROVED_CACHE_DISABLED_BINDING" }],
+  "vars": {
+    "CONTENT_MCP_ENABLED": "false",
+    "CONTENT_WORKBENCH_ENABLED": "false",
+    "CONTENT_MANUAL_PUBLICATION_ENABLED": "false",
+    "CONTENT_MCP_OWNER_PUBLICATION_APPROVED": "false",
+    "HYPERDRIVE_CACHE_DISABLED": "false",
+    "CONSOLE_ORIGIN": "https://REPLACE_WITH_CONSOLE.workers.dev",
+    "CONTENT_MCP_RESOURCE": "https://REPLACE_WITH_MCP.workers.dev/mcp",
+    "CONTENT_MCP_AUDIENCE": "https://REPLACE_WITH_MCP.workers.dev/mcp",
+    "CONTENT_MCP_ISSUER": "https://REPLACE_WITH_OAUTH_PROVIDER/",
+    "CONTENT_MCP_JWKS_URL": "https://REPLACE_WITH_OAUTH_PROVIDER/.well-known/jwks.json",
+    "CONTENT_MCP_OWNER_SUB": "REPLACE_WITH_APPROVED_OWNER_SUBJECT",
+    "CONTENT_MCP_ALLOWED_ORIGINS": "https://chatgpt.com"
+  }
+  // No credentials in this file. No new timer or paid client is installed.
+}

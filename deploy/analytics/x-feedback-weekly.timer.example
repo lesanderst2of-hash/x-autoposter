@@ -1,0 +1,12 @@
+# EXAMPLE ONLY: no catch-up, no installation, no second Actions schedule.
+[Unit]
+Description=Advisory feedback weekly schedule (requires approval)
+
+[Timer]
+OnCalendar=Mon *-*-* 00:49:00 UTC
+AccuracySec=1min
+Persistent=false
+Unit=x-feedback-weekly.service
+
+[Install]
+WantedBy=timers.target

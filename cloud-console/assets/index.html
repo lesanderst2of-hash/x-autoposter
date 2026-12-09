@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f5f7f6">
+  <title>发帖助手 · 远程控制台</title>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至主要内容</a>
+  <header class="app-header">
+    <a class="brand" href="/index.html"><span class="brand-mark" aria-hidden="true">X</span><span>发帖助手</span></a>
+    <span class="mobile-label">手机控制台</span>
+    <nav aria-label="主要页面">
+      <button class="nav active" data-view="overview" aria-current="page"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z"/></svg><span>首页</span></button>
+      <button class="nav" data-view="posts"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg><span>帖子<span id="ready-count" class="nav-count hidden">—</span></span></button>
+      <button class="nav" data-view="runs"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 19V5m0 14h16M8 15l4-5 4 3 4-7"/></svg><span>运行</span></button>
+      <button class="nav" data-view="trends"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M13 3s1 5-3 8c-2-2-2-4-2-4s-4 4-4 8a8 8 0 0 0 16 0c0-5-7-12-7-12Z"/></svg><span>热点</span></button>
+      <a class="nav-link" href="/analytics"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 19V5m0 14h16M8 15l4-5 4 3 4-7"/></svg><span>流量</span></a>
+      <button class="nav" data-view="settings"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="3"/><circle cx="15" cy="17" r="3"/></svg><span>设置</span></button>
+    </nav>
+    <button class="button ghost small" id="refresh" disabled aria-label="刷新云端状态">刷新</button>
+  </header>
+  <main id="main-content" tabindex="-1">
+    <section id="auth-screen" class="auth-screen panel" aria-labelledby="auth-heading">
+      <h1 id="auth-heading">正在核验登录</h1><p id="auth-message" class="subtle">登录后查看帖子和运行状态。</p>
+      <a id="login-link" class="button primary hidden" href="/">登录</a><button id="auth-retry" class="button ghost hidden">重新核验</button>
+      <p class="fine">手机与电脑使用相同的 Cloudflare Access 登录。</p>
+    </section>
+    <div id="production-app" class="hidden">
+      <div class="page-title"><div><p class="eyebrow">你的内容工作台</p><h1 id="breadcrumb">首页</h1></div><span id="observed-at" class="fine">尚未读取云端状态</span></div>
+      <div class="connection-bar" role="status" aria-live="polite"><span id="connection-state" class="connection-pill" data-state="loading">正在连接</span><span id="connection-detail">读取当前页面的云端记录</span></div>
+      <div id="notice" class="notice hidden" role="status" aria-live="polite"></div>
+      <section id="view-overview" class="view">
+        <div class="workspace-links"><a href="/central"><span>中央面板</span><small>任务、连接状态与新增提交控制</small><b aria-hidden="true">→</b></a><a href="#runs"><span>运行记录</span><small>查看最近任务与异常</small><b aria-hidden="true">→</b></a></div>
+        <div class="home-grid">
+          <article class="panel control-panel">
+            <p class="eyebrow">新帖自动排期</p><h2 id="control-title">状态未确认</h2>
+            <p id="control-detail" class="subtle">刷新后再操作。</p>
+            <details id="control-confirm" class="control-confirm">
+              <summary>管理新帖排期<span aria-hidden="true">＋</span></summary>
+              <div class="control-confirm-body">
+                <p class="control-boundary"><strong>只控制新增安排</strong><br>暂停不会取消或暂停 Buffer 已排期帖子；恢复后，仍须通过原有审核。</p>
+                <p class="fine" id="control-confirm-description">确认下方操作后才会提交。状态未确认时不可操作；网络异常时不要连续点击。</p>
+                <div class="control-actions"><button class="button primary hidden" id="pause" disabled aria-describedby="control-confirm-description">确认暂停安排新帖</button><button class="button primary hidden" id="resume" disabled aria-describedby="control-confirm-description">确认继续安排新帖</button></div>
+              </div>
+            </details>
+            <p class="fine">已排期帖子仍会发送。</p>
+            <details class="control-help"><summary>暂停会影响什么？</summary><p class="fine">这里只停止新增安排，不会暂停 Buffer 的已有排期。定时任务与平台队列各有开关，可在设置中核对。</p></details>
+          </article>
+          <article class="panel next-panel" aria-labelledby="next-heading">
+            <p class="eyebrow" id="next-heading">下一条已排期</p><h2 id="next-time">—</h2>
+            <p id="next-status" class="subtle">等待读取实际排期。</p><p id="next-preview" class="post-preview"></p>
+            <details id="next-details" class="post-full hidden"><summary>查看全文</summary><p id="next-date" class="fine"></p><div id="next-fulltext" class="post-body"></div><div id="next-links" class="source-links"></div><div id="next-copy"></div></details>
+          </article>
+        </div>
+        <div id="attention" class="notice warning hidden" role="status"></div>
+        <div class="metrics">
+          <article class="metric"><span>已排期</span><strong id="count-queued">—</strong></article>
+          <article class="metric"><span>累计已发布</span><strong id="count-published">—</strong></article>
+          <article class="metric secondary-metric"><span>已审核备选</span><strong id="count-ready">—</strong></article>
+          <article class="metric secondary-metric"><span>需核对</span><strong id="count-uncertain">—</strong></article>
+        </div>
+        <div class="secondary-grid">
+          <details class="panel disclosure"><summary><span id="schedule-heading">今日随机计划</span><span id="schedule-timezone" class="tag">上海时间</span></summary><div id="schedule" class="empty compact"><p>等待读取计划。</p></div><p class="fine">仅计划时段，审核通过后才安排；不代表已排期帖子。</p></details>
+          <details class="panel disclosure"><summary>费用与请求<span class="tag">美元 · UTC</span></summary><div class="cost-row"><span>今天</span><strong id="cost-day">—</strong></div><div class="cost-row"><span>本月</span><strong id="cost-month">—</strong></div><div class="cost-row"><span>今日 / 本月 AI 请求</span><strong id="usage-calls">—</strong></div><p id="usage-note" class="fine">等待账本读取。</p><p class="fine">日、月按 UTC 计算。金额含未确认请求的预留，以服务商账单为准。</p></details>
+        </div>
+      </section>
+      <section id="view-posts" class="view hidden">
+        <div class="workspace-links"><a href="/studio"><span>内容工作台</span><small>选素材 → 在 ChatGPT 写作 → 导回并独立审核</small><b aria-hidden="true">→</b></a></div>
+        <div class="tabs" role="tablist" aria-label="帖子状态"><button class="tab active" data-status="ready" role="tab" aria-selected="true">备选</button><button class="tab" data-status="queued" role="tab" aria-selected="false">已排期</button><button class="tab" data-status="published" role="tab" aria-selected="false">已发布</button></div>
+        <div id="post-filters" class="post-filters"></div>
+        <details class="post-help"><summary>项目帖与配图，分别看什么？</summary><p>“项目介绍”是内容类型，“独立图片”和“引用卡”是发布形式。引用原帖里的图片，不等于本账号上传了附件。</p><p>项目资料需要官网原文、用途、限制与记录时间。独立配图只使用自有或已授权素材，还需要可供 Buffer 读取的素材地址和逐项登记。</p><p>此页读取生产记录，不会上传图片、自动取得授权或发帖。备选只是拟用形式；附件受理不等于已经确认 X 显示。</p></details>
+        <details class="post-help asset-guide"><summary>准备自有或已授权的配图</summary><p>先将图片或视频保存在电脑上，下载模板并填写实际素材位置、来源和授权依据。模板默认没有确认授权；只有核实后才能填写确认项。不得用来源署名代替转载授权。</p><p><a class="button ghost small" href="/owned-media-template.json" download="素材登记-待填写.json">下载本地登记模板</a></p><p>可添加已批准托管的 HTTPS 素材地址（media_url）；未填写时会显示“等待托管地址”。有期限的授权还需填写 expires_at。登记不会上传文件或自动修改生产配置。</p><p class="asset-note">填好后用本机素材登记工具检查文件，得到待审配置补丁；批准并应用后，下一轮正常生成才能选择该素材。控制台目前不提供云存储上传。</p></details>
+        <p id="posts-summary" class="fine">等待读取帖子。</p><div id="posts" class="posts-grid"></div>
+      </section>
+      <section id="view-runs" class="view hidden"><div id="runs" class="runs-list"></div></section>
+      <section id="view-trends" class="view hidden">
+        <article class="panel"><h2 id="trend-title">等待热点状态</h2><p id="trend-info" class="subtle"></p><details><summary>观察范围与显示边界</summary><p class="fine">覆盖多类中文公开讨论的有限样本，不是 X 全站热榜。浏览量、转发和增速用于找传播机会；互动数据不能替代事实核验。</p><p class="fine">本页读取云端已有采样，不触发采集或 AI。新增范围须等待正常采样；连接失败、冷却、配置不一致或过期时不展示旧热度。内容仍须通过原有事实与去重审核。</p></details></article><div id="trends" class="posts-grid"></div>
+      </section>
+      <section id="view-settings" class="view hidden">
+        <article class="panel settings-panel"><h2>服务器自动部署</h2><p id="deployment-summary" class="subtle">等待读取部署状态。</p><div id="deployment-details" class="fine"></div><p class="fine">这里读取服务器上报记录；查看页面不会部署、生成或发布。超过十分钟未更新时，请核查服务器。</p></article>
+        <article class="panel settings-panel"><h2>账号</h2><p id="identity" class="identity hidden"></p><p class="fine">仅允许账号所有者登录。</p></article>
+        <article class="panel settings-panel"><h2>运营配置</h2><p class="subtle">内容、排程与云端素材开关分别核对；此页面不直接修改配置。</p><div class="settings-links"><a class="button ghost small" href="https://github.com/lesanderst2of-hash/x-/blob/main/config/settings.json" target="_blank" rel="noopener noreferrer">内容与排程 ↗</a><a class="button ghost small" href="https://github.com/lesanderst2of-hash/x-/blob/main/config/production-profile.json" target="_blank" rel="noopener noreferrer">云端 X 素材开关 ↗</a></div></article>
+        <article class="panel settings-panel"><h2>24 小时发帖巡检</h2><p class="subtle">服务器每小时任务结束后执行巡检，分别记录素材、AI、数据库与 Buffer 状态。GitHub 保留手动诊断入口；查看页面不会启动任务。</p><div class="settings-links"><a class="button ghost small" href="https://github.com/lesanderst2of-hash/x-/actions/workflows/posting-health.yml" target="_blank" rel="noopener noreferrer">GitHub 诊断入口 ↗</a><a class="button ghost small" href="https://github.com/lesanderst2of-hash/x-/issues" target="_blank" rel="noopener noreferrer">查看故障报错 ↗</a></div><p class="fine">巡检只能确认可读取的系统状态，不能代替 X 原帖可见核验；GitHub 登录仍受其原有权限保护。</p></article>
+        <details class="panel disclosure"><summary>任务与平台开关</summary><p class="fine">首页仅控制新增安排。正式定时任务运行在服务器；GitHub 保留手动诊断入口。Buffer 的已有排期须单独管理。</p><div class="settings-links"><a href="https://github.com/lesanderst2of-hash/x-/settings/variables/actions" target="_blank" rel="noopener noreferrer">GitHub 手动任务开关 ↗</a><a href="https://github.com/lesanderst2of-hash/x-/actions" target="_blank" rel="noopener noreferrer">查看任务日志 ↗</a><a href="https://publish.buffer.com/" target="_blank" rel="noopener noreferrer">管理 Buffer 队列 ↗</a></div></details>
+        <details class="panel disclosure mobile-guide"><summary>手机使用说明</summary><p class="fine">手机浏览器打开原控制台地址，完成相同的所有者登录即可使用；无需另装 App，也不需要填写 API 密钥。</p><p class="fine">底部切换首页、帖子、运行、热点、流量和设置。正文支持展开阅读、复制与查看来源；可收藏本页便于下次访问。</p><p class="fine">需要联网使用，不提供离线生产数据。切回页面后先点击右上角刷新；登录过期时重新登录。界面不自动重复暂停或恢复请求。</p></details>
+      </section>
+      <footer class="console-footnote">仅本人可访问 · 查看页面不会生成或发布帖子</footer>
+    </div>
+  </main>
+</body>
+</html>

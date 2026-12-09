@@ -1,0 +1,28 @@
+name: Public RSS diagnostic
+"on":
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: x-autoposter-public-rss
+  cancel-in-progress: false
+jobs:
+  diagnostic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Diagnose public RSS without account credentials
+        run: python -u scripts/source_diagnostic.py
+      - name: Retain source diagnostic report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: public-rss-diagnostic
+          path: reports/source-diagnostic.json
+          if-no-files-found: warn

@@ -1,0 +1,31 @@
+[Unit]
+Description=X central management command agent (unprivileged)
+Wants=network-online.target
+After=network-online.target x-central-manager.service
+
+[Service]
+Type=simple
+User=xautoposter
+Group=xautoposter
+WorkingDirectory=/var/lib/xautoposter
+EnvironmentFile=/etc/xautoposter/central-runtime.env
+EnvironmentFile=/etc/xautoposter/central-provider.env
+Environment=PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1 PYTHONSAFEPATH=1 CENTRAL_MANAGER_SOCKET=/run/x-central-manager/control.sock
+ExecStart=/usr/bin/python3 /usr/local/lib/xautoposter-central/launch.py --lane management
+Restart=on-failure
+RestartSec=10s
+TimeoutStopSec=20s
+KillMode=control-group
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/xautoposter
+RestrictSUIDSGID=true
+MemoryHigh=100M
+MemoryMax=160M
+TasksMax=64
+
+[Install]
+WantedBy=multi-user.target

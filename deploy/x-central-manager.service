@@ -1,0 +1,32 @@
+[Unit]
+Description=Restricted X central maintenance manager
+After=local-fs.target
+
+[Service]
+Type=simple
+User=root
+Group=xautoposter
+WorkingDirectory=/var/lib/x-central-manager
+EnvironmentFile=-/etc/xautoposter/manager.env
+Environment=PYTHONPATH=/usr/local/lib/x-central-manager/app PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1 PYTHONSAFEPATH=1
+ExecStart=/usr/local/lib/x-central-manager/venv/bin/python -P -m xautoposter.central_maintenance serve --socket /run/x-central-manager/control.sock --state /var/lib/xautoposter --backups /var/lib/x-central-manager/backups
+RuntimeDirectory=x-central-manager
+RuntimeDirectoryMode=0750
+StateDirectory=x-central-manager xautoposter-manager
+StateDirectoryMode=0700
+Restart=on-failure
+RestartSec=10s
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/x-central-manager /var/lib/xautoposter-manager /run/x-central-manager /etc/xautoposter
+ReadWritePaths=-/opt/xautoposter-deploy -/var/lib/xautoposter-deploy -/var/lib/xautoposter/release.lock -/var/lib/xautoposter/hourly.lock
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+RestrictSUIDSGID=true
+MemoryMax=128M
+TasksMax=32
+
+[Install]
+WantedBy=multi-user.target

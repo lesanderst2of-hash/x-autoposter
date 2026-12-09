@@ -1,0 +1,114 @@
+{
+  "diagnostic_version": "1.2.0",
+  "checked_at_utc": "2026-10-11T17:24:40+00:00",
+  "current_window_hours": 18,
+  "ai_calls": 0,
+  "buffer_calls": 0,
+  "credentials_read": false,
+  "public_posts_created": 0,
+  "summary": {
+    "checked_sources": 8,
+    "readable_sources": 6,
+    "unavailable_sources": 2,
+    "skipped_sources": 0,
+    "sampled_items": 110,
+    "eligible_recent_items": 0,
+    "diagnostic_7_day_eligible_items": 57,
+    "current_window_counts": {
+      "older_than_window": 110
+    },
+    "outcome": "no_eligible_recent_items",
+    "cross_source_dedup_performed": false,
+    "ai_approval_performed": false
+  },
+  "evidence_origin": "User Mac diagnostic v1.2.0 running v1.6.2; not executed in work environment",
+  "source_checks": [
+    {
+      "source": "apple-cn",
+      "status": "read_ok",
+      "response_bytes": 18830,
+      "sampled_items": 20,
+      "eligible_recent_items": 0,
+      "newest_claimed_published_at_utc": "2026-10-10T00:58:31+00:00",
+      "current_window_counts": {
+        "older_than_window": 20
+      },
+      "diagnostic_7_day_eligible_items": 2
+    },
+    {
+      "source": "microsoft-cn",
+      "status": "read_ok",
+      "response_bytes": 165271,
+      "sampled_items": 10,
+      "eligible_recent_items": 0,
+      "newest_claimed_published_at_utc": "2026-10-01T15:03:27+00:00",
+      "current_window_counts": {
+        "older_than_window": 10
+      },
+      "diagnostic_7_day_eligible_items": 0
+    },
+    {
+      "source": "openai-news",
+      "status": "read_ok",
+      "response_bytes": 784414,
+      "sampled_items": 25,
+      "eligible_recent_items": 0,
+      "newest_claimed_published_at_utc": "2026-10-09T07:00:00+00:00",
+      "current_window_counts": {
+        "older_than_window": 25
+      },
+      "diagnostic_7_day_eligible_items": 14
+    },
+    {
+      "source": "github-changelog",
+      "status": "read_ok",
+      "response_bytes": 54814,
+      "sampled_items": 10,
+      "eligible_recent_items": 0,
+      "newest_claimed_published_at_utc": "2026-10-10T18:53:39+00:00",
+      "current_window_counts": {
+        "older_than_window": 10
+      },
+      "diagnostic_7_day_eligible_items": 10
+    },
+    {
+      "source": "cloudflare-changelog",
+      "status": "unavailable",
+      "reason": "response_size_limit",
+      "error_type": "RemoteError",
+      "eligible_recent_items": 0
+    },
+    {
+      "source": "cloudflare-blog",
+      "status": "read_ok",
+      "response_bytes": 285093,
+      "sampled_items": 20,
+      "eligible_recent_items": 0,
+      "newest_claimed_published_at_utc": "2026-10-09T18:27:34+00:00",
+      "current_window_counts": {
+        "older_than_window": 20
+      },
+      "diagnostic_7_day_eligible_items": 6
+    },
+    {
+      "source": "aws-whats-new",
+      "status": "read_ok",
+      "response_bytes": 229169,
+      "sampled_items": 25,
+      "eligible_recent_items": 0,
+      "newest_claimed_published_at_utc": "2026-10-09T22:00:00+00:00",
+      "current_window_counts": {
+        "older_than_window": 25
+      },
+      "diagnostic_7_day_eligible_items": 25
+    },
+    {
+      "source": "google-research",
+      "status": "unavailable",
+      "reason": "network_timeout",
+      "error_type": "RemoteError",
+      "eligible_recent_items": 0
+    }
+  ],
+  "interpretation": "Cloudflare global feed response_size_limit confirmed; Google Research network_timeout. Six readable feeds contain 110 sampled items, all older than 18h. Seven-day 57 local candidates are neither deduplicated nor AI-approved. Replacement Workers AI RSS not yet tested on Mac."
+}

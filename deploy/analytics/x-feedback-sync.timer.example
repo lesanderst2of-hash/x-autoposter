@@ -1,0 +1,12 @@
+# EXAMPLE ONLY: no catch-up, no installation, no second Actions schedule.
+[Unit]
+Description=Advisory feedback sync schedule (requires approval)
+
+[Timer]
+OnCalendar=*-*-* *:47:00 UTC
+AccuracySec=1min
+Persistent=false
+Unit=x-feedback-sync.service
+
+[Install]
+WantedBy=timers.target

@@ -21,7 +21,7 @@ jobs:
         run: python -u scripts/source_diagnostic.py
       - name: Retain source diagnostic report
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: public-rss-diagnostic
           path: reports/source-diagnostic.json

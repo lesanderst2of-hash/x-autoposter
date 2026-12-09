@@ -1,5 +1,5 @@
 # Timezone fallback is needed on Windows and minimal OS images.
-tzdata==2026.5
+tzdata==2026.6
 # Only production PostgreSQL needs this driver.
 psycopg[binary]==3.3.6
 
